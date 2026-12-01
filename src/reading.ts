@@ -367,7 +367,17 @@ export function shortLifeReadingAsText(reading: FaceReading, language: Language 
       : "这些照片比例暂无足够明确的传统主题对应；系统不会凭空编造过往。");
   } else {
     for(const item of reading.lifeNarratives){
-      parts.push(item.title,
+      const evidence = reading.featuredLinks.find(link => link.cardId === item.sourceCardId);
+      parts.push(item.title);
+      if (evidence) parts.push(en
+        ? "OBSERVED BASIS: This photo shows " + evidence.observation +
+          ". This partly resembles the checked historical description \"" +
+          (evidence.historicalGloss ?? evidence.historicalTerm) +
+          "\", but does not establish the complete historical type."
+        : "对应的形态依据：本次照片观察到" + evidence.observation +
+          "。与已核对古籍中的「" + evidence.historicalTerm +
+          "」仅有局部相似，不足以确认完整相型。");
+      parts.push(
         (en?"TEMPERAMENT THEME: ":"性情主题：")+item.temperament,
         (en?"LOOKING BACK (POSSIBILITY): ":"回看过往（推测）：")+item.retrospective,
         (en?"LOOKING AHEAD (POSSIBILITY): ":"未来走势（推测）：")+item.outlook,
