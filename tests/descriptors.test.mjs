@@ -97,6 +97,23 @@ test("nearly identical eye geometry on opposite sides of a provisional cutoff st
   assert.equal(b.certainty,"borderline");
 });
 
+test("face-aspect labels stay uncertain across the measured single-image transform drift", () => {
+  function faceAtAspect(ratio) {
+    const face = sample();
+    const height = ratio * .6;
+    face[10] = { x: .5, y: (1 - height) / 2 };
+    face[152] = { x: .5, y: (1 + height) / 2 };
+    return face;
+  }
+  for (const ratio of [1.254, 1.306]) {
+    const result = describeLandmarks([faceAtAspect(ratio)], image);
+    assert.equal(result.status, "ok");
+    const descriptor = result.descriptors.find(d => d.id === "face.aspect");
+    assert.equal(descriptor?.certainty, "borderline");
+    assert.match(descriptor?.text ?? "", /分类边界/);
+  }
+});
+
 test("additional eye-gap, nose-length and chin-height fields respond independently", () => {
   const before = describeLandmarks([sample()], image);
   const face = sample();
