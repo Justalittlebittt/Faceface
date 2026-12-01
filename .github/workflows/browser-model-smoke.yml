@@ -1,4 +1,4 @@
-name: M1 real-model browser smoke
+name: M1 front-only real-model browser smoke
 
 on:
   push:
