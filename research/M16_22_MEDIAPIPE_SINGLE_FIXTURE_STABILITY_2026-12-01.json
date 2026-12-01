@@ -1,8 +1,8 @@
 {
   "batch": "M16.22",
   "date": "2026-12-01",
-  "workflow_run": "https://github.com/Justalittlebittt/Faceface/actions/runs/46583828741",
-  "commit": "2e27f41a9d56512fb0a0c5d3126e9925093f7aa1",
+  "workflow_run": "https://github.com/Justalittlebittt/Faceface/actions/runs/46584635284",
+  "commit": "8d974f623631eb67daf6f0e30b8f920376145e84",
   "fixture": "Google MediaPipe public portrait.jpg",
   "scope": "Single-image reproducibility under mild image transformations only; not cross-person accuracy or face-reading validity.",
   "transforms": [
@@ -83,7 +83,12 @@
     "runs_per_engine": 7,
     "category_flips": 0,
     "historical_source_link_flips": 0,
-    "browser_script_errors": 0
+    "browser_script_errors": 0,
+    "face_aspect_uncertainty_margin": 0.03,
+    "max_observed_face_aspect_delta": {
+      "chromium": 0.026,
+      "webkit": 0.021
+    }
   },
   "limitations": [
     "One public portrait only; no diverse-person or demographic accuracy claim.",
