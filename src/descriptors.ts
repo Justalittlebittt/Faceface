@@ -120,7 +120,7 @@ export function describeLandmarks(faces: readonly (readonly Point[])[], image: {
 
   const descriptors = [
     make("face.aspect", "整体脸型", "脸部高度 / 颧部横向跨度", faceRatio,
-      category(faceRatio, 1.28, 1.53, 0.02, "面部轮廓在画面中相对偏宽", "面部长宽比例相对均衡", "面部轮廓在画面中相对偏长", "脸部长宽比例接近实验分类边界，暂不判断偏宽或均衡")),
+      category(faceRatio, 1.28, 1.53, 0.03, "面部轮廓在画面中相对偏宽", "面部长宽比例相对均衡", "面部轮廓在画面中相对偏长", "脸部长宽比例接近实验分类边界，暂不判断偏宽或均衡")),
     make("eyes.openness", "眼部", "上下眼睑间距 / 横向眼宽（双眼均值）", eyeOpen,
       category(eyeOpen, 0.22, 0.32, 0.015, "当前眼部开合比例偏小", "当前眼部开合比例居中", "当前眼部开合比例偏大", "眼部开合比例接近实验分类边界，暂不判定偏小、居中或偏大")),
     make("nose.width", "鼻部", "鼻翼两侧横向跨度 / 颧部横向跨度", noseWidth,
