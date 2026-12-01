@@ -119,6 +119,7 @@ export function describeLandmarks(faces: readonly (readonly Point[])[], image: {
       certainty: label.certainty, caveat });
 
   const descriptors = [
+    // M16.22: one public portrait shifted by up to .026 under a mild crop; .03 keeps that observed drift in the uncertain band. This is not population calibration.
     make("face.aspect", "整体脸型", "脸部高度 / 颧部横向跨度", faceRatio,
       category(faceRatio, 1.28, 1.53, 0.03, "面部轮廓在画面中相对偏宽", "面部长宽比例相对均衡", "面部轮廓在画面中相对偏长", "脸部长宽比例接近实验分类边界，暂不判断偏宽或均衡")),
     make("eyes.openness", "眼部", "上下眼睑间距 / 横向眼宽（双眼均值）", eyeOpen,
