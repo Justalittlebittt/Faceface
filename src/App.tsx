@@ -598,24 +598,36 @@ export default function App() {
                     </section>
                     {reading.lifeNarratives.length ? (
                       <div className="life-reading-card-list">
-                        {reading.lifeNarratives.map((item,index) => (
-                          <article className="life-reading-card" key={item.sourceCardId}>
-                            <span className="life-reading-number">{String(index + 1).padStart(2,"0")}</span>
-                            <h4>{item.title}</h4>
-                            <div className="life-reading-segment">
-                              <h5>{language === "en" ? "Traditional theme" : "传统解读主题"}</h5>
-                              <p>{item.temperament}</p>
-                            </div>
-                            <div className="life-reading-segment">
-                              <h5>{language === "en" ? "Reflecting on the past" : "回顾过往 · 自我思考"}</h5>
-                              <p>{item.retrospective}</p>
-                            </div>
-                            <div className="life-reading-segment">
-                              <h5>{language === "en" ? "Looking ahead · reflection" : "展望未来 · 生活启发"}</h5>
-                              <p>{item.outlook}</p>
-                            </div>
-                          </article>
-                        ))}
+                        {reading.lifeNarratives.map((item,index) => {
+                          const evidence = reading.featuredLinks.find(link => link.cardId === item.sourceCardId);
+                          return (
+                            <article className="life-reading-card" key={item.sourceCardId}>
+                              <span className="life-reading-number">{String(index + 1).padStart(2,"0")}</span>
+                              <h4>{item.title}</h4>
+                              {evidence && <div className="life-reading-segment">
+                                <h5>{language === "en" ? "Observed basis" : "对应的形态依据"}</h5>
+                                <p>{language === "en"
+                                  ? "This photo shows: " + evidence.observation + ". The checked text uses a description meaning “" +
+                                    (evidence.historicalGloss ?? evidence.historicalTerm) +
+                                    "” for a partly similar appearance; the complete historical type is not confirmed."
+                                  : "本次照片观察到：" + evidence.observation + "。其外形与已核对古籍中的「" +
+                                    evidence.historicalTerm + "」局部相似，但不足以确认完整相型。"}</p>
+                              </div>}
+                              <div className="life-reading-segment">
+                                <h5>{language === "en" ? "Traditional theme" : "传统解读主题"}</h5>
+                                <p>{item.temperament}</p>
+                              </div>
+                              <div className="life-reading-segment">
+                                <h5>{language === "en" ? "Reflecting on the past" : "回顾过往 · 自我思考"}</h5>
+                                <p>{item.retrospective}</p>
+                              </div>
+                              <div className="life-reading-segment">
+                                <h5>{language === "en" ? "Looking ahead · reflection" : "展望未来 · 生活启发"}</h5>
+                                <p>{item.outlook}</p>
+                              </div>
+                            </article>
+                          );
+                        })}
                       </div>
                     ) : (
                       <p className="life-reading-no-match">{language === "en"
