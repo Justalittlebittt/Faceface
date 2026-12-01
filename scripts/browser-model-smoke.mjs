@@ -169,16 +169,7 @@ try {
     if (await page.locator(".report").count()) {
       throw new Error("M11 triggered an automatic photo without explicit consent");
     }
-    // Side SVG is a deliberate preview, not a supported face-reading mode.
-    await page.getByRole("button", { name: "侧脸轮廓（预览）" }).click();
-    if (await shutter.isEnabled() ||
-        await page.locator('.face-guide-svg[data-guide-mode="side"]').count() !== 1) {
-      throw new Error("M10 side-profile preview incorrectly enabled front-face capture");
-    }
-    await page.getByRole("button", { name: "正脸" }).click();
-    await page.waitForFunction(() =>
-      document.querySelector(".guide-status")?.getAttribute("data-guide-status") === "ready",
-      null, { timeout: 14000 });
+    // Front-only launch: no side-profile capture mode is offered.
     // Losing the face must return the guide to red and lock the manual shutter.
     await page.evaluate(() => { window.__facefaceTestBlank = true; });
     await page.waitForFunction(() =>
