@@ -512,6 +512,12 @@ test("concise life reading is separated from detailed book citations and source 
     assert.ok(brief.includes(lang==="en" ? "LOOKING BACK" : "回看过往"));
     assert.ok(brief.includes(lang==="en" ? "LOOKING AHEAD" : "未来走势"));
     assert.ok(brief.includes(lang==="en" ? "TEMPERAMENT" : "性情主题"));
+    assert.ok(brief.includes(lang==="en" ? "OBSERVED BASIS:" : "对应的形态依据："));
+    for (const item of reading.lifeNarratives) {
+      const evidence = reading.featuredLinks.find(link => link.cardId === item.sourceCardId);
+      assert.ok(evidence);
+      assert.ok(brief.includes(evidence.observation));
+    }
     assert.doesNotMatch(brief, /source_url|Wenming Press|PDF zero-based page|扫描 PDF 零起页|原书位置|出典|《麻衣相法》/);
     const detailed=readingAsText(reading,lang);
     assert.match(detailed, lang==="en" ? /Original scan/ : /原始文件/);
