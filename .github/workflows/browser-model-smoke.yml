@@ -1,6 +1,13 @@
 name: M1 real-model browser smoke
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "scripts/browser-model-smoke.mjs"
+      - "scripts/browser-model-stability.mjs"
+      - ".github/workflows/browser-model-smoke.yml"
   pull_request:
     paths:
       - "src/**"
