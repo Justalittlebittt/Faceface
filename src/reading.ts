@@ -363,8 +363,8 @@ export function shortLifeReadingAsText(reading: FaceReading, language: Language 
   parts.push(en ? "YOUR VISIBLE FEATURES" : "你的面部形态", reading.patternSummary, "");
   if (!reading.lifeNarratives.length) {
     parts.push(en
-      ? "No specific traditional theme matches these measurements closely enough."
-      : "这些照片比例暂无足够明确的传统主题对应。");
+      ? "No specific traditional theme matches these measurements closely enough. We will not invent one."
+      : "这些照片比例暂无足够明确的传统主题对应；系统不会凭空编造过往。");
   } else {
     for(const item of reading.lifeNarratives){
       parts.push(item.title,
