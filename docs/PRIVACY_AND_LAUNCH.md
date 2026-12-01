@@ -49,4 +49,11 @@
 
 **不要用“已承诺”替代“已证明”，也不要把网站托管和广告流量的信息收集混在“不收集面部数据”的承诺里。**
 
-当前阶段：本文件仅是实施与审计规格，**没有**已上线网站，也没有完成实际技术/法律验收。
+## 当前自动化验证状态（2026-12-01）
+
+- GitHub Pages HTTPS 测试站已部署；发布流程检查首页与 privacy.html 均返回有效 HTTPS HTML。
+- Playwright 在模拟 Android Chromium 与 Linux WebKit 中运行真实 MediaPipe 模型；测试监测到的网络请求仅为本站静态资源及固定版本的 MediaPipe WASM/模型 GET，没有意外外部请求或网络写入。
+- 测试结束时未发现 cookies、localStorage、sessionStorage、IndexedDB 或 Cache 持久化；比较照片与形态摘要在清除后消失。
+- 证据：M1 front-only browser smoke run 46584179697；Pages deploy run 46584421518。
+
+**限制：** Chromium 摄像头由公开样例图模拟，WebKit 使用本地图片路径；不是实体 iPhone/Android 摄像头验收，也不是用户设备 HAR/抓包、托管日志或第三方 SDK 全面审计。广告尚未接入，地区法律审查未完成。因此仍不能宣称完整隐私或法律验收通过。
