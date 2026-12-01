@@ -208,6 +208,7 @@ try {
   }
   const shortText=await page.locator(".life-reading-brief").textContent();
   if (!shortText?.includes("过往") || !shortText.includes("未来") ||
+      !shortText.includes("对应的形态依据") ||
       shortText.includes("PDF 零起页") || shortText.includes("原书扫描")) {
     throw new Error("Brief life-reading story is missing or leaks technical book citation");
   }
@@ -335,6 +336,10 @@ try {
     throw new Error("Unexpected persisted browser storage keys: " + JSON.stringify(persistence));
   }
   await page.getByRole("button", { name: "Switch language / 切换语言" }).click();
+  const englishBriefText = await page.locator(".life-reading-brief").textContent();
+  if (!englishBriefText?.includes("Observed basis")) {
+    throw new Error("English brief report is missing the measured basis for its themes");
+  }
   const englishObservations = await page.locator(".observation strong").allTextContents();
   if (englishObservations.length !== 10 ||
       englishObservations.some(x => !/[A-Za-z]/.test(x))) {
