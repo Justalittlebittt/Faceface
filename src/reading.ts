@@ -206,7 +206,7 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
   const regionPriority: Record<string, number> = language === "en"
     ? { Face: 0, Nose: 1, Chin: 2, Eyes: 3, Mouth: 4 }
     : { "面": 0, "鼻": 1, "頦": 2, "眼": 3, "口": 4 };
-  const featuredLinks = sourceLinks
+  const distinctRegionLinks = sourceLinks
     .map((link, index) => ({ link, index }))
     .filter(item => item.link.status === "related-observation")
     .sort((a, b) => b.link.conditionCount - a.link.conditionCount ||
@@ -214,8 +214,10 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
       a.index - b.index)
     .filter((item, index, items) =>
       items.findIndex(other => other.link.organ === item.link.organ) === index)
-    .slice(0, 2)
     .map(item => item.link);
+  const featuredLinks = distinctRegionLinks.slice(0, 2);
+  // Public narrative can reflect a third independent matched region without changing the two-region historical audit.
+  const narrativeLinks = distinctRegionLinks.slice(0, 3);
 
   // M14: a true cross-region paragraph only exists when TWO independently
   // source-checked, usable photo directions in DIFFERENT regions are present.
@@ -338,7 +340,7 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
     briefInsights,
     modernReflections: featuredLinks.map(link => modernReflectionForCard(link.cardId, language))
       .filter((item): item is EditorialReflection => item !== null),
-    lifeNarratives: buildSpeculativeLifeReading(featuredLinks.map(link => link.cardId), language),
+    lifeNarratives: buildSpeculativeLifeReading(narrativeLinks.map(link => link.cardId), language),
     classicalLifeOutcomes: archivedClassicalLifeOutcomes(sourceLinks, language),
     frameworkNotes,
     threeSections,
@@ -378,7 +380,7 @@ export function shortLifeReadingAsText(reading: FaceReading, language: Language 
   }
   parts.push(en ? "YOUR VISIBLE FEATURES" : "你的面部形态", reading.patternSummary, "");
   for (const item of reading.lifeNarratives) {
-    const evidence = reading.featuredLinks.find(link => link.cardId === item.sourceCardId);
+    const evidence = reading.sourceLinks.find(link => link.cardId === item.sourceCardId);
     if (evidence) parts.push((en ? "OBSERVED BASIS: " : "对应的形态依据：") + item.title, evidence.observation, "");
   }
   parts.push(en

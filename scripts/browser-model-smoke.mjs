@@ -105,7 +105,7 @@ try {
 
   }
 
-  await page.goto(origin + "/?audit=1", { waitUntil: "domcontentloaded", timeout: 30000 });
+  await page.goto(origin + "/#audit", { waitUntil: "domcontentloaded", timeout: 30000 });
   const robots = await page.locator('meta[name="robots"]').getAttribute("content");
   if (!robots?.includes("noindex")) throw new Error("Preview must remain noindex");
   // The actual international preview defaults to English, without persistent storage.

@@ -36,3 +36,19 @@ test("chapter-first export keeps past, symbolic self, future and observations in
   }
  }
 });
+
+test("public narrative includes third independent region, with exact matched source and no unsupported fourth",()=>{
+ const descriptors=Object.entries({...baseline,"face.aspect":1.19,"nose.length":.28,"jaw.width":.83,"eyes.openness":.17}).map(([id,ratio])=>({id,ratio,region:id.split(".")[0],measurement:id,text:id+" "+ratio,caveat:"synthetic",certainty:"clear"}));
+ for(const language of ["en","zh"]){
+  const reading=makeReading({status:"ok",message:"synthetic",descriptors},language);
+  assert.equal(reading.featuredLinks.length,2);
+  assert.deepEqual(reading.lifeNarratives.map(x=>x.sourceCardId),["MY25-FACE-ROUND-01","MY25-NOSE-LONG-01","MY25-CHIN-WIDE-01"]);
+  const output=shortLifeReadingAsText(reading,language);
+  for(const item of reading.lifeNarratives){
+   const source=reading.sourceLinks.find(x=>x.cardId===item.sourceCardId);
+   assert.equal(source.status,"related-observation");
+   assert.ok(output.includes(source.observation));
+   assert.ok(output.includes(item.title));
+  }
+ }
+});

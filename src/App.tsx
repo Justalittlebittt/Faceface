@@ -74,7 +74,7 @@ export default function App() {
   const [showMeasurements, setShowMeasurements] = useState(false);
   // Internal audit is deliberately unavailable on the public host.
   const auditEnabled = ["localhost", "127.0.0.1", "[::1]"].includes(window.location.hostname) &&
-    new URLSearchParams(window.location.search).get("audit") === "1";
+    window.location.hash === "#audit";
   const [reportMode, setReportMode] = useState<"brief" | "detailed">("brief");
   const [cameraAspect, setCameraAspect] = useState<number | null>(null);
   const [guideMode, setGuideMode] = useState<GuideMode>("front");
@@ -651,7 +651,7 @@ export default function App() {
                       <h4>{language === "en" ? "Your visible features" : "你的面部形态"}</h4>
                       <p>{reading.patternSummary}</p>
                       {reading.lifeNarratives.map(item => {
-                        const evidence = reading.featuredLinks.find(link => link.cardId === item.sourceCardId);
+                        const evidence = reading.sourceLinks.find(link => link.cardId === item.sourceCardId);
                         return evidence ? (
                           <div className="life-reading-segment" key={item.sourceCardId}>
                             <h5>{language === "en" ? "Observed basis" : "对应的形态依据"} · {item.title}</h5>
