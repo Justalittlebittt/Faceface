@@ -56,6 +56,7 @@ export default function App() {
   const [transitioning, setTransitioning] = useState(false);
   const sceneTimer = useRef<number | null>(null);
   const sceneHeading = useRef<HTMLHeadingElement>(null);
+  const reportHeading = useRef<HTMLHeadingElement>(null);
   useEffect(() => () => { if (sceneTimer.current !== null) window.clearTimeout(sceneTimer.current); }, []);
   const enterReading = () => {
     if (transitioning || entered) return;
@@ -80,6 +81,12 @@ export default function App() {
   const [liveFace, setLiveFace] = useState({ path: "", width: 1, height: 1 });
   const [photoSource, setPhotoSource] = useState<"camera" | "file" | null>(null);
   const [timing, setTiming] = useState<{ modelMs: number; inferenceMs: number } | null>(null);
+  useEffect(() => {
+    if (phase === "result" && analysis) {
+      reportHeading.current?.focus({ preventScroll: true });
+      reportHeading.current?.scrollIntoView({ block: "start", behavior: "instant" });
+    }
+  }, [phase, analysis]);
   const reading = analysis ? makeReading(analysis, language) : null;
   const observations = analysis?.descriptors.map(d => localizeDescriptor(d, language)) ?? [];
   const comparison = comparisonBaseline && analysis
@@ -490,7 +497,7 @@ export default function App() {
           </div>
         </section>}
 
-        <div className="reading-scene" hidden={!entered}>
+        <div className={"reading-scene reading-phase-" + phase} hidden={!entered}>
         {entered && <button type="button" className="scene-back" onClick={() => { reset(); setEntered(false); window.scrollTo(0, 0); }}>{language === "en" ? "← Return to the Fool" : "← 返回愚者"}</button>}
         <section id="reading-camera" className="workbench" aria-label={t(language, "cameraTitle")}>
           <div className="stage-header">
@@ -523,7 +530,7 @@ export default function App() {
               aria-label={t(language, "observationTitle")}
             />
             {phase === "idle" && <div className="camera-placeholder"><span className="placeholder-icon">◎</span><p>{t(language, "cameraIdle")}</p><small>{t(language, "cameraHint")}</small></div>}
-            {phase === "analyzing" && <div className="processing-layer" role="status">{t(language, "analyzing")}<small>{t(language, "analyzingHint")}</small></div>}
+            {phase === "analyzing" && <div className="processing-layer fool-processing" role="status"><div className="oracle-orbit" aria-hidden="true"><span>✦</span></div><span className="oracle-stage">{language === "en" ? "THE READING" : "解读之时"}</span><strong>{t(language, "analyzing")}</strong><small>{t(language, "analyzingHint")}</small></div>}
             {phase === "camera" && (
               <div className="face-guide-layer">
                 {guideMode === "front"
@@ -588,8 +595,8 @@ export default function App() {
         </section>
 
         {analysis && phase === "result" && (
-          <section className="report" aria-live="polite">
-            <div className="stage-header"><div><span className="step-label">{language === "en" ? "YOUR FACE READING" : "你的面相解读"}</span><h2>{language === "en" ? "Your life reading" : "人生面相解读"}</h2></div></div>
+          <section className="report fool-report" aria-live="polite">
+            <div className="stage-header"><div><span className="step-label">{language === "en" ? "YOUR FACE READING" : "你的面相解读"}</span><h2 ref={reportHeading} tabIndex={-1}>{language === "en" ? "Your life reading" : "人生面相解读"}</h2></div></div>
             {analysis.status === "ok" && reading && (
               <div className="reading-mode-switch" role="group" aria-label={language === "en" ? "Report detail level" : "报告版本"}>
                 <button type="button" aria-pressed={reportMode === "brief"}

@@ -501,3 +501,29 @@ footer a { color: #bfe6c8; text-decoration: underline; text-underline-offset: 3p
  .scene-home footer { position:relative; margin-top:-50px; }
 }
 @media(prefers-reduced-motion:reduce) { .scene-shell *, .scene-shell *::before, .scene-shell *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; } }
+
+/* M17.3: analysis follows actual inference state, never a staged timer. */
+.fool-processing { background:radial-gradient(ellipse at center,#27211aed,#100f10fa 75%); color:#eadbc3; gap:10px; }
+.oracle-orbit { width:clamp(68px,18vw,108px); aspect-ratio:1; position:relative; display:grid; place-items:center; margin:0 0 8px; border-radius:50%; border:1px solid #c5a16c55; }
+.oracle-orbit::before,.oracle-orbit::after { content:""; position:absolute; inset:8px; border:1px solid transparent; border-top-color:#dfbd80; border-bottom-color:#80613a; border-radius:50%; animation:oracle-turn 3s linear infinite; }
+.oracle-orbit::after { inset:17px; animation-direction:reverse; animation-duration:5s; border-top-color:#ad9162; border-bottom-color:transparent; }
+.oracle-orbit span { font-size:25px; color:#e1bd81; }
+.oracle-stage { font-size:10px; letter-spacing:.25em; color:#c7a76e; }
+.fool-processing strong { font:500 clamp(16px,3vw,22px)/1.35 Georgia,"Songti SC",serif; }
+.fool-processing small { color:#c7bbaa; margin:0; max-width:30ch; }
+@keyframes oracle-turn { to { transform:rotate(360deg); } }
+.fool-report { background:#1a1715; border-color:#50422f; animation:report-reveal .55s cubic-bezier(.2,.8,.2,1) both; }
+.fool-report .stage-header .step-label { color:#c7a76e; }
+.fool-report .stage-header h2 { color:#ecdfca; font:400 clamp(27px,5vw,40px)/1.2 Georgia,"Songti SC",serif; scroll-margin-top:24px; }
+.fool-report .reading-mode-switch { background:#100f10; border-color:#514331; }
+.fool-report .reading-mode-switch button { color:#d0c0a6; }
+.fool-report .reading-mode-switch button[aria-pressed=true] { color:#20170e; background:#dfbd80; }
+.fool-report .life-reading-brief { background:linear-gradient(145deg,#28221b,#1d1a17); color:#e8ddcc; border:1px solid #655136; }
+.fool-report .life-reading-intro { border-color:#594933; }
+.fool-report .life-reading-intro span,.fool-report .life-reading-number,.fool-report .life-reading-segment h5 { color:#d0af77; }
+.fool-report .life-reading-intro p,.fool-report .life-reading-footnote { color:#c4b8a5; }
+.fool-report .life-reading-card,.fool-report .life-reading-no-match { color:#e8ddcc; background:#171513; border-color:#554732; }
+.fool-report .life-reading-segment { border-color:#463b2c; }
+.fool-report .life-reading-segment p { color:#ded2c0; }
+@keyframes report-reveal { from {opacity:0;transform:translateY(12px)} to {opacity:1;transform:none} }
+@media(prefers-reduced-motion:reduce) { .oracle-orbit::before,.oracle-orbit::after,.fool-report { animation:none !important; } }
