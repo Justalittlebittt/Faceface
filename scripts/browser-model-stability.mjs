@@ -51,6 +51,8 @@ try {
   page.on("pageerror", error => failures.push(error.message));
   await page.goto(origin, { waitUntil: "domcontentloaded" });
   await page.getByRole("button", { name: "Switch language / 切换语言" }).click();
+  await page.getByRole("button", {name:"开始我的解读"}).click();
+  await page.locator("#reading-camera").waitFor({state:"visible"});
 
   // Decode public test fixture in the browser. Canvas generates temporary
   // non-personal image variants; none is checked in or uploaded.

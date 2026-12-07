@@ -52,6 +52,19 @@ export default function App() {
   const requestRef = useRef(0);
   const [language, setLanguage] = useState<Language>("en");
   const [phase, setPhase] = useState<Phase>("idle");
+  const [entered, setEntered] = useState(false);
+  const [transitioning, setTransitioning] = useState(false);
+  const sceneTimer = useRef<number | null>(null);
+  const sceneHeading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => () => { if (sceneTimer.current !== null) window.clearTimeout(sceneTimer.current); }, []);
+  const enterReading = () => {
+    if (transitioning || entered) return;
+    const finish = () => { setEntered(true); setTransitioning(false); sceneTimer.current = null; window.scrollTo(0, 0); };
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { finish(); return; }
+    setTransitioning(true);
+    sceneTimer.current = window.setTimeout(finish, 520);
+  };
+  useEffect(() => { if (entered) sceneHeading.current?.focus({ preventScroll: true }); }, [entered]);
   const [analysis, setAnalysis] = useState<Analysis | null>(null);
   // Retain only the previous summary of user-chosen local analysis, never an
   // earlier photo or landmark array. Reset/pagehide discards this comparison.
@@ -457,14 +470,14 @@ export default function App() {
   };
 
   return (
-    <div className="site-shell">
+    <div className={"site-shell scene-shell" + (!entered ? " scene-home" : " scene-reading") + (transitioning ? " scene-departing" : "")}>
       <header className="masthead">
         <div className="brand">faceface<span className="brand-dot">.</span></div>
         <div className="header-controls"><span className="version-chip">{t(language, "version")}</span><button className="lang-switch" type="button" aria-label="Switch language / 切换语言" onClick={() => setLanguage(value => value === "en" ? "zh" : "en")}>{t(language, "switchLanguage")}</button></div>
       </header>
 
       <main>
-        <section className="hero fool-hero">
+        {!entered && <section className="hero fool-hero">
           <div className="fool-visual" aria-hidden="true">
             <img src="./faceface-fool-v1.webp" alt="" width={900} height={1350}
               onError={event => { event.currentTarget.hidden = true; }} />
@@ -473,13 +486,15 @@ export default function App() {
             <p className="eyebrow">{t(language, "eyebrow")}</p>
             <h1>{t(language, "heroFirst")}<br /><em>{t(language, "heroSecond")}</em></h1>
             <p className="subtitle">{t(language, "subtitle")}</p>
-            {phase === "idle" && <a className="fool-cta" href="#reading-camera">{language === "en" ? "Reveal my reading" : "开始我的解读"} <span aria-hidden="true">↓</span></a>}
+            <button type="button" className="fool-cta" disabled={transitioning} onClick={enterReading}>{language === "en" ? "Reveal my reading" : "开始我的解读"} <span aria-hidden="true">→</span></button>
           </div>
-        </section>
+        </section>}
 
+        <div className="reading-scene" hidden={!entered}>
+        {entered && <button type="button" className="scene-back" onClick={() => { reset(); setEntered(false); window.scrollTo(0, 0); }}>{language === "en" ? "← Return to the Fool" : "← 返回愚者"}</button>}
         <section id="reading-camera" className="workbench" aria-label={t(language, "cameraTitle")}>
           <div className="stage-header">
-            <div><span className="step-label">{t(language, "cameraStep")}</span><h2>{t(language, "cameraTitle")}</h2></div>
+            <div><span className="step-label">{t(language, "cameraStep")}</span><h2 ref={sceneHeading} tabIndex={-1}>{t(language, "cameraTitle")}</h2></div>
             <span className="privacy-mark">{t(language, "privateLabel")}</span>
           </div>
           <div
@@ -907,7 +922,9 @@ export default function App() {
             )}
           </section>
         )}
+        </div>
       </main>
+      <div className="scene-veil" aria-hidden="true" />
       <footer><span>{t(language, "footer")}</span><a href="./privacy.html">{t(language, "privacyLink")}</a></footer>
     </div>
   );

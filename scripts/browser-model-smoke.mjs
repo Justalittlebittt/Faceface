@@ -110,17 +110,20 @@ try {
   if (!robots?.includes("noindex")) throw new Error("Preview must remain noindex");
   // The actual international preview defaults to English, without persistent storage.
   const initialHeading = await page.locator(".hero h1").textContent();
-  if (!initialHeading?.includes("Discover your face")) throw new Error("English must be default");
+  if (!initialHeading?.includes("You don't have to")) throw new Error("English must be default");
   await page.getByRole("button", { name: "Switch language / 切换语言" }).click();
   const localHeading = await page.locator(".hero h1").textContent();
-  if (!localHeading?.includes("看面相")) throw new Error("Chinese UI toggle failed");
+  if (!localHeading?.includes("你无需")) throw new Error("Chinese UI toggle failed");
+  if (await page.locator("#reading-camera").isVisible()) throw new Error("Camera scene visible before entry");
+  await page.getByRole("button", {name:"开始我的解读"}).click();
+  await page.locator("#reading-camera").waitFor({state:"visible"});
   if (engine === "webkit") {
     // WebKit's headless CanvasCaptureStream fixture may not deliver frames.
     // This tests the real model on the actual picture via our optional local-file
     // path, while Chromium still tests the camera/video flow above.
     await page.locator('input[aria-label="从本地选择照片"]').setInputFiles("dist/ci-portrait.jpg");
   } else {
-    await page.getByRole("button", { name: "开启前置摄像头" }).click();
+    await page.getByRole("button", { name: "开始解读 · 开启相机" }).click();
     await page.getByRole("button", { name: "拍摄并本地分析" }).waitFor({ timeout: 15000 });
     await page.waitForFunction(() => {
       const video = document.querySelector("video");

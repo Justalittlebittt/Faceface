@@ -469,3 +469,35 @@ footer a { color: #bfe6c8; text-decoration: underline; text-underline-offset: 3p
   .fool-hero h1 { font-size: clamp(34px,9vw,48px); }
   .fool-cta { width: 100%; }
 }
+
+/* M17.2: scene-based entry; preserve existing camera permission and guide. */
+.scene-shell { position:relative; }
+.scene-home { max-width:none; padding:0; min-height:100svh; }
+.scene-home .masthead { position:absolute; top:0; left:0; right:0; z-index:3; padding:0 clamp(20px,5vw,80px); border:0; }
+.scene-home .fool-hero { min-height:100svh; margin:0; border:0; border-radius:0; padding:110px clamp(24px,9vw,150px) 65px; grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+.scene-home .fool-visual { inset:0 0 0 40%; }
+.scene-home .fool-visual img { object-position:center 37%; }
+.scene-home .fool-copy { max-width:660px; }
+.scene-home footer { position:absolute; bottom:0; left:0; right:0; border:0; padding:12px clamp(20px,5vw,80px); z-index:2; }
+.reading-scene[hidden] { display:none; }
+.scene-back { background:none; border:0; color:#c9ad79; min-height:44px; padding:8px 0; margin:8px 0; }
+.scene-reading .reading-scene { animation:scene-enter .48s cubic-bezier(.2,.8,.2,1) both; }
+.scene-veil { position:fixed; inset:0; pointer-events:none; z-index:20; background:#100f10; opacity:0; }
+.scene-departing .fool-copy { animation:scene-copy-out .28s ease both; }
+.scene-departing .fool-visual { animation:scene-push .52s cubic-bezier(.3,.1,.6,1) both; }
+.scene-departing .scene-veil { animation:scene-cover .52s ease-in both; }
+.scene-reading .scene-veil { animation:scene-uncover .48s ease-out both; }
+@keyframes scene-copy-out { to { opacity:0; transform:translateY(-9px); } }
+@keyframes scene-push { to { transform:scale(1.12); } }
+@keyframes scene-cover { 0%,20% {opacity:0} 100% {opacity:1} }
+@keyframes scene-uncover { from {opacity:1} to {opacity:0} }
+@keyframes scene-enter { from {opacity:0;transform:translateY(10px)} to {opacity:1;transform:none} }
+@media(max-width:650px) {
+ .scene-home .fool-hero { padding:56px 24px 65px; min-height:100svh; justify-content:center; }
+ .scene-home .fool-visual { position:relative; inset:auto; height:clamp(220px,44svh,420px); margin:0 -24px -35px; }
+ .scene-home .fool-copy { padding-top:0; }
+ .scene-home .masthead { min-height:56px; padding:0 20px; }
+ .scene-home .version-chip { display:none; }
+ .scene-home footer { position:relative; margin-top:-50px; }
+}
+@media(prefers-reduced-motion:reduce) { .scene-shell *, .scene-shell *::before, .scene-shell *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; } }
