@@ -1,0 +1,557 @@
+{
+  "milestone": "M19.3",
+  "method": "Manual model-assisted semantic screening of both accessible Shidian chapter texts, paraphrased candidate descriptions only; not official Cangjie execution, not exhaustive extraction, not fixed-edition verification.",
+  "sources": {
+    "upper": {
+      "work": "新刊图相麻衣相法",
+      "edition": "明·佚名，识典古籍电子转录；非1925固定底本",
+      "section": "上卷",
+      "url": "https://www.shidianguji.com/book/NGJ89241199903149974518/chapter/1mk415hvk47qr"
+    },
+    "lower": {
+      "work": "新刊图相麻衣相法",
+      "edition": "同书异于1925固定底本",
+      "section": "卷下",
+      "url": "https://www.shidianguji.com/book/NGJ89241199903149974518/chapter/1lq8kgwg2g56c"
+    },
+    "parallel": {
+      "work": "麻衣相法",
+      "edition": "WUGUO电子正文，版本未确定，仅对照",
+      "section": "卷二 相鼻相口",
+      "url": "https://wuguo.org/novel/460/chapter/24897"
+    }
+  },
+  "candidates": [
+    {
+      "id": "M193-001",
+      "source": "upper",
+      "webLineLocator": "41",
+      "description_zh": "三段比例相近",
+      "metricCandidates": [
+        "face.upper-zone",
+        "face.middle-zone",
+        "face.lower-zone"
+      ],
+      "classification": "context",
+      "limit": "完整传统三停边界未测，近似区段仅背景",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-002",
+      "source": "upper",
+      "webLineLocator": "51",
+      "description_zh": "额部兼方且宽",
+      "metricCandidates": [
+        "forehead.width",
+        "face.contour"
+      ],
+      "classification": "extension",
+      "limit": "额部形状需独立指标，整体轮廓不能代替额形",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-003",
+      "source": "upper",
+      "webLineLocator": "58",
+      "description_zh": "额部高耸",
+      "metricCandidates": [
+        "forehead.relief",
+        "forehead.height"
+      ],
+      "classification": "blocked",
+      "limit": "高度与立体形态含义未消歧",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-004",
+      "source": "upper",
+      "webLineLocator": "60,398",
+      "description_zh": "颏部方圆",
+      "metricCandidates": [
+        "chin.contour"
+      ],
+      "classification": "extension",
+      "limit": "方圆不能由下颌宽度代替",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-005",
+      "source": "upper",
+      "webLineLocator": "68",
+      "description_zh": "鼻尖丰大",
+      "metricCandidates": [
+        "nose.tip"
+      ],
+      "classification": "extension",
+      "limit": "鼻翼宽度不能代替鼻尖",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-006",
+      "source": "upper",
+      "webLineLocator": "109",
+      "description_zh": "眼形纵横延展并带神彩",
+      "metricCandidates": [
+        "eyes.openness",
+        "eyes.width"
+      ],
+      "classification": "partial",
+      "limit": "神彩不可测，不能只用眼睑比例确认组合",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-007",
+      "source": "upper",
+      "webLineLocator": "146,168",
+      "description_zh": "鼻梁低或高",
+      "metricCandidates": [
+        "nose.bridge"
+      ],
+      "classification": "blocked",
+      "limit": "不具备立体测量",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-008",
+      "source": "upper",
+      "webLineLocator": "148",
+      "description_zh": "下部面区较长",
+      "metricCandidates": [
+        "face.lower-zone"
+      ],
+      "classification": "context",
+      "limit": "近似下段与古代分界不同",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-009",
+      "source": "upper",
+      "webLineLocator": "199",
+      "description_zh": "额尖与耳反组合",
+      "metricCandidates": [
+        "forehead.width",
+        "ear.shape"
+      ],
+      "classification": "blocked",
+      "limit": "耳部排除，尖形非宽度",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-010",
+      "source": "upper",
+      "webLineLocator": "226",
+      "description_zh": "印堂宽度窄",
+      "metricCandidates": [
+        "brow.spacing"
+      ],
+      "classification": "deferred",
+      "limit": "印堂区域与眉间距不完全等同",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-011",
+      "source": "upper",
+      "webLineLocator": "248",
+      "description_zh": "脸大与鼻小的组合",
+      "metricCandidates": [
+        "nose.width",
+        "nose.length",
+        "face.aspect"
+      ],
+      "classification": "partial",
+      "limit": "绝对脸大小不可由单张图推断；鼻小未明确纵横尺度",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-012",
+      "source": "upper",
+      "webLineLocator": "250",
+      "description_zh": "鼻部瘦与面部丰满的组合",
+      "metricCandidates": [
+        "nose.width",
+        "cheek.relief"
+      ],
+      "classification": "blocked",
+      "limit": "体积非平面宽度",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-013",
+      "source": "upper",
+      "webLineLocator": "383",
+      "description_zh": "两眼形态存在差异",
+      "metricCandidates": [
+        "eyes.asymmetry"
+      ],
+      "classification": "extension",
+      "limit": "古文此处残缺，具体差异含义未明",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-014",
+      "source": "upper",
+      "webLineLocator": "453",
+      "description_zh": "眉棱骨突起",
+      "metricCandidates": [
+        "brow.ridge"
+      ],
+      "classification": "blocked",
+      "limit": "正面2D不能测立体骨骼",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-015",
+      "source": "upper",
+      "webLineLocator": "537",
+      "description_zh": "眼周可见较多眼白",
+      "metricCandidates": [
+        "eyes.sclera"
+      ],
+      "classification": "deferred",
+      "limit": "需要眼白分割及视线控制",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-016",
+      "source": "upper",
+      "webLineLocator": "551",
+      "description_zh": "唇薄与唇掀",
+      "metricCandidates": [
+        "mouth.lip"
+      ],
+      "classification": "partial",
+      "limit": "厚度可局部测量，唇掀未测且原句重复",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-017",
+      "source": "lower",
+      "webLineLocator": "15",
+      "description_zh": "方额及宽脸组合",
+      "metricCandidates": [
+        "forehead.width",
+        "face.aspect"
+      ],
+      "classification": "extension",
+      "limit": "额部方形未测；宽脸仅相对比率",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-018",
+      "source": "lower",
+      "webLineLocator": "27",
+      "description_zh": "鼻梁低塌",
+      "metricCandidates": [
+        "nose.bridge"
+      ],
+      "classification": "blocked",
+      "limit": "立体鼻梁不可可靠测",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-019",
+      "source": "lower",
+      "webLineLocator": "31",
+      "description_zh": "发际齐整且额宽",
+      "metricCandidates": [
+        "forehead.width",
+        "forehead.height"
+      ],
+      "classification": "blocked",
+      "limit": "真实发际线未测",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-020",
+      "source": "lower",
+      "webLineLocator": "46",
+      "description_zh": "眼大并显露眼睛",
+      "metricCandidates": [
+        "eyes.openness",
+        "eyes.width",
+        "eyes.sclera"
+      ],
+      "classification": "partial",
+      "limit": "眼球大小、显露范围不可从开合比例直接确认",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-021",
+      "source": "lower",
+      "webLineLocator": "48",
+      "description_zh": "上部宽而下部尖",
+      "metricCandidates": [
+        "forehead.width",
+        "chin.contour"
+      ],
+      "classification": "extension",
+      "limit": "需要两区域独立轮廓；文本跨图处",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-022",
+      "source": "lower",
+      "webLineLocator": "50",
+      "description_zh": "额尖且鼻小",
+      "metricCandidates": [
+        "forehead.width",
+        "nose.width",
+        "nose.length"
+      ],
+      "classification": "extension",
+      "limit": "额尖未测；鼻大小语义尚不确定",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-023",
+      "source": "lower",
+      "webLineLocator": "60,85,156",
+      "description_zh": "宽口与其他外观条件",
+      "metricCandidates": [
+        "mouth.width"
+      ],
+      "classification": "partial",
+      "limit": "仅宽度可观察；不能删掉完整组合的其他条件",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-024",
+      "source": "lower",
+      "webLineLocator": "76",
+      "description_zh": "眼部外形圆",
+      "metricCandidates": [
+        "eyes.openness",
+        "eyes.width"
+      ],
+      "classification": "partial",
+      "limit": "圆形轮廓与开合比例不等价",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-025",
+      "source": "lower",
+      "webLineLocator": "78",
+      "description_zh": "颧部立体突出",
+      "metricCandidates": [
+        "cheek.relief"
+      ],
+      "classification": "blocked",
+      "limit": "不能用平面宽度代替",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-026",
+      "source": "lower",
+      "webLineLocator": "79",
+      "description_zh": "鼻尖形态尖与额低",
+      "metricCandidates": [
+        "nose.tip",
+        "forehead.height"
+      ],
+      "classification": "blocked",
+      "limit": "两项尚不可用",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-027",
+      "source": "lower",
+      "webLineLocator": "93,107",
+      "description_zh": "圆脸意象",
+      "metricCandidates": [
+        "face.aspect",
+        "face.contour"
+      ],
+      "classification": "existing_overlap",
+      "limit": "已有宽长比例关联；不能确认完整圆形",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-028",
+      "source": "lower",
+      "webLineLocator": "130",
+      "description_zh": "头面宽且厚",
+      "metricCandidates": [
+        "face.aspect",
+        "cheek.relief"
+      ],
+      "classification": "partial",
+      "limit": "厚度未测；头部非脸部比例",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-029",
+      "source": "lower",
+      "webLineLocator": "179",
+      "description_zh": "三角眼形",
+      "metricCandidates": [
+        "eyes.tilt",
+        "eyes.openness"
+      ],
+      "classification": "extension",
+      "limit": "需要轮廓测量，不能用角度或开合替代",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-030",
+      "source": "lower",
+      "webLineLocator": "273",
+      "description_zh": "头尖且额窄",
+      "metricCandidates": [
+        "forehead.width"
+      ],
+      "classification": "extension",
+      "limit": "头形未测；额宽待研究",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-031",
+      "source": "lower",
+      "webLineLocator": "281",
+      "description_zh": "扁平口形",
+      "metricCandidates": [
+        "mouth.lip",
+        "mouth.width"
+      ],
+      "classification": "partial",
+      "limit": "扁形语义及轮廓未核对，不等于薄唇",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-032",
+      "source": "lower",
+      "webLineLocator": "311",
+      "description_zh": "鼻尖直齐",
+      "metricCandidates": [
+        "nose.tip"
+      ],
+      "classification": "extension",
+      "limit": "需确定轮廓语义和测量方法",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    },
+    {
+      "id": "M193-033",
+      "source": "lower",
+      "webLineLocator": "315",
+      "description_zh": "平直眉线及其他条件",
+      "metricCandidates": [
+        "brow.shape"
+      ],
+      "classification": "deferred",
+      "limit": "修饰干扰，复合条件未测",
+      "sourceStatus": "alternate_edition_text_only",
+      "fixedEditionPage": null,
+      "reviewStatus": "needs_fixed_scan_review",
+      "publish": false
+    }
+  ],
+  "counts": {
+    "context": 2,
+    "extension": 10,
+    "blocked": 9,
+    "partial": 8,
+    "deferred": 3,
+    "existing_overlap": 1
+  },
+  "parallelCheck": {
+    "source": "parallel",
+    "locators": "相鼻、相口、相唇 sections",
+    "note": "Independent text confirms related shape themes are present; edition unknown and exact passages not merged. No new verified source claims."
+  },
+  "newProductionCards": 0
+}
