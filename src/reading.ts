@@ -84,58 +84,9 @@ export type FaceReading = {
   evidenceNotice: string;
 };
 
-const englishSource: Record<string, { organ: string; title: string; gloss: string; caveat: string }> = {
-  "MY25-EYE-01": {
-    organ: "Eyes", title: "Observation Officer (historical term)",
-    gloss: "Or slender and long [descriptive gloss]",
-    caveat: "Modern eyelid-opening ratios cannot establish the ancient text's shape criteria."
-  },
-  "MY25-MOUTH-01": {
-    organ: "Mouth", title: "Intake Officer (historical term)",
-    gloss: "The mouth should be square and broad [descriptive gloss]",
-    caveat: "Mouth width alone does not establish the shape described in the classical text."
-  },
-  "MY25-NOSE-01": {
-    organ: "Nose", title: "Discernment Officer (historical term)",
-    gloss: "The bridge should be upright and straight [descriptive gloss]",
-    caveat: "Nostril width cannot stand in for a direct observation of the entire nasal bridge."
-  },
-  "MY25-MOUTH-ARC-01": {
-    organ: "Mouth", title: "Illustrated mouth shapes (historical chart)",
-    gloss: "Upturned crescent-shaped mouth [illustration label; explanatory gloss]",
-    caveat: "The illustration depicts an entire mouth shape. A still photo only measures current mouth-corner tilt, which changes with smiling and cannot confirm the illustrated type."
-  },
-  "MY25-EYE-OX-01": {
-    organ: "Eyes", title: "Ox-eye illustration (historical chart)",
-    gloss: "Ox eyes: large eyes with rounded pupils [interpretive gloss]",
-    caveat: "Only the ratio of eyelid opening to width is measured; an ancient animal-shaped eye chart is not fully established."
-  },
-  "MY25-MOUTH-OX-01": {
-    organ: "Mouth", title: "Ox-mouth illustration (historical chart)",
-    gloss: "Ox mouth: thick and full lips [interpretive gloss]",
-    caveat: "Two photographic metrics can align locally, but opening the mouth, expression, cosmetics and lens angle change the observed shape."
-  },
-  "MY25-FACE-ROUND-01": {
-    organ: "Face", title: "Facial outline (historical text)",
-    gloss: "Round and lustrous face [brief contextual gloss]",
-    caveat: "Only the width-to-height direction is observed. A broad photo ratio cannot establish the complete rounded contour or luster of the original wording."
-  },
-  "MY25-NOSE-LONG-01": {
-    organ: "Nose", title: "Nose proportions (historical verse)",
-    gloss: "Long nose associated with longevity [historical belief, not fact]",
-    caveat: "This is one two-dimensional ratio, not a nasal-bridge assessment, a health indicator, or a lifespan prediction."
-  },
-  "MY25-CHIN-WIDE-01": {
-    organ: "Chin", title: "Three Talents and Three Sections",
-    gloss: "Chin as Earth; broadly square [partial descriptive gloss]",
-    caveat: "Jaw width relative to cheekbones does not demonstrate a square chin. This traditional description does not predict wealth."
-  },
-  "MY25-MOUTH-CATFISH-01": {
-    organ: "Mouth", title: "Catfish-mouth illustration (historical chart)",
-    gloss: "Catfish mouth: broad opening and lowered corners [partial illustrated description]",
-    caveat: "The drawing additionally describes pointed corners and lips; broad mouth width plus lowered corners cannot establish the full illustration. Expression can change the photo. The text's pejorative fortune statements are historical prejudice, not an assessment of the person."
-  }
-};
+import content from "./knowledge/report-content-v1.json" with { type: "json" };
+const englishSource = Object.fromEntries(content.cards.map(card => [card.id, card.english]));
+
 
 const cards = catalog.cards as SourceCard[];
 // Every condition is an experimental *observable direction*, not a numeric
