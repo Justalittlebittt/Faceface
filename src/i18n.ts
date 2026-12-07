@@ -120,7 +120,7 @@ export const copy = {
     heroFirst: "你无需",
     heroSecond: "开口。",
     subtitle: "从你的面孔出发，探索过往、内在自我与未来的可能。免费、本地处理照片；传统文化象征解读，并非事实判断或命运预测。",
-    cameraStep: "01 / CAMERA",
+    cameraStep: "01 / 注视",
     cameraTitle: "开启你的解读",
     privateLabel: "◌ 设备本地分析",
     cameraIdle: "相机尚未开启",
