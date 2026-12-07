@@ -616,53 +616,47 @@ export default function App() {
                   <div className="life-reading-brief" aria-label={language === "en" ? "Short life reading" : "简要面相解读"}>
                     <div className="life-reading-intro">
                       <span>{language === "en" ? "A READING OF LIFE'S CHAPTERS" : "生平与未来的传统解读"}</span>
-                      <h3>{language === "en" ? "Your story, through an old lens" : "从面相意象，看人生篇章"}</h3>
+                      <h3>{language === "en" ? "Three chapters of reflection" : "属于你的三个探索篇章"}</h3>
                       <p>{language === "en"
                         ? "These are possible interpretations, not known facts about your past or dependable predictions of your future."
                         : "以下是传统面相主题的可能解读，不是已知的过去事实，也不是可靠的未来预言。"}</p>
                     </div>
-                    <section className="life-reading-segment" aria-label={language === "en" ? "Your visible features" : "你的面部形态"}>
-                      <h4>{language === "en" ? "Your visible features" : "你的面部形态"}</h4>
-                      <p>{reading.patternSummary}</p>
-                    </section>
                     {reading.lifeNarratives.length ? (
-                      <div className="life-reading-card-list">
-                        {reading.lifeNarratives.map((item,index) => {
-                          const evidence = reading.featuredLinks.find(link => link.cardId === item.sourceCardId);
-                          return (
-                            <article className="life-reading-card" key={item.sourceCardId}>
-                              <span className="life-reading-number">{String(index + 1).padStart(2,"0")}</span>
-                              <h4>{item.title}</h4>
-                              {evidence && <div className="life-reading-segment">
-                                <h5>{language === "en" ? "Observed basis" : "对应的形态依据"}</h5>
-                                <p>{language === "en"
-                                  ? "This photo shows: " + evidence.observation + ". The checked text uses a description meaning “" +
-                                    (evidence.historicalGloss ?? evidence.historicalTerm) +
-                                    "” for a partly similar appearance; the complete historical type is not confirmed."
-                                  : "本次照片观察到：" + evidence.observation + "。其外形与已核对古籍中的「" +
-                                    evidence.historicalTerm + "」局部相似，但不足以确认完整相型。"}</p>
-                              </div>}
-                              <div className="life-reading-segment">
-                                <h5>{language === "en" ? "Traditional theme" : "传统解读主题"}</h5>
-                                <p>{item.temperament}</p>
+                      <div className="life-reading-chapters">
+                        {([
+                          ["01", language === "en" ? "Reflecting on the past" : "回顾过往", "retrospective"],
+                          ["02", language === "en" ? "Inner self · symbolic themes" : "内在自我 · 象征主题", "temperament"],
+                          ["03", language === "en" ? "Looking ahead · reflection" : "展望未来 · 生活启发", "outlook"]
+                        ] as const).map(([number, title, field]) => (
+                          <section className="life-chapter" key={field}>
+                            <span className="life-reading-number">{number}</span>
+                            <h4>{title}</h4>
+                            {reading.lifeNarratives.map(item => (
+                              <div className="life-chapter-theme" key={item.sourceCardId}>
+                                <h5>{item.title}</h5><p>{item[field]}</p>
                               </div>
-                              <div className="life-reading-segment">
-                                <h5>{language === "en" ? "Reflecting on the past" : "回顾过往 · 自我思考"}</h5>
-                                <p>{item.retrospective}</p>
-                              </div>
-                              <div className="life-reading-segment">
-                                <h5>{language === "en" ? "Looking ahead · reflection" : "展望未来 · 生活启发"}</h5>
-                                <p>{item.outlook}</p>
-                              </div>
-                            </article>
-                          );
-                        })}
+                            ))}
+                          </section>
+                        ))}
                       </div>
                     ) : (
                       <p className="life-reading-no-match">{language === "en"
-                        ? "Your visible features are described above. No specific traditional theme matches these measurements closely enough."
-                        : "上方是本次照片的形态观察；这些比例暂无足够明确的传统主题对应。"}</p>
+                        ? "No specific traditional theme matches these measurements closely enough."
+                        : "这些比例暂无足够明确的传统主题对应。"}</p>
                     )}
+                    <section className="life-reading-segment life-reading-basis" aria-label={language === "en" ? "Your visible features" : "你的面部形态"}>
+                      <h4>{language === "en" ? "Your visible features" : "你的面部形态"}</h4>
+                      <p>{reading.patternSummary}</p>
+                      {reading.lifeNarratives.map(item => {
+                        const evidence = reading.featuredLinks.find(link => link.cardId === item.sourceCardId);
+                        return evidence ? (
+                          <div className="life-reading-segment" key={item.sourceCardId}>
+                            <h5>{language === "en" ? "Observed basis" : "对应的形态依据"} · {item.title}</h5>
+                            <p>{evidence.observation}</p>
+                          </div>
+                        ) : null;
+                      })}
+                    </section>
                     <p className="life-reading-footnote">{language === "en"
                       ? "Does any part feel familiar? Compare it with what really happened. A resemblance cannot establish that face reading works."
                       : "哪些描述与你的经历相似？请结合真实经历自行核对；描述相似并不能证明面相预测准确。"}</p>

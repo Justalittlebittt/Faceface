@@ -22,3 +22,17 @@ for(const [name,patch,expected] of scenarios) test("quick report: "+name,()=>{
  assert.equal(reading.lifeNarratives.length,expected.length);
  }
 });
+
+test("chapter-first export keeps past, symbolic self, future and observations in order",()=>{
+ const descriptors=Object.entries({...baseline,"nose.length":.28,"jaw.width":.83}).map(([id,ratio])=>({id,ratio,region:id.split(".")[0],measurement:id,text:id+" "+ratio,caveat:"synthetic",certainty:"clear"}));
+ for(const language of ["en","zh"]){
+  const reading=makeReading({status:"ok",message:"synthetic",descriptors},language);
+  const output=shortLifeReadingAsText(reading,language);
+  const headings=language==="en"?["LOOKING BACK (POSSIBILITY)","TEMPERAMENT THEME","LOOKING AHEAD (POSSIBILITY)","YOUR VISIBLE FEATURES","OBSERVED BASIS:"]:["回看过往（推测）","性情主题","未来走势（推测）","你的面部形态","对应的形态依据："];
+  const positions=headings.map(x=>output.indexOf(x));
+  assert.ok(positions.every((x,i)=>x>=0&&(i===0||x>positions[i-1])));
+  for(const item of reading.lifeNarratives){
+   for(const field of ["retrospective","temperament","outlook"]) assert.equal(output.split(item[field]).length-1,1);
+  }
+ }
+});

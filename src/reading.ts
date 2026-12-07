@@ -360,29 +360,26 @@ export function shortLifeReadingAsText(reading: FaceReading, language: Language 
       "传统相术主题的推演，不代表已知晓你的过往，也不保证未来预测准确。",
     ""
   ];
-  parts.push(en ? "YOUR VISIBLE FEATURES" : "你的面部形态", reading.patternSummary, "");
   if (!reading.lifeNarratives.length) {
     parts.push(en
       ? "No specific traditional theme matches these measurements closely enough. We will not invent one."
-      : "这些照片比例暂无足够明确的传统主题对应；系统不会凭空编造过往。");
+      : "这些照片比例暂无足够明确的传统主题对应；系统不会凭空编造过往。", "");
   } else {
-    for(const item of reading.lifeNarratives){
-      const evidence = reading.featuredLinks.find(link => link.cardId === item.sourceCardId);
-      parts.push(item.title);
-      if (evidence) parts.push(en
-        ? "OBSERVED BASIS: This photo shows " + evidence.observation +
-          ". This partly resembles the checked historical description \"" +
-          (evidence.historicalGloss ?? evidence.historicalTerm) +
-          "\", but does not establish the complete historical type."
-        : "对应的形态依据：本次照片观察到" + evidence.observation +
-          "。与已核对古籍中的「" + evidence.historicalTerm +
-          "」仅有局部相似，不足以确认完整相型。");
-      parts.push(
-        (en?"TEMPERAMENT THEME: ":"性情主题：")+item.temperament,
-        (en?"LOOKING BACK (POSSIBILITY): ":"回看过往（推测）：")+item.retrospective,
-        (en?"LOOKING AHEAD (POSSIBILITY): ":"未来走势（推测）：")+item.outlook,
-        "");
+    const chapters = [
+      [en ? "LOOKING BACK (POSSIBILITY)" : "回看过往（推测）", "retrospective"],
+      [en ? "TEMPERAMENT THEME" : "性情主题", "temperament"],
+      [en ? "LOOKING AHEAD (POSSIBILITY)" : "未来走势（推测）", "outlook"]
+    ] as const;
+    for (const [title, field] of chapters) {
+      parts.push(title);
+      for (const item of reading.lifeNarratives) parts.push(item.title, item[field]);
+      parts.push("");
     }
+  }
+  parts.push(en ? "YOUR VISIBLE FEATURES" : "你的面部形态", reading.patternSummary, "");
+  for (const item of reading.lifeNarratives) {
+    const evidence = reading.featuredLinks.find(link => link.cardId === item.sourceCardId);
+    if (evidence) parts.push((en ? "OBSERVED BASIS: " : "对应的形态依据：") + item.title, evidence.observation, "");
   }
   parts.push(en
     ? "Check the past suggestions against your own experience. A resemblance does not validate the prediction. Open Detailed Reading for the exact original source and limitations."

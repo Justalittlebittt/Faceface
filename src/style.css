@@ -550,3 +550,14 @@ footer a { color: #bfe6c8; text-decoration: underline; text-underline-offset: 3p
 @media(prefers-reduced-motion:reduce) { .oracle-orbit::before,.oracle-orbit::after,.fool-report { animation:none !important; } }
 
 @media(prefers-reduced-motion:reduce) { .scene-veil { display:none !important; } }
+
+/* M18.1: chapter-first reading, with compact evidence after the narrative. */
+.life-reading-chapters { display:grid; gap:16px; margin-top:20px; }
+.life-chapter { padding:clamp(18px,4vw,27px); background:#171513; border:1px solid #554732; border-radius:12px; }
+.life-chapter h4 { margin:7px 0 15px; color:#ecdfca; font:400 clamp(23px,4vw,30px)/1.3 Georgia,"Songti SC",serif; }
+.life-chapter-theme + .life-chapter-theme { margin-top:16px; padding-top:16px; border-top:1px solid #463b2c; }
+.life-chapter-theme h5 { margin:0 0 7px; color:#d0af77; font-size:14px; font-weight:600; }
+.life-chapter-theme p { margin:0; color:#ded2c0; font-size:15px; line-height:1.8; }
+.life-reading-basis { margin-top:24px; padding-top:18px; }
+.life-reading-basis h4 { font-size:16px; font-weight:550; margin:0 0 10px; }
+.life-reading-basis p { font-size:13px; }
