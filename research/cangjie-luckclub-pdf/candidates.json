@@ -1,0 +1,1529 @@
+{
+  "source": {
+    "title": "麻衣神相",
+    "provider": "luckclub.cn 古籍典藏",
+    "edition": "未标校勘底本；现代汇编，不能等同1925年版本",
+    "scope": "用户上传23页PDF；物理页码从1开始",
+    "method": "GPT单次会话依次执行官方仓颉v2.5.0 Adler及五类提取器，非独立Agent或CLI运行",
+    "upstream": "https://github.com/kangarooking/cangjie-skill/tree/a28de55ba881b9928956a55048f743f7a9e3b23e",
+    "license": "用户提供；公开仓库仅保存独立归纳与短术语，不上传PDF或全文"
+  },
+  "candidates": [
+    {
+      "id": "F01",
+      "role": "frameworks",
+      "title": "相说总体次序",
+      "page": 3,
+      "task": "T01",
+      "summary": "骨格、五行与多种观察维度共同构成传统分类框架；没有现代判定算法。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "F02",
+      "role": "frameworks",
+      "title": "十观清单",
+      "page": 3,
+      "task": "T01",
+      "summary": "十观分威仪、精神、清浊、头圆、五岳三停、五官六府、腰背、手足、声音心田、形局五行；跨p3–7。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "F03",
+      "role": "frameworks",
+      "title": "五岳空间体系",
+      "page": 4,
+      "task": "T02",
+      "summary": "额、左右颧、鼻、地阁以山岳命名；象征性区域索引。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "F04",
+      "role": "frameworks",
+      "title": "三停分区",
+      "page": 4,
+      "task": "T02",
+      "summary": "上中下三段并列比较；传统边界不等于现有关键点分区。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "F05",
+      "role": "frameworks",
+      "title": "五官六府",
+      "page": 4,
+      "task": "T02",
+      "summary": "五官为眉眼耳鼻口；六府为额侧、颧区、地角边腮的分组（p4–5）。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "F06",
+      "role": "frameworks",
+      "title": "五行形局",
+      "page": 7,
+      "task": "T01",
+      "summary": "以五行与身体外观类别组织历史象征，非可验证人群分类。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "F07",
+      "role": "frameworks",
+      "title": "五法",
+      "page": 10,
+      "task": "T04",
+      "summary": "五类传统关注问题集中于眼、鼻、神、声音；书内包含例外，非有效人事决策方法。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "F08",
+      "role": "frameworks",
+      "title": "气色时序",
+      "page": 11,
+      "task": "T04",
+      "summary": "节气与五行色彩相配的传统理论；缺可复现测量，不能使用于健康判断。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "F09",
+      "role": "frameworks",
+      "title": "十二宫位",
+      "page": 14,
+      "task": "T05",
+      "summary": "十二名称与面部区域的历史定位索引。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "F10",
+      "role": "frameworks",
+      "title": "宫位详解组织",
+      "page": 16,
+      "task": "T06",
+      "summary": "各区域按形态、纹理和气色罗列，p16–21；混有现代措辞，不能认定古籍原文。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P01",
+      "role": "principles",
+      "title": "兼观而不孤立取相",
+      "page": 3,
+      "task": "T01",
+      "summary": "相说列多类观察维度；仅保留文化框架，不照其推断个人。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P02",
+      "role": "principles",
+      "title": "避免迎合",
+      "page": 3,
+      "task": "T01",
+      "summary": "原文要求不随对象而改变说法；用于忠实记录原文，不作人格判断。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P03",
+      "role": "principles",
+      "title": "头额形态",
+      "page": 4,
+      "task": "T01",
+      "summary": "头额方圆、宽窄、高低、扁塌、发际不齐；头部与额部应区分。",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "forehead.width",
+          "status": "candidate"
+        },
+        {
+          "id": "forehead.height",
+          "status": "unsupported"
+        },
+        {
+          "id": "forehead.relief",
+          "status": "unsupported"
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "role": "principles",
+      "title": "五岳形态组合",
+      "page": 4,
+      "task": "T02",
+      "summary": "颧、额、地阁、鼻的中正与轮廓条件；立体突出不能由平面比例替代。",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "forehead.width",
+          "status": "candidate"
+        },
+        {
+          "id": "chin.contour",
+          "status": "candidate"
+        },
+        {
+          "id": "cheek.relief",
+          "status": "unsupported"
+        },
+        {
+          "id": "nose.bridge",
+          "status": "unsupported"
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "role": "principles",
+      "title": "三停相对长短",
+      "page": 4,
+      "task": "T02",
+      "summary": "原文比较三段长短和均衡；没有数值阈值。",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "face.upper-zone",
+          "status": "existing_context"
+        },
+        {
+          "id": "face.middle-zone",
+          "status": "existing_context"
+        },
+        {
+          "id": "face.lower-zone",
+          "status": "existing_context"
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "role": "principles",
+      "title": "眉线与眼部分类",
+      "page": 4,
+      "task": "T02",
+      "summary": "眉线疏密、弯长与位置，眼形及眼白描述；妆容、视线影响，动物类名不可直接认定。",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "brow.shape",
+          "status": "deferred"
+        },
+        {
+          "id": "eyes.openness",
+          "status": "implemented"
+        },
+        {
+          "id": "eyes.width",
+          "status": "candidate"
+        },
+        {
+          "id": "eyes.sclera",
+          "status": "deferred"
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "role": "principles",
+      "title": "耳部形态",
+      "page": 4,
+      "task": "T02",
+      "summary": "耳廓、相对位置、厚薄等；首版排除耳部。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P08",
+      "role": "principles",
+      "title": "鼻部形态",
+      "page": 5,
+      "task": "T02",
+      "summary": "鼻部丰隆、直、偏斜、鼻孔显露等条件；非全部可由正面照片测量。",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "nose.width",
+          "status": "implemented"
+        },
+        {
+          "id": "nose.length",
+          "status": "implemented"
+        },
+        {
+          "id": "nose.bridge",
+          "status": "unsupported"
+        },
+        {
+          "id": "nose.tip",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "P09",
+      "role": "principles",
+      "title": "口部形态",
+      "page": 5,
+      "task": "T02",
+      "summary": "上下唇、口角形态、人中、露齿并列；组合条件不得自动拆为等价完整相型。",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "mouth.width",
+          "status": "implemented"
+        },
+        {
+          "id": "mouth.corner",
+          "status": "implemented"
+        },
+        {
+          "id": "mouth.lip",
+          "status": "implemented"
+        },
+        {
+          "id": "mouth.lip-balance",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "P10",
+      "role": "principles",
+      "title": "六府轮廓",
+      "page": 5,
+      "task": "T02",
+      "summary": "额侧、两颧、地角边腮形态；区域边界和深度需独立验证。",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "cheek.width",
+          "status": "candidate"
+        },
+        {
+          "id": "chin.contour",
+          "status": "candidate"
+        },
+        {
+          "id": "forehead.width",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "P11",
+      "role": "principles",
+      "title": "腰背胸腹",
+      "page": 5,
+      "task": "T03",
+      "summary": "身体宽厚、曲直、轮廓等，跨p5–6；非首版照片范围。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P12",
+      "role": "principles",
+      "title": "手足形态",
+      "page": 6,
+      "task": "T03",
+      "summary": "掌指纹理、厚薄与足部描述；非首版范围。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P13",
+      "role": "principles",
+      "title": "声音和举止",
+      "page": 6,
+      "task": "T03",
+      "summary": "书中声音、视线、举止为动态或非图像输入（p6–7）；不开发声音人格评分。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P14",
+      "role": "principles",
+      "title": "形局与色彩",
+      "page": 7,
+      "task": "T01",
+      "summary": "五行形局及色彩配合；历史分类，不作皮肤颜色价值判断。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P15",
+      "role": "principles",
+      "title": "五法例外",
+      "page": 10,
+      "task": "T04",
+      "summary": "书中承认部分眼神与神气说法有反例；不能视为统计验证。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P16",
+      "role": "principles",
+      "title": "切相歌",
+      "page": 10,
+      "task": "T04",
+      "summary": "多部位、步态及声音列举；古代断语仅存文化主题，非真人推断。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P17",
+      "role": "principles",
+      "title": "地域形俗",
+      "page": 10,
+      "task": "T04",
+      "summary": "地域观察偏好之历史描述；不用于族群评价。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P18",
+      "role": "principles",
+      "title": "气色的观察条件",
+      "page": 11,
+      "task": "T04",
+      "summary": "文本强调时序及观察情境；色彩会变化，不作健康或吉凶关联。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P19",
+      "role": "principles",
+      "title": "命宫形态",
+      "page": 16,
+      "task": "T06",
+      "summary": "眉间区域宽窄、纹理、凹凸等；p20重复，指宽尺度未校准。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "brow.spacing",
+          "status": "deferred"
+        }
+      ]
+    },
+    {
+      "id": "P20",
+      "role": "principles",
+      "title": "迁移宫形态",
+      "page": 16,
+      "task": "T06",
+      "summary": "额侧区域宽窄、起伏、纹理（p21重复）；现代措辞不认作古籍。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "forehead.width",
+          "status": "candidate"
+        },
+        {
+          "id": "forehead.relief",
+          "status": "unsupported"
+        }
+      ]
+    },
+    {
+      "id": "P21",
+      "role": "principles",
+      "title": "官禄宫形态",
+      "page": 17,
+      "task": "T06",
+      "summary": "额区轮廓、凹凸与纹理；位置版本不一致待校。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "forehead.relief",
+          "status": "unsupported"
+        }
+      ]
+    },
+    {
+      "id": "P22",
+      "role": "principles",
+      "title": "财帛宫形态",
+      "page": 17,
+      "task": "T06",
+      "summary": "鼻部长度、宽窄、鼻尖、鼻梁、鼻孔等；不同维度不得互相替代。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "nose.width",
+          "status": "implemented"
+        },
+        {
+          "id": "nose.length",
+          "status": "implemented"
+        },
+        {
+          "id": "nose.bridge",
+          "status": "unsupported"
+        },
+        {
+          "id": "nose.tip",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "P23",
+      "role": "principles",
+      "title": "福德宫形态",
+      "page": 17,
+      "task": "T06",
+      "summary": "眉尾上方区域尖削、凹凸等；与现代译注太阳穴说法需区分。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "brow.ridge",
+          "status": "unsupported"
+        }
+      ]
+    },
+    {
+      "id": "P24",
+      "role": "principles",
+      "title": "夫妻宫形态",
+      "page": 18,
+      "task": "T06",
+      "summary": "眼尾方向及周边纹理；眼角倾角仅为候选测量，婚姻断语不采用。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "eyes.tilt",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "P25",
+      "role": "principles",
+      "title": "兄弟宫形态",
+      "page": 18,
+      "task": "T06",
+      "summary": "眉毛长度、疏密、连续、形状；受修饰影响，低优先级。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "brow.shape",
+          "status": "deferred"
+        }
+      ]
+    },
+    {
+      "id": "P26",
+      "role": "principles",
+      "title": "子女宫形态",
+      "page": 18,
+      "task": "T06",
+      "summary": "眼下区域宽窄、起伏和纹理；不判断子女情况。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P27",
+      "role": "principles",
+      "title": "交友宫形态",
+      "page": 18,
+      "task": "T06",
+      "summary": "腮颊轮廓与形状（延续p19）；不判断社交能力。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": [
+        {
+          "id": "jaw.width",
+          "status": "implemented"
+        },
+        {
+          "id": "chin.contour",
+          "status": "candidate"
+        },
+        {
+          "id": "cheek.relief",
+          "status": "unsupported"
+        }
+      ]
+    },
+    {
+      "id": "P28",
+      "role": "principles",
+      "title": "田宅宫形态",
+      "page": 19,
+      "task": "T06",
+      "summary": "上眼睑区域宽窄和纹理；不等同眼裂开合比例。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P29",
+      "role": "principles",
+      "title": "父母宫形态",
+      "page": 19,
+      "task": "T06",
+      "summary": "额部日月角形态与相对均衡；不判断家人情况。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "P30",
+      "role": "principles",
+      "title": "疾厄宫形态",
+      "page": 19,
+      "task": "T06",
+      "summary": "山根及周边纹理等；不作健康风险或灾祸预测。",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "C01",
+      "role": "cases",
+      "title": "裴度还带",
+      "page": 6,
+      "task": "T03",
+      "summary": "原文转述历史道德故事，绑定心田主题；未独立查证史实，不能证明面相效度。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "C02",
+      "role": "cases",
+      "title": "宋郊渡蚁",
+      "page": 6,
+      "task": "T03",
+      "summary": "原文转述故事，绑定心田主题；未独立查证。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "C03",
+      "role": "cases",
+      "title": "廉颇相关叙述",
+      "page": 6,
+      "task": "T03",
+      "summary": "原文将扶危相关叙述并列，句义及人物归属待核；不补造细节。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "B01",
+      "role": "counterexamples",
+      "title": "不宜一概而论",
+      "page": 4,
+      "task": "T02",
+      "summary": "头额、部位和三停须综合比较；限制单一局部直接套用完整古籍分类。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "B02",
+      "role": "counterexamples",
+      "title": "不可拘执局部",
+      "page": 10,
+      "task": "T04",
+      "summary": "五法批评局限于局部特征的历史方法；不据此选择高风险真人判断指标。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "B03",
+      "role": "counterexamples",
+      "title": "眼与神的例外",
+      "page": 10,
+      "task": "T04",
+      "summary": "五法列举反向情形，说明书内承认例外；不是现实预测证据。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "B04",
+      "role": "counterexamples",
+      "title": "心田与相貌不一致",
+      "page": 6,
+      "task": "T03",
+      "summary": "书中以道德故事限制外表决定论；保留文化史背景。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "B05",
+      "role": "counterexamples",
+      "title": "气色不能孤立解释",
+      "page": 11,
+      "task": "T04",
+      "summary": "书内提出神色与气色配合及例外；不用于医学判断。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "B06",
+      "role": "counterexamples",
+      "title": "命宫重复",
+      "page": 20,
+      "task": "T06",
+      "summary": "p16与p20重复；p16与p21迁移宫重复；重复不增加证据权重（编辑审计而非原文反例）。",
+      "sourceLayer": "editorial_audit",
+      "decision": "rejected",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G01",
+      "role": "glossary",
+      "title": "十观",
+      "page": 3,
+      "task": "T01",
+      "summary": "书中十项观察纲目，跨p3–7。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G02",
+      "role": "glossary",
+      "title": "五岳",
+      "page": 4,
+      "task": "T02",
+      "summary": "额、两颧、鼻、地阁的山岳命名。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G03",
+      "role": "glossary",
+      "title": "三停",
+      "page": 4,
+      "task": "T02",
+      "summary": "面部三段的历史划分。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G04",
+      "role": "glossary",
+      "title": "五官",
+      "page": 4,
+      "task": "T02",
+      "summary": "眉眼耳鼻口的五种官名，跨p4–5。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G05",
+      "role": "glossary",
+      "title": "六府",
+      "page": 5,
+      "task": "T02",
+      "summary": "天府、人府、地府的成对区域分类。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G06",
+      "role": "glossary",
+      "title": "五行形局",
+      "page": 7,
+      "task": "T01",
+      "summary": "金木水火土的传统形局类别。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G07",
+      "role": "glossary",
+      "title": "五法",
+      "page": 10,
+      "task": "T04",
+      "summary": "书中五项观察法。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G08",
+      "role": "glossary",
+      "title": "气色",
+      "page": 11,
+      "task": "T04",
+      "summary": "历史色泽概念，不是现代生理指标。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G09",
+      "role": "glossary",
+      "title": "命宫/印堂",
+      "page": 14,
+      "task": "T05",
+      "summary": "两眉之间。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G10",
+      "role": "glossary",
+      "title": "迁移宫",
+      "page": 14,
+      "task": "T05",
+      "summary": "额部外侧靠发际处。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G11",
+      "role": "glossary",
+      "title": "官禄宫",
+      "page": 14,
+      "task": "T05",
+      "summary": "此汇编定位为左额中央，现代译注位置不同，待核。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G12",
+      "role": "glossary",
+      "title": "财帛宫",
+      "page": 14,
+      "task": "T05",
+      "summary": "鼻部。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G13",
+      "role": "glossary",
+      "title": "福德宫",
+      "page": 14,
+      "task": "T05",
+      "summary": "眉尾上方；与译注的太阳穴定位不混合。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G14",
+      "role": "glossary",
+      "title": "夫妻宫/鱼尾/奸门",
+      "page": 14,
+      "task": "T05",
+      "summary": "眼尾及外侧区域。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G15",
+      "role": "glossary",
+      "title": "子女宫/泪堂/卧蚕",
+      "page": 14,
+      "task": "T05",
+      "summary": "眼下区域。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G16",
+      "role": "glossary",
+      "title": "交友宫",
+      "page": 14,
+      "task": "T05",
+      "summary": "下巴两侧面颊和腮内侧。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G17",
+      "role": "glossary",
+      "title": "兄弟宫",
+      "page": 14,
+      "task": "T05",
+      "summary": "两眉。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G18",
+      "role": "glossary",
+      "title": "田宅宫",
+      "page": 14,
+      "task": "T05",
+      "summary": "上眼睑相关区域，边界含混。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G19",
+      "role": "glossary",
+      "title": "父母宫/日月角",
+      "page": 14,
+      "task": "T05",
+      "summary": "额部日月角至辅角。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    },
+    {
+      "id": "G20",
+      "role": "glossary",
+      "title": "疾厄宫/山根",
+      "page": 14,
+      "task": "T05",
+      "summary": "鼻梁周边，原文定位需核。",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "uploaded compilation supports scoped paraphrase; fixed historical edition not verified",
+        "V2": "not verified as an executable capability",
+        "V3": "internal cultural classification and source retrieval only"
+      },
+      "metricCandidates": []
+    }
+  ],
+  "counts": {
+    "reference": 49,
+    "needs_review": 19,
+    "rejected": 1
+  },
+  "roles": {
+    "frameworks": 10,
+    "principles": 30,
+    "cases": 3,
+    "counterexamples": 6,
+    "glossary": 20
+  },
+  "coverage": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "task": "T08",
+      "disposition": "metadata/empty directory",
+      "ids": []
+    },
+    {
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "task": "T01–T03",
+      "disposition": "transcribed section; p7 translation starts",
+      "ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "C01",
+        "C02",
+        "C03",
+        "B01",
+        "B04",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06"
+      ]
+    },
+    {
+      "pages": [
+        8,
+        9
+      ],
+      "task": "T07",
+      "disposition": "modern translation, glossary and commentary excluded",
+      "ids": []
+    },
+    {
+      "pages": [
+        10,
+        11
+      ],
+      "task": "T04",
+      "disposition": "transcribed section; p11 translation starts",
+      "ids": [
+        "F07",
+        "F08",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "B02",
+        "B03",
+        "B05",
+        "G07",
+        "G08"
+      ]
+    },
+    {
+      "pages": [
+        12,
+        13
+      ],
+      "task": "T07",
+      "disposition": "translation and commentary excluded",
+      "ids": []
+    },
+    {
+      "pages": [
+        14,
+        15
+      ],
+      "task": "T05,T07",
+      "disposition": "p14 location section; translation and commentary excluded",
+      "ids": [
+        "F09",
+        "G09",
+        "G10",
+        "G11",
+        "G12",
+        "G13",
+        "G14",
+        "G15",
+        "G16",
+        "G17",
+        "G18",
+        "G19",
+        "G20"
+      ]
+    },
+    {
+      "pages": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "task": "T06,T07",
+      "disposition": "mixed modern compilation, repeat sections; p21 translation starts",
+      "ids": [
+        "F10",
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P23",
+        "P24",
+        "P25",
+        "P26",
+        "P27",
+        "P28",
+        "P29",
+        "P30",
+        "B06"
+      ]
+    },
+    {
+      "pages": [
+        22,
+        23
+      ],
+      "task": "T07",
+      "disposition": "translation and commentary excluded",
+      "ids": []
+    }
+  ],
+  "limitations": [
+    "All pages classified, thematic extraction not demonstrated exhaustive at sentence level.",
+    "Single GPT session, not five independent agents; official compiler and pressure tests not executed.",
+    "No verified executable capabilities: historical statements cannot establish individual outcomes, source edition and measurement constraints remain.",
+    "No PDF or modern translation reproduced in public repository."
+  ]
+}
