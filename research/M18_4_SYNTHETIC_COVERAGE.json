@@ -1,0 +1,85 @@
+{
+  "baseline": "c4fdf998a253a9606726fd23c077f7d3d8073259",
+  "method": "Independent equal-weight synthetic Cartesian grid of clear measured directions; not population prevalence, actual photos, accuracy, or validation of personality/prediction. Reimplements catalog rule and region selection, not production execution.",
+  "grid": {
+    "eyes.openness": [
+      0.17,
+      0.27,
+      0.38
+    ],
+    "mouth.width": [
+      0.42,
+      0.53
+    ],
+    "mouth.corner": [
+      0.4,
+      0.5,
+      0.6
+    ],
+    "mouth.lip": [
+      0.085,
+      0.15
+    ],
+    "face.aspect": [
+      1.19,
+      1.4
+    ],
+    "nose.length": [
+      0.2,
+      0.28
+    ],
+    "jaw.width": [
+      0.71,
+      0.83
+    ]
+  },
+  "total": 288,
+  "themeCountHistogram": [
+    4,
+    28,
+    76,
+    180
+  ],
+  "distinctOrderedThemeSignatures": 82,
+  "includingEmptySignature": true,
+  "profilesWithMoreThanThreeMatchedRegions": 80,
+  "matched": {
+    "MY25-FACE-ROUND-01": 144,
+    "MY25-EYE-01": 96,
+    "MY25-CHIN-WIDE-01": 144,
+    "MY25-NOSE-LONG-01": 144,
+    "MY25-MOUTH-ARC-01": 96,
+    "MY25-MOUTH-CATFISH-01": 48,
+    "MY25-MOUTH-01": 144,
+    "MY25-MOUTH-OX-01": 72,
+    "MY25-EYE-OX-01": 96
+  },
+  "selected": {
+    "MY25-FACE-ROUND-01": 144,
+    "MY25-EYE-01": 72,
+    "MY25-CHIN-WIDE-01": 132,
+    "MY25-NOSE-LONG-01": 144,
+    "MY25-MOUTH-ARC-01": 30,
+    "MY25-MOUTH-CATFISH-01": 24,
+    "MY25-MOUTH-OX-01": 72,
+    "MY25-MOUTH-01": 30,
+    "MY25-EYE-OX-01": 72
+  },
+  "baselineNoMatch": {
+    "eyes.openness": 0.27,
+    "mouth.width": 0.42,
+    "mouth.corner": 0.5,
+    "mouth.lip": 0.085,
+    "face.aspect": 1.4,
+    "nose.length": 0.2,
+    "jaw.width": 0.71
+  },
+  "uncoveredDirections": [
+    "middle eye opening",
+    "non-wide mouth without raised corners",
+    "non-round facial aspect",
+    "non-long nose",
+    "non-wide jaw",
+    "eye spacing, nose width and chin height have no executable source rule"
+  ]
+}
