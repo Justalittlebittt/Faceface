@@ -49,7 +49,7 @@ try {
   });
   const failures = [];
   page.on("pageerror", error => failures.push(error.message));
-  await page.goto(origin, { waitUntil: "domcontentloaded" });
+  await page.goto(origin + "/?audit=1", { waitUntil: "domcontentloaded" });
   await page.getByRole("button", { name: "Switch language / 切换语言" }).click();
   await page.getByRole("button", {name:"开始我的解读"}).click();
   await page.locator("#reading-camera").waitFor({state:"visible"});

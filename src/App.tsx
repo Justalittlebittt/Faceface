@@ -72,6 +72,9 @@ export default function App() {
   const [comparisonBaseline, setComparisonBaseline] = useState<Analysis | null>(null);
   const [error, setError] = useState("");
   const [showMeasurements, setShowMeasurements] = useState(false);
+  // Internal audit is deliberately unavailable on the public host.
+  const auditEnabled = ["localhost", "127.0.0.1", "[::1]"].includes(window.location.hostname) &&
+    new URLSearchParams(window.location.search).get("audit") === "1";
   const [reportMode, setReportMode] = useState<"brief" | "detailed">("brief");
   const [cameraAspect, setCameraAspect] = useState<number | null>(null);
   const [guideMode, setGuideMode] = useState<GuideMode>("front");
@@ -597,7 +600,7 @@ export default function App() {
         {analysis && phase === "result" && (
           <section className="report fool-report" aria-live="polite">
             <div className="stage-header"><div><span className="step-label">{language === "en" ? "YOUR FACE READING" : "你的面相解读"}</span><h2 ref={reportHeading} tabIndex={-1}>{language === "en" ? "Your life reading" : "人生面相解读"}</h2></div></div>
-            {analysis.status === "ok" && reading && (
+            {auditEnabled && analysis.status === "ok" && reading && (
               <div className="reading-mode-switch" role="group" aria-label={language === "en" ? "Report detail level" : "报告版本"}>
                 <button type="button" aria-pressed={reportMode === "brief"}
                   className={reportMode === "brief" ? "active" : ""}

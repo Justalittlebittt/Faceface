@@ -382,8 +382,8 @@ export function shortLifeReadingAsText(reading: FaceReading, language: Language 
     if (evidence) parts.push((en ? "OBSERVED BASIS: " : "对应的形态依据：") + item.title, evidence.observation, "");
   }
   parts.push(en
-    ? "Check the past suggestions against your own experience. A resemblance does not validate the prediction. Open Detailed Reading for the exact original source and limitations."
-    : "请自行核对过往的描述；即使有所相似也不代表预测得到验证。原书出处和判断限制见详细版。");
+    ? "Check the past suggestions against your own experience. A resemblance does not validate the prediction. The underlying cultural references are retained for internal source review."
+    : "请自行核对过往的描述；即使有所相似也不代表预测得到验证。原书出处和判断限制保留用于内部内容核查。");
   return parts.join("\n");
 }
 
