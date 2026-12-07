@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="640" viewBox="0 0 1024 640">
+<defs>
+ <filter id="fog" x="-30%" y="-40%" width="160%" height="180%" color-interpolation-filters="sRGB">
+ <feTurbulence type="fractalNoise" baseFrequency=".004 .009" numOctaves="4" seed="17" result="noise"/>
+ <feColorMatrix in="noise" type="matrix" values="0 0 0 0 .83 0 0 0 0 .84 0 0 0 0 .85 0 0 0 3.4 -1.22" result="mist"/>
+ <feComposite in="mist" in2="SourceGraphic" operator="in"/>
+ </filter>
+ <radialGradient id="shape"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#fff" stop-opacity=".98"/><stop offset=".78" stop-color="#fff" stop-opacity=".65"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="512" cy="320" rx="512" ry="320" fill="url(#shape)" filter="url(#fog)"/>
+</svg>

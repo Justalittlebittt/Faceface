@@ -482,15 +482,36 @@ footer a { color: #bfe6c8; text-decoration: underline; text-underline-offset: 3p
 .reading-scene[hidden] { display:none; }
 .scene-back { background:none; border:0; color:#c9ad79; min-height:44px; padding:8px 0; margin:8px 0; }
 .scene-reading .reading-scene { animation:scene-enter .48s cubic-bezier(.2,.8,.2,1) both; }
-.scene-veil { position:fixed; inset:0; pointer-events:none; z-index:20; background:#100f10; opacity:0; }
-.scene-departing .fool-copy { animation:scene-copy-out .28s ease both; }
-.scene-departing .fool-visual { animation:scene-push .52s cubic-bezier(.3,.1,.6,1) both; }
-.scene-departing .scene-veil { animation:scene-cover .52s ease-in both; }
-.scene-reading .scene-veil { animation:scene-uncover .48s ease-out both; }
+/* M17.4: textured grey-white fog, painted once per layer; animate transforms/opacity only. */
+.scene-veil { position:fixed; inset:0; pointer-events:none; z-index:20; overflow:hidden; isolation:isolate; visibility:hidden; }
+.scene-fog-core { position:absolute; inset:0; background:radial-gradient(ellipse at 55% 48%,#d1d2d3 0%,#bcbec1 55%,#a9adb0 100%); opacity:0; }
+.scene-fog-bank { position:absolute; width:155%; height:145%; background:url("/scene-fog.svg") center / 100% 100% no-repeat; opacity:0; }
+.scene-fog-bank--left { left:-75%; top:-20%; }
+.scene-fog-bank--right { right:-75%; top:-25%; }
+.scene-fog-bank--near { left:-27%; top:5%; width:154%; height:160%; }
+.scene-departing .fool-copy { animation:scene-copy-out .30s ease both; }
+.scene-departing .fool-visual { animation:scene-push .78s cubic-bezier(.3,.1,.6,1) both; }
+.scene-departing .scene-veil { visibility:visible; }
+.scene-departing .scene-fog-core { animation:fog-cover .78s ease-in-out both; }
+.scene-departing .scene-fog-bank--left { animation:fog-left-in .78s ease-out both; }
+.scene-departing .scene-fog-bank--right { animation:fog-right-in .78s ease-out both; }
+.scene-departing .scene-fog-bank--near { animation:fog-near-in .78s ease-out both; }
+.scene-reading .scene-veil { animation:fog-visibility .48s step-end both; }
+.scene-reading .scene-fog-core { animation:fog-uncover .48s ease-out both; }
+.scene-reading .scene-fog-bank--left { animation:fog-left-out .48s ease-in both; }
+.scene-reading .scene-fog-bank--right { animation:fog-right-out .48s ease-in both; }
+.scene-reading .scene-fog-bank--near { animation:fog-near-out .48s ease-in both; }
 @keyframes scene-copy-out { to { opacity:0; transform:translateY(-9px); } }
 @keyframes scene-push { to { transform:scale(1.12); } }
-@keyframes scene-cover { 0%,20% {opacity:0} 100% {opacity:1} }
-@keyframes scene-uncover { from {opacity:1} to {opacity:0} }
+@keyframes fog-cover { 0%,35% {opacity:0} 70% {opacity:.64} 100% {opacity:1} }
+@keyframes fog-uncover { 0% {opacity:1} 30% {opacity:.86} 100% {opacity:0} }
+@keyframes fog-left-in { 0%,12% {opacity:0;transform:translate(-28%,16%) scale(.85)} 65% {opacity:.9} 100% {opacity:.88;transform:translate(42%,0) scale(1.12)} }
+@keyframes fog-right-in { 0%,20% {opacity:0;transform:translate(28%,10%) scale(.8)} 65% {opacity:.85} 100% {opacity:.82;transform:translate(-42%,0) scale(1.15)} }
+@keyframes fog-near-in { 0%,24% {opacity:0;transform:translateY(42%) scale(.75)} 100% {opacity:.8;transform:translateY(-18%) scale(1.2)} }
+@keyframes fog-left-out { from {opacity:.88;transform:translate(42%,0) scale(1.12)} to {opacity:0;transform:translate(-45%,-12%) scale(1.35)} }
+@keyframes fog-right-out { from {opacity:.82;transform:translate(-42%,0) scale(1.15)} to {opacity:0;transform:translate(45%,-12%) scale(1.35)} }
+@keyframes fog-near-out { from {opacity:.8;transform:translateY(-18%) scale(1.2)} to {opacity:0;transform:translateY(25%) scale(1.45)} }
+@keyframes fog-visibility { from {visibility:visible} to {visibility:hidden} }
 @keyframes scene-enter { from {opacity:0;transform:translateY(10px)} to {opacity:1;transform:none} }
 @media(max-width:650px) {
  .scene-home .fool-hero { padding:56px 24px 65px; min-height:100svh; justify-content:center; }
@@ -527,3 +548,5 @@ footer a { color: #bfe6c8; text-decoration: underline; text-underline-offset: 3p
 .fool-report .life-reading-segment p { color:#ded2c0; }
 @keyframes report-reveal { from {opacity:0;transform:translateY(12px)} to {opacity:1;transform:none} }
 @media(prefers-reduced-motion:reduce) { .oracle-orbit::before,.oracle-orbit::after,.fool-report { animation:none !important; } }
+
+@media(prefers-reduced-motion:reduce) { .scene-veil { display:none !important; } }

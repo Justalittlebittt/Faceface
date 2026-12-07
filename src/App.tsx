@@ -63,7 +63,7 @@ export default function App() {
     const finish = () => { setEntered(true); setTransitioning(false); sceneTimer.current = null; window.scrollTo(0, 0); };
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { finish(); return; }
     setTransitioning(true);
-    sceneTimer.current = window.setTimeout(finish, 520);
+    sceneTimer.current = window.setTimeout(finish, 780);
   };
   useEffect(() => { if (entered) sceneHeading.current?.focus({ preventScroll: true }); }, [entered]);
   const [analysis, setAnalysis] = useState<Analysis | null>(null);
@@ -931,7 +931,7 @@ export default function App() {
         )}
         </div>
       </main>
-      <div className="scene-veil" aria-hidden="true" />
+      <div className="scene-veil" aria-hidden="true"><div className="scene-fog-core" /><div className="scene-fog-bank scene-fog-bank--left" /><div className="scene-fog-bank scene-fog-bank--right" /><div className="scene-fog-bank scene-fog-bank--near" /></div>
       <footer><span>{t(language, "footer")}</span><a href="./privacy.html">{t(language, "privacyLink")}</a></footer>
     </div>
   );
