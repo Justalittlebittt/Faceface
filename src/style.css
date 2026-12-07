@@ -437,3 +437,35 @@ footer a { color: #bfe6c8; text-decoration: underline; text-underline-offset: 3p
 .classical-life-claim p { font-size: 13px; line-height: 1.75; color: #d2ddcf; margin: 8px 0; }
 .classical-life-claim small { display: block; font-size: 11px; line-height: 1.6; color: #b0bda9; }
 .classical-life-claim a { display: inline-block; margin-top: 9px; font-size: 12px; color: #b6ddc3; text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+/* Brand V1: the Fool. Keep red/green live camera readiness unchanged. */
+:root { background: #100f10; color: #f0e8da; }
+.masthead { border-color: #3c3328; }
+.brand-dot { color: #d7b77d; }
+.fool-hero { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0,1fr) minmax(0, .85fr); align-items: center; max-width: none; min-height: 460px; margin: 20px 0 28px; padding: clamp(24px,5vw,60px); overflow: hidden; border: 1px solid #403528; border-radius: 18px; background: radial-gradient(ellipse at 75% 35%,#33271d,#171416 58%,#100f10); }
+.fool-copy { grid-column: 1; grid-row: 1; z-index: 1; }
+.fool-visual { position: absolute; inset: 0 0 0 42%; z-index: -1; overflow: hidden; background: radial-gradient(ellipse at 50% 30%,#59452b55,transparent 70%); }
+.fool-visual img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+.fool-visual img[hidden] { display: none; }
+.fool-visual::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg,#171416,transparent 45%),linear-gradient(0deg,#171416 0%,transparent 35%); }
+.fool-hero .eyebrow { color: #c7a76e; }
+.fool-hero h1 { font-family: Georgia,"Songti SC",serif; font-weight: 400; font-size: clamp(38px,5.6vw,66px); letter-spacing: -.045em; }
+.fool-hero h1 em { color: #e1bd81; }
+.fool-hero .subtitle { color: #d6c9b9; }
+.fool-cta { display: inline-flex; align-items: center; justify-content: center; gap: 18px; min-height: 48px; padding: 12px 22px; margin-top: 12px; border-radius: 8px; color: #1a1510; background: #dfbd80; text-decoration: none; font-weight: 700; }
+.fool-cta:focus-visible { outline: 3px solid #fff0cb; outline-offset: 4px; }
+#reading-camera { scroll-margin-top: 16px; }
+.workbench { background: #1c1917; border-color: #514331; }
+.workbench .stage-header .step-label { color: #d0b27b; }
+.workbench .primary { background: #dfbd80; border-color: #dfbd80; color: #20170e; }
+.workbench .primary:hover { background: #f0d39d; }
+.workbench .secondary { border-color: #77644a; color: #eadfce; }
+@media(max-width:650px) {
+  .fool-hero { display: flex; flex-direction: column; align-items: stretch; min-height: 0; padding: 0 20px 24px; margin: 12px 0 20px; }
+  .fool-visual { position: relative; inset: auto; z-index: 0; height: clamp(230px,44vh,340px); margin: 0 -20px -26px; }
+  .fool-visual img { object-fit: cover; object-position: center 35%; }
+  .fool-visual::after { background: linear-gradient(0deg,#171416 0%,transparent 52%); }
+  .fool-copy { position: relative; }
+  .fool-hero h1 { font-size: clamp(34px,9vw,48px); }
+  .fool-cta { width: 100%; }
+}

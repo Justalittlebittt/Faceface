@@ -464,13 +464,20 @@ export default function App() {
       </header>
 
       <main>
-        <section className="hero">
-          <p className="eyebrow">{t(language, "eyebrow")}</p>
-          <h1>{t(language, "heroFirst")}<br /><em>{t(language, "heroSecond")}</em></h1>
-          <p className="subtitle">{t(language, "subtitle")}</p>
+        <section className="hero fool-hero">
+          <div className="fool-visual" aria-hidden="true">
+            <img src="./faceface-fool-v1.webp" alt="" width={900} height={1350}
+              onError={event => { event.currentTarget.hidden = true; }} />
+          </div>
+          <div className="fool-copy">
+            <p className="eyebrow">{t(language, "eyebrow")}</p>
+            <h1>{t(language, "heroFirst")}<br /><em>{t(language, "heroSecond")}</em></h1>
+            <p className="subtitle">{t(language, "subtitle")}</p>
+            {phase === "idle" && <a className="fool-cta" href="#reading-camera">{language === "en" ? "Reveal my reading" : "开始我的解读"} <span aria-hidden="true">↓</span></a>}
+          </div>
         </section>
 
-        <section className="workbench" aria-label={t(language, "cameraTitle")}>
+        <section id="reading-camera" className="workbench" aria-label={t(language, "cameraTitle")}>
           <div className="stage-header">
             <div><span className="step-label">{t(language, "cameraStep")}</span><h2>{t(language, "cameraTitle")}</h2></div>
             <span className="privacy-mark">{t(language, "privateLabel")}</span>

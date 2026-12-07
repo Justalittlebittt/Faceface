@@ -15,8 +15,10 @@
 
 - 已提交双语首页文案及拍照入口调整（You don't have to say a word.／你无需开口）；保留象征性解读边界，未改相机或报告算法。此次构建、部署尚待核验。
 
+- M17.1：真实首页已接入黑金布局、同页相机入口和相对路径图片槽（public/faceface-fool-v1.webp）；缺图时隐藏破图并保留渐变背景。上一轮文案 Web checks 通过（47759382250）；本次构建与部署待核验。
+
 ## 下一项
-将已验收原图作为本地静态资产提交，再把首页原型接入 src/App.tsx、src/style.css；保留现有相机和报告逻辑、双语切换、文化解读边界。验证手机首屏、CTA、构建、回归与Pages发布。之后继续设备隐私及跨人群形态适用性检查。无需重复人物生成。
+将已验收压缩图上传至 public/faceface-fool-v1.webp（当前仍缺图，需人工上传或可用二进制桥接）；保留现有相机和报告逻辑、双语切换、文化解读边界。验证手机首屏、CTA、构建、回归与Pages发布。之后继续设备隐私及跨人群形态适用性检查。无需重复人物生成。
 
 ## 按需索引
 docs/BRAND_VISUAL_V1.md（新视觉规范）；docs/PRODUCT.md、docs/PRIVACY_AND_LAUNCH.md；src/descriptors.ts、src/reading.ts、src/lifeReading.ts；research/M16_22_MEDIAPIPE_SINGLE_FIXTURE_STABILITY_2026-12-01.json。
