@@ -1,0 +1,435 @@
+{
+  "revision": "M19.2",
+  "scope": "Proposed frontal visual-language inventory, not an exhaustive historical ontology; only implemented rows are runtime descriptor IDs. Candidate landmarks are research hints, not validated implementations.",
+  "entries": [
+    {
+      "id": "face.aspect",
+      "region": "face",
+      "zh": "脸部纵横比例",
+      "en": "Face height-to-width ratio",
+      "status": "implemented",
+      "landmarks": [
+        10,
+        152,
+        234,
+        454
+      ],
+      "limit": "拍摄角度与轮廓边界",
+      "sourceCardIds": [
+        "MY25-FACE-ROUND-01"
+      ]
+    },
+    {
+      "id": "eyes.openness",
+      "region": "eyes",
+      "zh": "眼睑开合比例",
+      "en": "Eyelid aperture ratio",
+      "status": "implemented",
+      "landmarks": [
+        33,
+        133,
+        159,
+        145,
+        362,
+        263,
+        386,
+        374
+      ],
+      "limit": "眨眼、表情；不等于眼球大小",
+      "sourceCardIds": [
+        "MY25-EYE-01",
+        "MY25-EYE-OX-01"
+      ]
+    },
+    {
+      "id": "eyes.spacing",
+      "region": "eyes",
+      "zh": "双眼内眦间距",
+      "en": "Intercanthal spacing",
+      "status": "implemented",
+      "landmarks": [
+        133,
+        362,
+        33,
+        263
+      ],
+      "limit": "拍摄角度",
+      "sourceCardIds": []
+    },
+    {
+      "id": "nose.width",
+      "region": "nose",
+      "zh": "鼻翼横向比例",
+      "en": "Nostril-wing span ratio",
+      "status": "implemented",
+      "landmarks": [
+        98,
+        327,
+        234,
+        454
+      ],
+      "limit": "不代表鼻梁高度",
+      "sourceCardIds": []
+    },
+    {
+      "id": "nose.length",
+      "region": "nose",
+      "zh": "鼻根至鼻尖比例",
+      "en": "Nasal root-to-tip ratio",
+      "status": "implemented",
+      "landmarks": [
+        168,
+        4,
+        10,
+        152
+      ],
+      "limit": "正面投影，非立体长度",
+      "sourceCardIds": [
+        "MY25-NOSE-LONG-01"
+      ]
+    },
+    {
+      "id": "mouth.width",
+      "region": "mouth",
+      "zh": "口角横向比例",
+      "en": "Mouth width ratio",
+      "status": "implemented",
+      "landmarks": [
+        61,
+        291,
+        234,
+        454
+      ],
+      "limit": "表情、张嘴",
+      "sourceCardIds": [
+        "MY25-MOUTH-01",
+        "MY25-MOUTH-OX-01",
+        "MY25-MOUTH-CATFISH-01"
+      ]
+    },
+    {
+      "id": "mouth.corner",
+      "region": "mouth",
+      "zh": "口角走势",
+      "en": "Mouth corner direction",
+      "status": "implemented",
+      "landmarks": [
+        0,
+        17,
+        61,
+        291
+      ],
+      "limit": "瞬时表情",
+      "sourceCardIds": [
+        "MY25-MOUTH-ARC-01",
+        "MY25-MOUTH-CATFISH-01"
+      ]
+    },
+    {
+      "id": "mouth.lip",
+      "region": "mouth",
+      "zh": "可见唇厚总和",
+      "en": "Visible combined lip thickness",
+      "status": "implemented",
+      "landmarks": [
+        0,
+        13,
+        14,
+        17,
+        61,
+        291
+      ],
+      "limit": "张嘴时不可用；妆容影响",
+      "sourceCardIds": [
+        "MY25-MOUTH-OX-01"
+      ]
+    },
+    {
+      "id": "jaw.width",
+      "region": "chin",
+      "zh": "下颌横向比例",
+      "en": "Lower jaw width ratio",
+      "status": "implemented",
+      "landmarks": [
+        172,
+        397,
+        234,
+        454
+      ],
+      "limit": "不等于下巴方圆",
+      "sourceCardIds": [
+        "MY25-CHIN-WIDE-01"
+      ]
+    },
+    {
+      "id": "chin.height",
+      "region": "chin",
+      "zh": "下巴纵向比例",
+      "en": "Lower lip-to-chin ratio",
+      "status": "implemented",
+      "landmarks": [
+        17,
+        152,
+        10
+      ],
+      "limit": "正面投影",
+      "sourceCardIds": []
+    },
+    {
+      "id": "face.upper-zone",
+      "region": "forehead",
+      "zh": "上部面区比例（近似）",
+      "en": "Approximate upper facial zone",
+      "status": "existing_context",
+      "landmarks": [
+        10,
+        168,
+        152
+      ],
+      "limit": "已有threeSections；非发际线，不进入触发规则",
+      "sourceCardIds": []
+    },
+    {
+      "id": "face.middle-zone",
+      "region": "face",
+      "zh": "中部面区比例（近似）",
+      "en": "Approximate middle facial zone",
+      "status": "existing_context",
+      "landmarks": [
+        168,
+        4,
+        152
+      ],
+      "limit": "已有threeSections；非古籍完整三停",
+      "sourceCardIds": []
+    },
+    {
+      "id": "face.lower-zone",
+      "region": "chin",
+      "zh": "下部面区比例（近似）",
+      "en": "Approximate lower facial zone",
+      "status": "existing_context",
+      "landmarks": [
+        4,
+        152,
+        10
+      ],
+      "limit": "已有threeSections；非古籍完整三停",
+      "sourceCardIds": []
+    },
+    {
+      "id": "forehead.width",
+      "region": "forehead",
+      "zh": "额部可见横向跨度",
+      "en": "Visible forehead span",
+      "status": "candidate",
+      "landmarks": null,
+      "limit": "需定义边界及发遮挡质量门",
+      "sourceCardIds": []
+    },
+    {
+      "id": "face.contour",
+      "region": "face",
+      "zh": "脸缘轮廓曲率",
+      "en": "Facial outline curvature",
+      "status": "candidate",
+      "landmarks": null,
+      "limit": "需验证轮廓点、角度与尺度",
+      "sourceCardIds": []
+    },
+    {
+      "id": "cheek.width",
+      "region": "cheek",
+      "zh": "颧区相对横向跨度",
+      "en": "Relative cheek span",
+      "status": "candidate",
+      "landmarks": null,
+      "limit": "需独立参考尺度；非骨骼突出程度",
+      "sourceCardIds": []
+    },
+    {
+      "id": "eyes.width",
+      "region": "eyes",
+      "zh": "眼角横向跨度",
+      "en": "Canthal width ratio",
+      "status": "candidate",
+      "landmarks": [
+        33,
+        133,
+        362,
+        263
+      ],
+      "limit": "可复用眼宽，需独立参考尺度",
+      "sourceCardIds": []
+    },
+    {
+      "id": "eyes.tilt",
+      "region": "eyes",
+      "zh": "内外眼角倾角",
+      "en": "Canthal tilt",
+      "status": "candidate",
+      "landmarks": [
+        33,
+        133,
+        362,
+        263
+      ],
+      "limit": "需校正头部滚转，验证左右定义",
+      "sourceCardIds": []
+    },
+    {
+      "id": "eyes.asymmetry",
+      "region": "eyes",
+      "zh": "左右可见开合差异",
+      "en": "Visible aperture asymmetry",
+      "status": "candidate",
+      "landmarks": [
+        33,
+        133,
+        159,
+        145,
+        362,
+        263,
+        386,
+        374
+      ],
+      "limit": "表情、眨眼；不等于瞳孔大小",
+      "sourceCardIds": []
+    },
+    {
+      "id": "brow.spacing",
+      "region": "brow",
+      "zh": "眉间距",
+      "en": "Visible brow spacing",
+      "status": "deferred",
+      "landmarks": null,
+      "limit": "修眉妆容影响；低优先级",
+      "sourceCardIds": []
+    },
+    {
+      "id": "brow.shape",
+      "region": "brow",
+      "zh": "可见眉线轮廓",
+      "en": "Visible brow contour",
+      "status": "deferred",
+      "landmarks": null,
+      "limit": "修眉妆容影响；不能推断眉骨",
+      "sourceCardIds": []
+    },
+    {
+      "id": "brow.ridge",
+      "region": "brow",
+      "zh": "眉骨突出程度",
+      "en": "Brow ridge projection",
+      "status": "unsupported",
+      "landmarks": null,
+      "limit": "正脸2D不能可靠测量立体骨骼",
+      "sourceCardIds": []
+    },
+    {
+      "id": "forehead.height",
+      "region": "forehead",
+      "zh": "真实发际线至眉部高度",
+      "en": "Hairline-to-brow height",
+      "status": "unsupported",
+      "landmarks": null,
+      "limit": "模型上额点不等于发际线",
+      "sourceCardIds": []
+    },
+    {
+      "id": "forehead.relief",
+      "region": "forehead",
+      "zh": "额头立体饱满程度",
+      "en": "Forehead relief",
+      "status": "unsupported",
+      "landmarks": null,
+      "limit": "单张正脸不能可靠测量深度",
+      "sourceCardIds": []
+    },
+    {
+      "id": "nose.bridge",
+      "region": "nose",
+      "zh": "鼻梁高度及立体直线形态",
+      "en": "Nasal bridge relief and straightness",
+      "status": "unsupported",
+      "landmarks": null,
+      "limit": "需其他视角或深度证据",
+      "sourceCardIds": []
+    },
+    {
+      "id": "nose.tip",
+      "region": "nose",
+      "zh": "鼻尖正面可见轮廓",
+      "en": "Visible nasal tip outline",
+      "status": "candidate",
+      "landmarks": null,
+      "limit": "需验证局部轮廓，非鼻尖立体高度",
+      "sourceCardIds": []
+    },
+    {
+      "id": "mouth.lip-balance",
+      "region": "mouth",
+      "zh": "上下唇可见厚度比例",
+      "en": "Upper-to-lower lip thickness",
+      "status": "candidate",
+      "landmarks": [
+        0,
+        13,
+        14,
+        17
+      ],
+      "limit": "复用闭口质量门，需验证分母及遮挡",
+      "sourceCardIds": []
+    },
+    {
+      "id": "chin.contour",
+      "region": "chin",
+      "zh": "颏部方圆轮廓",
+      "en": "Chin contour",
+      "status": "candidate",
+      "landmarks": null,
+      "limit": "需真实轮廓曲率而非下颌宽度代理",
+      "sourceCardIds": []
+    },
+    {
+      "id": "cheek.relief",
+      "region": "cheek",
+      "zh": "颧骨立体突出程度",
+      "en": "Cheekbone projection",
+      "status": "unsupported",
+      "landmarks": null,
+      "limit": "正面2D不能可靠推断骨骼深度",
+      "sourceCardIds": []
+    },
+    {
+      "id": "eyes.sclera",
+      "region": "eyes",
+      "zh": "可见眼白比例",
+      "en": "Visible sclera ratio",
+      "status": "deferred",
+      "landmarks": null,
+      "limit": "需分割及视线质量控制，当前模型不提供可靠值",
+      "sourceCardIds": []
+    },
+    {
+      "id": "ear.shape",
+      "region": "ear",
+      "zh": "耳部形态",
+      "en": "Ear morphology",
+      "status": "excluded",
+      "landmarks": null,
+      "limit": "用户已停止耳部与侧脸开发",
+      "sourceCardIds": []
+    },
+    {
+      "id": "skin.luster",
+      "region": "face",
+      "zh": "肤色光泽与气色",
+      "en": "Skin color and luster",
+      "status": "excluded",
+      "landmarks": null,
+      "limit": "光照、肤色、相机与妆容干扰；不用于健康推断",
+      "sourceCardIds": []
+    }
+  ]
+}
