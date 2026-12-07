@@ -1,0 +1,42 @@
+{
+  "milestone": "M18.5",
+  "date": "2026-12-07",
+  "source": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+  "edition": "1925 文明書局 秦慎安校勘（沿用项目底本登记）",
+  "method": "Direct visual reading of public scan, zero-based PDF pages 89–91 retrieved in this session. No human review or new file hash.",
+  "candidates": [
+    {
+      "id": "M185-MOUTH-SMALL",
+      "page": 89,
+      "section": "相口·鯽魚口",
+      "morphology": "鯽魚口小",
+      "metric": "mouth.width",
+      "limit": "Photo width ratio only partially corresponds to small mouth. Historical accompanying claims about poverty and hardship are not individual findings; no complete chart identification.",
+      "status": "source_checked_candidate",
+      "publish": false
+    },
+    {
+      "id": "M185-LIP-THICKNESS",
+      "page": 90,
+      "section": "相唇",
+      "morphology": "欲厚而不欲薄",
+      "metric": "mouth.lip",
+      "limit": "Combined visible lip thickness only; expression and opening matter. Historical preference is not an assessment of people.",
+      "status": "source_checked_candidate",
+      "publish": false
+    },
+    {
+      "id": "M185-LIP-BALANCE",
+      "page": 90,
+      "section": "相唇",
+      "morphology": "上下兩相稱",
+      "metric": null,
+      "limit": "Requires distinct upper and lower lip measurements; aggregate thickness cannot substitute. No personality inference.",
+      "status": "source_checked_candidate",
+      "publish": false
+    }
+  ],
+  "rejectedExistingCandidates": "M16.14 and M16.16: eye corner, sclera, asymmetry, chin roundness, bridge height, ear and philtrum cannot directly map current reliable metrics; no promotion.",
+  "newProductionCards": 0,
+  "next": "Review the existing mouth.width and mouth.lip measurement definitions and usability; if supported, use only descriptive shape and non-personal cultural context. Keep public report useful even without a source match."
+}
