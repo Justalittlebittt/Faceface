@@ -1,6 +1,6 @@
 {
   "dataset": "faceface-source-checked-v5",
-  "revision": "2026-11-17",
+  "revision": "M19.4",
   "provenance": {
     "original_record": "五官原文规则卡_V0.6.json",
     "version": "0.6.0",
@@ -315,6 +315,93 @@
       ],
       "historical_view_zh": "卷二《相口》以「鮎魚口」命名一种插图口形，涉及较宽的口部与较低的口角。这里仅对照本次照片两项局部方向；该书同时包含对贫富的旧式贬抑说法，不构成对当事人的现实判断。",
       "historical_view_en": "The volume-two mouth illustration uses the historical label 'catfish mouth' for an overall pictured contour including a broad mouth and downturned corners. Only two visible photo directions are compared here; its derogatory fortune claims reflect an old belief, not a judgment about the person."
+    },
+    {
+      "id": "MY25-MOUTH-SMALL-01",
+      "organ": "口",
+      "traditional_name": "口部大小（历史图谱）",
+      "source_phrase": "鯽魚口小",
+      "modern_observation": "口部横向比例",
+      "mode": "geometry_only",
+      "linked_metric": "mouth.width",
+      "conclusion_from_metric_allowed": false,
+      "source": {
+        "work": "麻衣相法",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "volume": "卷二",
+        "section": "相口·鯽魚口",
+        "pdf_page_zero_based": 89,
+        "source_url": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "verification": "prior_visual_read_M18_5_M185-MOUTH-SMALL"
+      },
+      "caveat": "仅为当次照片的局部比例对照，不能认定完整古籍相型；表情、妆容及拍摄角度会影响测量。",
+      "conditions": [
+        {
+          "metric": "mouth.width",
+          "operator": "lt",
+          "value": 0.352
+        }
+      ],
+      "historical_view_zh": "古籍图谱以口部大小区分形态；此处只对照可见口宽，不认定图谱相型或沿用贫富断语。",
+      "historical_view_en": "The historical illustration describes a small mouth. This is a limited comparison of visible width, not a classification or a judgment of fortune."
+    },
+    {
+      "id": "MY25-LIP-THIN-01",
+      "organ": "口",
+      "traditional_name": "相唇（可见厚度）",
+      "source_phrase": "欲厚而不欲薄",
+      "modern_observation": "上下唇可见厚度总和与口宽之比",
+      "mode": "geometry_only",
+      "linked_metric": "mouth.lip",
+      "conclusion_from_metric_allowed": false,
+      "source": {
+        "work": "麻衣相法",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "volume": "卷二",
+        "section": "相唇",
+        "pdf_page_zero_based": 90,
+        "source_url": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "verification": "prior_visual_read_M18_5_M185-LIP-THICKNESS"
+      },
+      "caveat": "仅为当次照片的局部比例对照，不能认定完整古籍相型；表情、妆容及拍摄角度会影响测量。",
+      "conditions": [
+        {
+          "metric": "mouth.lip",
+          "operator": "lt",
+          "value": 0.045
+        }
+      ],
+      "historical_view_zh": "相唇篇记载古代对唇厚薄的审美偏好；这一偏好不是现代评价标准，更不能据此评价一个人。",
+      "historical_view_en": "The text records a historical preference about lip thickness. That preference is not a modern standard or a judgment of anyone's character."
+    },
+    {
+      "id": "MY25-LIP-THICK-01",
+      "organ": "口",
+      "traditional_name": "相唇（可见厚度）",
+      "source_phrase": "欲厚而不欲薄",
+      "modern_observation": "上下唇可见厚度总和与口宽之比",
+      "mode": "geometry_only",
+      "linked_metric": "mouth.lip",
+      "conclusion_from_metric_allowed": false,
+      "source": {
+        "work": "麻衣相法",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "volume": "卷二",
+        "section": "相唇",
+        "pdf_page_zero_based": 90,
+        "source_url": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "verification": "prior_visual_read_M18_5_M185-LIP-THICKNESS"
+      },
+      "caveat": "仅为当次照片的局部比例对照，不能认定完整古籍相型；表情、妆容及拍摄角度会影响测量。",
+      "conditions": [
+        {
+          "metric": "mouth.lip",
+          "operator": "gt",
+          "value": 0.125
+        }
+      ],
+      "historical_view_zh": "相唇篇记载古代对丰厚唇形的偏好；这是历史审美，不是现代个人评价。",
+      "historical_view_en": "The historical text expresses a preference for fuller lips. This is historical aesthetics, not a personal assessment."
     }
   ],
   "framework_notes": [

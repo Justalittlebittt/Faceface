@@ -1,6 +1,6 @@
 {
-  "revision": "M19.1",
-  "provenance": "Exact migration of M18.3 existing bilingual content; no new source claims",
+  "revision": "M19.4",
+  "provenance": "Exact migration of M18.3 existing bilingual content; no new source claims; M19.4 three descriptive cards from M18.5 prior scan evidence",
   "metrics": [
     "face.aspect",
     "eyes.openness",
@@ -372,6 +372,120 @@
           "scene": "古籍有时会把外貌和带偏见的评价联系在一起。今天反而值得问问：一张照片里的表情，真的能代表一个人的全部吗？",
           "question": "你有没有在深入了解一个人之后，彻底改变过最初的印象？",
           "practice": "回想一次被后来事实改变的第一印象，想想是什么信息让判断发生变化。"
+        }
+      }
+    },
+    {
+      "id": "MY25-MOUTH-SMALL-01",
+      "region": "mouth",
+      "english": {
+        "organ": "Mouth",
+        "title": "Mouth size (historical illustration)",
+        "gloss": "Small mouth (partial descriptive reference)",
+        "caveat": "A partial comparison of a photographed ratio only. Expression, cosmetics and camera angle matter; this does not establish a complete classical type."
+      },
+      "life": {
+        "zh": {
+          "title": "表达不止一种方式",
+          "temperament": "不同文化对外貌的分类方式各异，但表达的价值并不取决于外貌。可以把这一历史图谱当成观察传统分类的窗口。",
+          "retrospective": "回顾自己曾经接触的审美或表达观念，哪些值得保留、哪些可以重新理解？",
+          "outlook": "选择一种你喜欢的表达方式，记录它何时最有用。"
+        },
+        "en": {
+          "title": "More than one way to express",
+          "temperament": "Historical illustrations classified appearance in different ways. The value of expression does not depend on appearance; this is an invitation to consider that distinction.",
+          "retrospective": "Consider the aesthetic or expressive conventions you have encountered. Which are worth retaining, and which might you reconsider?",
+          "outlook": "Choose a way of expressing yourself and note when it is most useful."
+        }
+      },
+      "editorial": {
+        "zh": {
+          "theme": "表达不止一种方式",
+          "scene": "不同文化对外貌的分类方式各异，但表达的价值并不取决于外貌。可以把这一历史图谱当成观察传统分类的窗口。",
+          "question": "有哪些表达方式是你自己喜欢的？",
+          "practice": "选择一种你喜欢的表达方式，记录它何时最有用。"
+        },
+        "en": {
+          "theme": "More than one way to express",
+          "scene": "Historical illustrations classified appearance in different ways. The value of expression does not depend on appearance; this is an invitation to consider that distinction.",
+          "question": "Which ways of expressing yourself do you enjoy?",
+          "practice": "Choose a way of expressing yourself and note when it is most useful."
+        }
+      }
+    },
+    {
+      "id": "MY25-LIP-THIN-01",
+      "region": "mouth",
+      "english": {
+        "organ": "Mouth",
+        "title": "Lip thickness (historical text)",
+        "gloss": "The text prefers thick rather than thin lips (historical preference)",
+        "caveat": "A partial comparison of a photographed ratio only. Expression, cosmetics and camera angle matter; this does not establish a complete classical type."
+      },
+      "life": {
+        "zh": {
+          "title": "审美与价值的距离",
+          "temperament": "古代审美标准会随时代变化。阅读这些形态词时，可以同时思考外貌分类与个人价值之间的区别。",
+          "retrospective": "回顾自己曾经接触的审美或表达观念，哪些值得保留、哪些可以重新理解？",
+          "outlook": "记下一项你认为不应由外貌决定的个人价值。"
+        },
+        "en": {
+          "title": "Appearance and value are distinct",
+          "temperament": "Standards of appearance change across time and cultures. Historical shape terms offer a chance to consider the distinction between appearance and personal value.",
+          "retrospective": "Consider the aesthetic or expressive conventions you have encountered. Which are worth retaining, and which might you reconsider?",
+          "outlook": "Write down one personal value that should not depend on appearance."
+        }
+      },
+      "editorial": {
+        "zh": {
+          "theme": "审美与价值的距离",
+          "scene": "古代审美标准会随时代变化。阅读这些形态词时，可以同时思考外貌分类与个人价值之间的区别。",
+          "question": "哪些外在标准是你愿意重新审视的？",
+          "practice": "记下一项你认为不应由外貌决定的个人价值。"
+        },
+        "en": {
+          "theme": "Appearance and value are distinct",
+          "scene": "Standards of appearance change across time and cultures. Historical shape terms offer a chance to consider the distinction between appearance and personal value.",
+          "question": "Which appearance standards would you like to reconsider?",
+          "practice": "Write down one personal value that should not depend on appearance."
+        }
+      }
+    },
+    {
+      "id": "MY25-LIP-THICK-01",
+      "region": "mouth",
+      "english": {
+        "organ": "Mouth",
+        "title": "Lip thickness (historical text)",
+        "gloss": "The text prefers thick rather than thin lips (historical preference)",
+        "caveat": "A partial comparison of a photographed ratio only. Expression, cosmetics and camera angle matter; this does not establish a complete classical type."
+      },
+      "life": {
+        "zh": {
+          "title": "传统审美的变化",
+          "temperament": "同一形态在不同历史文化中可能拥有不同的审美意义。古籍中的偏好可以作为了解这些变化的材料。",
+          "retrospective": "回顾自己曾经接触的审美或表达观念，哪些值得保留、哪些可以重新理解？",
+          "outlook": "观察一种不同年代的审美风格，记录它与你的偏好有何不同。"
+        },
+        "en": {
+          "title": "Changing ideals of beauty",
+          "temperament": "The same visible form may carry different aesthetic associations in different cultures and periods. Historical preferences help illustrate that variation.",
+          "retrospective": "Consider the aesthetic or expressive conventions you have encountered. Which are worth retaining, and which might you reconsider?",
+          "outlook": "Explore a historical aesthetic and note how it differs from your own preferences."
+        }
+      },
+      "editorial": {
+        "zh": {
+          "theme": "传统审美的变化",
+          "scene": "同一形态在不同历史文化中可能拥有不同的审美意义。古籍中的偏好可以作为了解这些变化的材料。",
+          "question": "你如何看待不同时代的审美差异？",
+          "practice": "观察一种不同年代的审美风格，记录它与你的偏好有何不同。"
+        },
+        "en": {
+          "theme": "Changing ideals of beauty",
+          "scene": "The same visible form may carry different aesthetic associations in different cultures and periods. Historical preferences help illustrate that variation.",
+          "question": "How do you think about differences in beauty ideals across eras?",
+          "practice": "Explore a historical aesthetic and note how it differs from your own preferences."
         }
       }
     }

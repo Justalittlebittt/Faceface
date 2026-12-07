@@ -1,5 +1,5 @@
 {
-  "revision": "M19.2",
+  "revision": "M19.4",
   "scope": "Proposed frontal visual-language inventory, not an exhaustive historical ontology; only implemented rows are runtime descriptor IDs. Candidate landmarks are research hints, not validated implementations.",
   "entries": [
     {
@@ -104,7 +104,8 @@
       "sourceCardIds": [
         "MY25-MOUTH-01",
         "MY25-MOUTH-OX-01",
-        "MY25-MOUTH-CATFISH-01"
+        "MY25-MOUTH-CATFISH-01",
+        "MY25-MOUTH-SMALL-01"
       ]
     },
     {
@@ -141,7 +142,9 @@
       ],
       "limit": "张嘴时不可用；妆容影响",
       "sourceCardIds": [
-        "MY25-MOUTH-OX-01"
+        "MY25-MOUTH-OX-01",
+        "MY25-LIP-THIN-01",
+        "MY25-LIP-THICK-01"
       ]
     },
     {

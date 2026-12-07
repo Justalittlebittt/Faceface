@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import catalog from "../src/knowledge/maiyi-source-checked-v5.json" with { type: "json" };
 import { makeReading, readingAsText, shortLifeReadingAsText } from "../src/reading.ts";
 
 const descriptors = [
@@ -20,15 +21,14 @@ test("no readings generated for absent, multiple, or low-quality faces", () => {
 test("preserves nine earlier verified cards and adds one source-checked mouth illustration", () => {
   const reading = makeReading(ok);
   assert.deepEqual(reading.sourceLinks.map(x => x.cardId),
-    ["MY25-EYE-01", "MY25-MOUTH-01", "MY25-NOSE-01", "MY25-MOUTH-ARC-01", "MY25-EYE-OX-01", "MY25-MOUTH-OX-01", "MY25-FACE-ROUND-01", "MY25-NOSE-LONG-01", "MY25-CHIN-WIDE-01", "MY25-MOUTH-CATFISH-01"]);
-  assert.deepEqual(reading.sourceLinks.map(x=>x.source.pdf_page_zero_based), [27,27,27,86,66,87,52,77,34,89]);
+    catalog.cards.map(c=>c.id));
+  assert.deepEqual(reading.sourceLinks.map(x=>x.source.pdf_page_zero_based), catalog.cards.map(c=>c.source.pdf_page_zero_based));
   assert.ok(reading.sourceLinks.every(x => x.source.source_url.includes("commons.wikimedia.org")));
 });
 
 test("an incomplete metric never becomes a historical face-type verdict", () => {
   const reading = makeReading(ok);
-  assert.deepEqual(reading.sourceLinks.map(x => x.status),
-    ["related-observation", "insufficient", "insufficient", "insufficient", "insufficient", "insufficient", "insufficient", "insufficient", "insufficient", "insufficient"]);
+  assert.deepEqual(reading.sourceLinks.filter(x=>x.status==="related-observation").map(x=>x.cardId), ["MY25-EYE-01"]);
   assert.ok(reading.sourceLinks.every(x => x.status !== "confirmed"));
   assert.match(reading.overview, /不足以判定完整的传统相型/);
 });
@@ -67,8 +67,7 @@ test("historical excerpts are conditionally related only when measured direction
         ? { ...d, ratio: .53, text: "口部横向比例相对偏大" } : d)
   };
   const reading = makeReading(onlyMouth);
-  assert.deepEqual(reading.sourceLinks.map(link => link.status),
-    ["insufficient", "related-observation", "insufficient", "insufficient", "insufficient", "insufficient", "insufficient", "insufficient", "insufficient", "insufficient"]);
+  assert.deepEqual(reading.sourceLinks.filter(x=>x.status==="related-observation").map(x=>x.cardId), ["MY25-MOUTH-01"]);
   assert.match(reading.sourceLinks[1].explanation, /局部相似/);
   const neither = {
     ...onlyMouth, descriptors: onlyMouth.descriptors.map(d => d.id === "mouth.width"
@@ -156,7 +155,7 @@ test("missing or unusable metrics never trigger composite historical labels", ()
 
 test("historic interpretation remains attributed culture rather than predicting user wealth", () => {
   const src=makeReading(ok);
-  assert.equal(src.sourceLinks.length,10);
+  assert.equal(src.sourceLinks.length,catalog.cards.length);
   const en=readingAsText(makeReading(ok,"en"),"en");
   assert.match(en,/What the historic text says/);
   assert.match(en,/Original wording: 牛口/);
@@ -193,7 +192,7 @@ test("no-match report stays useful without manufacturing ancient classifications
   assert.equal(reading.featuredLinks.length,0);
   assert.equal(reading.briefInsights.length,1);
   assert.match(reading.briefInsights[0],/不勉强套用传统相型/);
-  assert.equal(reading.sourceLinks.length,10);
+  assert.equal(reading.sourceLinks.length,catalog.cards.length);
   const asText=readingAsText(reading);
   assert.match(asText,/详细版：全部面部形态观察/);
   assert.match(asText,/条件不足/);

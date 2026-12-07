@@ -8,7 +8,9 @@ const scenarios = [
  ["wide eyes",{"eyes.openness":.37},["MY25-EYE-OX-01"]],
  ["wide full mouth",{"mouth.width":.53,"mouth.lip":.15},["MY25-MOUTH-OX-01"]],
  ["long nose wide jaw",{"nose.length":.28,"jaw.width":.83},["MY25-NOSE-LONG-01","MY25-CHIN-WIDE-01"]],
- ["narrow mouth short nose",{"mouth.width":.32,"nose.length":.13},[]],
+ ["narrow mouth short nose",{"mouth.width":.32,"nose.length":.13},["MY25-MOUTH-SMALL-01"]],
+ ["thin lips",{"mouth.lip":.03},["MY25-LIP-THIN-01"]],
+ ["thick lips",{"mouth.lip":.15},["MY25-LIP-THICK-01"]],
  ["downward mouth",{"mouth.corner":.40},[]]
 ];
 for(const [name,patch,expected] of scenarios) test("quick report: "+name,()=>{
@@ -50,5 +52,15 @@ test("public narrative includes third independent region, with exact matched sou
    assert.ok(output.includes(source.observation));
    assert.ok(output.includes(item.title));
   }
+ }
+});
+
+test("new descriptive references respect borderline and unusable lip observations",()=>{
+ for(const [id,metric,ratio] of [["MY25-MOUTH-SMALL-01","mouth.width",.32],["MY25-LIP-THIN-01","mouth.lip",.03],["MY25-LIP-THICK-01","mouth.lip",.15]]){
+ for(const lang of ["en","zh"])for(const [certainty,usable,expected] of [["clear",true,"related-observation"],["borderline",true,"insufficient"],["unavailable",false,"insufficient"],["clear",false,"insufficient"]]){
+ const descriptors=[{id:metric,ratio,region:"mouth",measurement:metric,text:"synthetic",caveat:"synthetic",certainty,usable}];
+ const reading=makeReading({status:"ok",message:"synthetic",descriptors},lang);
+ assert.equal(reading.sourceLinks.find(x=>x.cardId===id).status,expected);
+ }
  }
 });
