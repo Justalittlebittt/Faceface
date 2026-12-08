@@ -508,9 +508,9 @@ test("concise life reading is separated from detailed book citations and source 
     const reading=makeReading(ok,lang);
     const brief=shortLifeReadingAsText(reading,lang);
     assert.equal(reading.lifeNarratives.length, reading.featuredLinks.length);
-    assert.ok(brief.includes(lang==="en" ? "LOOKING BACK" : "回看过往"));
-    assert.ok(brief.includes(lang==="en" ? "LOOKING AHEAD" : "未来走势"));
-    assert.ok(brief.includes(lang==="en" ? "TEMPERAMENT" : "性情主题"));
+    assert.ok(brief.includes(lang==="en" ? "CULTURAL INTERPRETATION" : "传统文化意象"));
+    assert.ok(brief.includes(lang==="en" ? "OPTIONAL REFLECTION" : "可选反思练习"));
+    assert.ok(brief.includes(reading.publicStory.title));
     assert.ok(brief.includes(lang==="en" ? "OBSERVED BASIS:" : "对应的形态依据："));
     for (const item of reading.lifeNarratives) {
       const evidence = reading.featuredLinks.find(link => link.cardId === item.sourceCardId);
@@ -586,7 +586,7 @@ test("historical outcomes remain archived even when photo does not match their s
 
 test("public optional reflection has a general fallback without inventing a match",()=>{
  const neutral={...ok,descriptors:descriptors.map(d=>({...d,usable:false}))};
- for(const lang of ["zh","en"]){const r=makeReading(neutral,lang);assert.equal(r.lifeNarratives.length,0);assert.equal(r.culturalPrompts.length,1);assert.equal(r.culturalPrompts[0].kind,"general-reflection");assert.ok(shortLifeReadingAsText(r,lang).includes(r.culturalPrompts[0].text));}
+ for(const lang of ["zh","en"]){const r=makeReading(neutral,lang);assert.equal(r.lifeNarratives.length,0);assert.equal(r.culturalPrompts.length,1);assert.equal(r.culturalPrompts[0].kind,"general-reflection");assert.ok(shortLifeReadingAsText(r,lang).includes(r.publicStory.recall));}
 });
 test("matched optional reflection remains cultural rather than a personal claim",()=>{
  const r=makeReading(ok,"en");assert.ok(r.culturalPrompts.length);assert.ok(r.culturalPrompts.every(p=>p.kind==="matched-symbolism"));assert.equal(new Set(r.culturalPrompts.map(p=>p.topicId)).size,r.culturalPrompts.length);

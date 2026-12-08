@@ -1,0 +1,176 @@
+{
+  "revision": "MVP-1",
+  "scope": "Source-linked cultural paraphrases, not predictions. Reflection questions are original modern editorial prompts.",
+  "cards": [
+    {
+      "id": "MY25-EYE-01",
+      "theme": "observation",
+      "en": "The old eye descriptions include slender forms; our image measures eyelid opening, not the complete contour.",
+      "zh": "传统眼形描述中有细长一类；本次对照的是眼睑开合，并非完整眼形。"
+    },
+    {
+      "id": "MY25-EYE-OX-01",
+      "theme": "observation",
+      "en": "Traditional illustrated eye forms use ox imagery for large, round eyes. The present observation concerns eyelid opening, not pupil shape.",
+      "zh": "传统眼形图谱以牛眼比喻大而圆的眼形，本次只观察眼睑开合，不能确认眼珠形态。"
+    },
+    {
+      "id": "MY25-MOUTH-01",
+      "theme": "expression",
+      "en": "Traditional descriptions distinguish broad, square mouth forms. Only the width direction is measured here, not the full square outline.",
+      "zh": "传统相书将方阔口形纳入形态分类；本次只能对照口宽，不能确认方正轮廓。"
+    },
+    {
+      "id": "MY25-MOUTH-ARC-01",
+      "theme": "expression",
+      "en": "An old mouth illustration evokes an upward crescent. A momentary smile can produce a similar curve, so the comparison is limited to the photographed expression.",
+      "zh": "传统口形图借上弯的月弧描写轮廓；微笑也能产生这种弧度，因此只对照当次表情。"
+    },
+    {
+      "id": "MY25-MOUTH-OX-01",
+      "theme": "abundance",
+      "en": "The ox-mouth illustration connects full lips and its overall contour with a traditional wish for ample livelihood. That association belongs to historical belief, not anyone's financial future.",
+      "zh": "传统牛口图借丰厚双唇及整体口形寄托衣食丰足的愿望；这是历史文化观念，不是现实财运判断。"
+    },
+    {
+      "id": "MY25-MOUTH-CATFISH-01",
+      "theme": "appearance",
+      "en": "A historical mouth diagram uses fish imagery for a broad opening with lowered corners. Its old judgments about fortune do not apply to the person pictured.",
+      "zh": "传统口形图以鱼形比喻口阔、口角较低的轮廓，其中旧式贫富评价不适用于照片中的本人。"
+    },
+    {
+      "id": "MY25-MOUTH-SMALL-01",
+      "theme": "appearance",
+      "en": "The old mouth illustrations distinguish small and broad forms; relative width alone cannot identify an entire illustrated type.",
+      "zh": "传统口形图谱以大小区分轮廓，单独的口宽比例并不足以认定完整图式。"
+    },
+    {
+      "id": "MY25-LIP-THIN-01",
+      "theme": "appearance",
+      "en": "The historical lip chapter expresses a preference for thickness over thinness. This is a period-specific aesthetic, not a measure of human worth.",
+      "zh": "传统相唇篇记载偏好厚唇的观念；这是时代性的审美，不是个人价值的尺度。"
+    },
+    {
+      "id": "MY25-LIP-THICK-01",
+      "theme": "appearance",
+      "en": "The historical lip chapter favors fuller lips, illustrating how aesthetic preferences become part of cultural classification rather than a measure of personal worth.",
+      "zh": "传统相唇篇偏好丰厚唇形，体现审美如何进入历史分类，而非评价个人价值的标准。"
+    },
+    {
+      "id": "MY25-FACE-ROUND-01",
+      "theme": "balance",
+      "en": "Traditional descriptions pair rounded facial outlines with luster. Here the width-to-height ratio offers only a partial parallel; neither the complete contour nor luster is established.",
+      "zh": "传统相书将圆润面形与光泽一同描述；这里只能对照脸部宽长比例，不能确认完整圆形轮廓或光泽。"
+    },
+    {
+      "id": "MY25-NOSE-LONG-01",
+      "theme": "longview",
+      "en": "An old nasal verse associates length with a wish for longevity. Read as cultural symbolism rather than a prediction of health or lifespan, it evokes the long view.",
+      "zh": "传统鼻部诗句将鼻长与长寿愿望联系起来；作为文化意象可联想到长远，但并非健康或寿命信息。"
+    },
+    {
+      "id": "MY25-CHIN-WIDE-01",
+      "theme": "foundation",
+      "en": "The traditional Three Talents metaphor compares the chin to Earth and favors breadth and squareness. Our photo comparison concerns lower-face width alone.",
+      "zh": "传统三才以大地比喻颏部，偏好方阔轮廓；本次只对照下部脸宽，不能确认下巴方正。"
+    }
+  ],
+  "themes": {
+    "observation": {
+      "en": [
+        "Observation",
+        "Think of a conversation or decision you genuinely remember. What did you notice before deciding?",
+        "Before your next important decision, identify one fact you still need."
+      ],
+      "zh": [
+        "观察",
+        "回想一次你实际经历的谈话或选择：当时哪些细节帮助你理解情况？",
+        "下次重要决定前，先找出一个仍需核实的事实。"
+      ]
+    },
+    "expression": {
+      "en": [
+        "Expression",
+        "Recall an exchange in which a question or a clear statement made a difference.",
+        "In your next important conversation, listen fully and state one clear point."
+      ],
+      "zh": [
+        "表达",
+        "回想一次真实的交流：哪句话或哪个问题让沟通变得更清楚？",
+        "下一次重要交流，先听完整，再说清一个重点。"
+      ]
+    },
+    "abundance": {
+      "en": [
+        "Abundance",
+        "Recall a period when your daily life actually felt well supported. What made it so?",
+        "Choose one practical resource or routine worth protecting."
+      ],
+      "zh": [
+        "丰足",
+        "回想一段自己真实感到生活充实的时期：哪些条件最重要？",
+        "选出一项值得维护的日常资源或习惯。"
+      ]
+    },
+    "appearance": {
+      "en": [
+        "Form and understanding",
+        "Recall a time when further information changed your first impression.",
+        "Look for one concrete fact before forming your next judgment."
+      ],
+      "zh": [
+        "形态与理解",
+        "回想一次你因了解更多事实而改变第一印象的经历。",
+        "下次形成判断前，多了解一个具体事实。"
+      ]
+    },
+    "balance": {
+      "en": [
+        "Balance",
+        "Recall an actual choice between commitments. What did you decide to protect?",
+        "Choose one priority and give it a specific place in your schedule."
+      ],
+      "zh": [
+        "平衡",
+        "回想一次真实的责任取舍：当时你选择保留什么？",
+        "选出一个优先事项，为它安排具体时间。"
+      ]
+    },
+    "longview": {
+      "en": [
+        "The long view",
+        "Recall a decision whose actual consequences became clear over time.",
+        "Choose a longer-term goal and one action you can take now."
+      ],
+      "zh": [
+        "长远",
+        "回想一项你真正做过、后来才看清影响的决定。",
+        "选一个长期目标，写下现在可以采取的一步。"
+      ]
+    },
+    "foundation": {
+      "en": [
+        "Foundations",
+        "Recall a real change in which a resource, person or habit helped.",
+        "Identify one reliable support for your next undertaking."
+      ],
+      "zh": [
+        "根基",
+        "回想一次真实的变化：有哪些资源、关系或习惯提供了帮助？",
+        "为下一项计划确定一个可靠的支点。"
+      ]
+    },
+    "whole": {
+      "en": [
+        "The whole picture",
+        "Recall a choice you actually made, and consider what you would keep or change.",
+        "Choose a small practical step based on your circumstances."
+      ],
+      "zh": [
+        "整体观察",
+        "从自己真正记得的一次取舍开始：什么值得保留，什么想改变？",
+        "结合现实情况，选一个可以实行的小步骤。"
+      ]
+    }
+  }
+}

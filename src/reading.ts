@@ -1,3 +1,4 @@
+import {buildPublicStory, type PublicStory} from "./publicStory.ts";
 import publicObservationGroups from "./knowledge/public-observation-groups-v1.json" with { type: "json" };
 import culturalContext from "./knowledge/report-cultural-context-v1.json" with { type: "json" };
 import catalog from "./knowledge/maiyi-source-checked-v5.json" with { type: "json" };
@@ -72,6 +73,7 @@ export type FaceReading = {
   heading: string;
   overview: string;
   patternSummary: string;
+  publicStory: PublicStory;
   visibleGroups: {id:string; title:string; observations:{id:string; text:string}[]}[];
   crossRegionStudy: { title: string; narrative: string } | null;
   observations: Descriptor[];
@@ -230,6 +232,10 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
     return observations.length ? [{id:group.id,title:group[language],observations}] : [];
   });
 
+  const undecided = analysis.descriptors.filter(d=>d.usable===false||d.certainty==="borderline"||d.certainty==="unavailable"||!Number.isFinite(d.ratio)||d.ratio<=0);
+  const uncertainty = undecided.length ? (language==="en"?"Some measurements remain undecided: ":"以下项目暂不作判断：")+undecided.map(d=>localizeDescriptor(d,language).region).join(language==="en"?", ":"、")+(language==="en"?". Retake in even light with a relaxed expression if you wish.":"。如需重拍，可使用均匀光线与自然表情。") : "";
+  const publicStory=buildPublicStory(sourceLinks,narrativeLinks,uncertainty,language);
+
   const briefInsights = featuredLinks.length
     ? featuredLinks.map(link => language === "en"
       ? "This image shows: " + link.observation + ". The checked Mai Yi Xiang Fa phrase \"" +
@@ -308,6 +314,7 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
         sourceLinks.filter(link => link.status === "related-observation").length +
         " 项可联系到已核对的古籍形态用语，但都不足以判定完整的传统相型。",
     patternSummary,
+    publicStory,
     visibleGroups,
     crossRegionStudy,
     observations: analysis.descriptors.map(d => localizeDescriptor(d, language)),
@@ -333,40 +340,19 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
 /** User-facing report export defaults to concise, not research details. */
 export function shortLifeReadingAsText(reading: FaceReading, language: Language = "en"): string {
   const en = language === "en";
+  const story=reading.publicStory;
   const parts=[
-    en ? "FACEFACE | YOUR LIFE READING" : "FACEFACE｜人生面相解读",
-    en ? "A traditional, speculative interpretation. Not a factual account of your past or a reliable forecast." :
-      "传统相术主题的推演，不代表已知晓你的过往，也不保证未来预测准确。",
-    ""
+    en?"FACEFACE | YOUR CULTURAL READING":"FACEFACE｜面相文化解读",
+    en?"A cultural interpretation, not a factual account of your past or a prediction of your future.":"传统文化意象解读，不代表已知晓你的过往，也不预测未来。",
+    "",story.title,"",
+    en?"YOUR VISIBLE FEATURES":"你的面部形态",reading.patternSummary,
+    ...(story.observed.length?[en?"OBSERVED BASIS:":"对应的形态依据：",...story.observed]:[]),
+    ...(story.uncertainty?[story.uncertainty]:[]),"",
+    en?"CULTURAL INTERPRETATION":"传统文化意象",...story.culture,"",
+    en?"OPTIONAL REFLECTION":"可选反思练习",story.recall,story.next,"",
+    en?"PHOTO DETAILS":"照片局部观察"
   ];
-  if (!reading.lifeNarratives.length) {
-    parts.push(en
-      ? "No specific traditional theme matches these measurements closely enough. We will not invent one."
-      : "这些照片比例暂无足够明确的传统主题对应；系统不会凭空编造过往。", "");
-  } else {
-    const chapters = [
-      [en ? "LOOKING BACK (POSSIBILITY)" : "回看过往（推测）", "retrospective"],
-      [en ? "TEMPERAMENT THEME" : "性情主题", "temperament"],
-      [en ? "LOOKING AHEAD (POSSIBILITY)" : "未来走势（推测）", "outlook"]
-    ] as const;
-    for (const [title, field] of chapters) {
-      parts.push(title);
-      for (const item of reading.lifeNarratives) parts.push(item.title, item[field]);
-      parts.push("");
-    }
-  }
-  parts.push(en ? "YOUR VISIBLE FEATURES" : "你的面部形态", reading.patternSummary, "");
-  for (const item of reading.lifeNarratives) {
-    const evidence = reading.sourceLinks.find(link => link.cardId === item.sourceCardId);
-    if (evidence) parts.push((en ? "OBSERVED BASIS: " : "对应的形态依据：") + item.title, evidence.observation, "");
-  }
-  parts.push(en ? "PHOTO DETAILS" : "照片局部观察");
-  for(const group of reading.visibleGroups) parts.push(group.title, ...group.observations.map(item=>item.text), "");
-  parts.push(en ? "OPTIONAL REFLECTION" : "可选反思练习");
-  for(const prompt of reading.culturalPrompts) parts.push(prompt.title, prompt.text, "");
-  parts.push(en
-    ? "Check the past suggestions against your own experience. A resemblance does not validate the prediction. The underlying cultural references are retained for internal source review."
-    : "请自行核对过往的描述；即使有所相似也不代表预测得到验证。原书出处和判断限制保留用于内部内容核查。");
+  for(const group of reading.visibleGroups)parts.push(group.title,...group.observations.map(o=>o.text),"");
   return parts.join("\n");
 }
 

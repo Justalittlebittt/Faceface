@@ -227,7 +227,7 @@ try {
     throw new Error("Brief traditional-life mode must be default and hide source/geometry audit");
   }
   const shortText=await page.locator(".life-reading-brief").textContent();
-  if (!shortText?.includes("过往") || !shortText.includes("未来") ||
+  if (!shortText?.includes("传统文化意象") || !shortText.includes("可选反思练习") ||
       !shortText.includes("对应的形态依据") ||
       shortText.includes("PDF 零起页") || shortText.includes("原书扫描")) {
     throw new Error("Brief life-reading story is missing or leaks technical book citation");
@@ -246,7 +246,7 @@ try {
   const briefPath=await briefDownload.path();
   if (!briefPath) throw new Error("Brief report download missing");
   const briefFile=await readFile(briefPath,"utf8");
-  if (!briefFile.includes("回看过往") || !briefFile.includes("未来走势") || !briefFile.includes("照片局部观察") ||
+  if (!briefFile.includes("传统文化意象") || !briefFile.includes("可选反思练习") || !briefFile.includes("照片局部观察") ||
       briefFile.includes("PDF 零起页") || briefFile.includes("古籍文化解读")) {
     throw new Error("Brief file contains detailed original sources or is missing life-reading sections");
   }

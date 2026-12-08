@@ -25,17 +25,15 @@ for(const [name,patch,expected] of scenarios) test("quick report: "+name,()=>{
  }
 });
 
-test("chapter-first export keeps past, symbolic self, future and observations in order",()=>{
- const descriptors=Object.entries({...baseline,"nose.length":.28,"jaw.width":.83}).map(([id,ratio])=>({id,ratio,region:id.split(".")[0],measurement:id,text:id+" "+ratio,caveat:"synthetic",certainty:"clear"}));
+test("public export uses a coherent cultural reading with a single optional reflection",()=>{
+ const descriptors=Object.entries({...baseline,"nose.length":.28,"jaw.width":.83}).map(([id,ratio])=>({id,ratio,region:id,measurement:id,text:id+" "+ratio,caveat:"synthetic",certainty:"clear"}));
  for(const language of ["en","zh"]){
   const reading=makeReading({status:"ok",message:"synthetic",descriptors},language);
   const output=shortLifeReadingAsText(reading,language);
-  const headings=language==="en"?["LOOKING BACK (POSSIBILITY)","TEMPERAMENT THEME","LOOKING AHEAD (POSSIBILITY)","YOUR VISIBLE FEATURES","OBSERVED BASIS:"]:["回看过往（推测）","性情主题","未来走势（推测）","你的面部形态","对应的形态依据："];
-  const positions=headings.map(x=>output.indexOf(x));
-  assert.ok(positions.every((x,i)=>x>=0&&(i===0||x>positions[i-1])));
-  for(const item of reading.lifeNarratives){
-   for(const field of ["retrospective","temperament","outlook"]) assert.equal(output.split(item[field]).length-1,1);
-  }
+  const story=reading.publicStory;
+  assert.deepEqual(story.cardIds,["MY25-NOSE-LONG-01","MY25-CHIN-WIDE-01"]);
+  for(const part of [...story.culture,story.recall,story.next])assert.equal(output.split(part).length-1,1);
+  assert.ok(output.indexOf(story.culture[0])<output.indexOf(story.recall));
  }
 });
 
@@ -50,7 +48,7 @@ test("public narrative includes third independent region, with exact matched sou
    const source=reading.sourceLinks.find(x=>x.cardId===item.sourceCardId);
    assert.equal(source.status,"related-observation");
    assert.ok(output.includes(source.observation));
-   assert.ok(output.includes(item.title));
+   assert.ok(reading.publicStory.cardIds.includes(item.sourceCardId));
   }
  }
 });
@@ -83,5 +81,21 @@ test("public observation groups cover all implemented metrics exactly once",()=>
   const actual=uncertain.visibleGroups.flatMap(g=>g.observations.map(o=>o.id));
   assert.equal(actual.length,7);
   for(const id of ["eyes.spacing","mouth.lip","nose.width"]) assert.ok(!actual.includes(id));
+ }
+});
+
+import acceptance from "../product/report-acceptance-fixtures.json" with {type:"json"};
+test("public story consumes every required cultural source in the fixed acceptance fixtures",()=>{
+ for(const fixture of acceptance.cases){
+  const values={...acceptance.baseline,...fixture.patch};
+  const descriptors=Object.entries(values).map(([id,[ratio,text,certainty="clear"]])=>({id,ratio,text,certainty,usable:certainty!=="unavailable",region:id,measurement:id,caveat:"synthetic"}));
+  for(const language of ["en","zh"]){
+   const reading=makeReading({status:"ok",message:"synthetic",descriptors},language);
+   const story=reading.publicStory;
+   for(const id of fixture.requiredCardIds)assert.ok(story.cardIds.includes(id),fixture.id+" / "+id);
+   for(const id of fixture.frameworkIds)assert.ok(story.frameworkIds.includes(id),fixture.id+" / "+id);
+   assert.ok(story.cardIds.every(id=>reading.sourceLinks.some(l=>l.cardId===id&&l.status==="related-observation")));
+   if(fixture.excludedMetrics.length)assert.ok(story.uncertainty);
+  }
  }
 });

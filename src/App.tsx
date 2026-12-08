@@ -618,47 +618,26 @@ export default function App() {
                 {reading && (
                   <div className="life-reading-brief" aria-label={language === "en" ? "Short life reading" : "简要面相解读"}>
                     <div className="life-reading-intro">
-                      <span>{language === "en" ? "A READING OF LIFE'S CHAPTERS" : "生平与未来的传统解读"}</span>
-                      <h3>{language === "en" ? "Three chapters of reflection" : "属于你的三个探索篇章"}</h3>
-                      <p>{language === "en"
-                        ? "These are possible interpretations, not known facts about your past or dependable predictions of your future."
-                        : "以下是传统面相主题的可能解读，不是已知的过去事实，也不是可靠的未来预言。"}</p>
+                      <span>{language==="en"?"A CULTURAL READING":"传统文化意象解读"}</span>
+                      <h3>{reading.publicStory.title}</h3>
+                      <p>{language==="en"?"A cultural interpretation, not a factual account of your past or a prediction of your future.":"传统文化意象解读，不代表已知晓你的过往，也不预测未来。"}</p>
                     </div>
-                    {reading.lifeNarratives.length ? (
-                      <div className="life-reading-chapters">
-                        {([
-                          ["01", language === "en" ? "Reflecting on the past" : "回顾过往", "retrospective"],
-                          ["02", language === "en" ? "Inner self · symbolic themes" : "内在自我 · 象征主题", "temperament"],
-                          ["03", language === "en" ? "Looking ahead · reflection" : "展望未来 · 生活启发", "outlook"]
-                        ] as const).map(([number, title, field]) => (
-                          <section className="life-chapter" key={field}>
-                            <span className="life-reading-number">{number}</span>
-                            <h4>{title}</h4>
-                            {reading.lifeNarratives.map(item => (
-                              <div className="life-chapter-theme" key={item.sourceCardId}>
-                                <h5>{item.title}</h5><p>{item[field]}</p>
-                              </div>
-                            ))}
-                          </section>
-                        ))}
-                      </div>
-                    ) : (
-                      <p className="life-reading-no-match">{language === "en"
-                        ? "No specific traditional theme matches these measurements closely enough."
-                        : "这些比例暂无足够明确的传统主题对应。"}</p>
-                    )}
-                    <section className="life-reading-segment life-reading-basis" aria-label={language === "en" ? "Your visible features" : "你的面部形态"}>
-                      <h4>{language === "en" ? "Your visible features" : "你的面部形态"}</h4>
+                    <section className="life-reading-segment life-reading-basis" aria-label={language==="en"?"Your visible features":"你的面部形态"}>
+                      <h4>{language==="en"?"Your visible features":"你的面部形态"}</h4>
                       <p>{reading.patternSummary}</p>
-                      {reading.lifeNarratives.map(item => {
-                        const evidence = reading.sourceLinks.find(link => link.cardId === item.sourceCardId);
-                        return evidence ? (
-                          <div className="life-reading-segment" key={item.sourceCardId}>
-                            <h5>{language === "en" ? "Observed basis" : "对应的形态依据"} · {item.title}</h5>
-                            <p>{evidence.observation}</p>
-                          </div>
-                        ) : null;
-                      })}
+                      {reading.publicStory.observed.length>0&&<div className="life-reading-segment">
+                        <h5>{language==="en"?"Observed basis":"对应的形态依据"}</h5>
+                        {reading.publicStory.observed.map((item,i)=><p key={i}>{item}</p>)}
+                      </div>}
+                      {reading.publicStory.uncertainty&&<p>{reading.publicStory.uncertainty}</p>}
+                    </section>
+                    <section className="life-chapter cultural-story">
+                      <h4>{language==="en"?"Cultural interpretation":"传统文化意象"}</h4>
+                      {reading.publicStory.culture.map((item,i)=><div className="life-chapter-theme" key={i}><p>{item}</p></div>)}
+                    </section>
+                    <section className="life-reading-segment" aria-label={language==="en"?"Optional reflection":"可选反思练习"}>
+                      <h4>{language==="en"?"Optional reflection":"可选反思练习"}</h4>
+                      <p>{reading.publicStory.recall}</p><p>{reading.publicStory.next}</p>
                     </section>
                     {reading.visibleGroups.length > 0 && <details className="life-reading-segment visible-feature-details">
                       <summary>{language === "en" ? "Explore your visible features" : "展开全部可见形态"}</summary>
@@ -669,13 +648,6 @@ export default function App() {
                         </section>)}
                       </div>
                     </details>}
-                    <section className="life-reading-segment" aria-label={language === "en" ? "Optional reflection" : "可选反思练习"}>
-                      <h4>{language === "en" ? "Optional reflection" : "可选反思练习"}</h4>
-                      {reading.culturalPrompts.map(prompt => <div className="life-reading-segment" key={prompt.topicId}><h5>{prompt.title}</h5><p>{prompt.text}</p></div>)}
-                    </section>
-                    <p className="life-reading-footnote">{language === "en"
-                      ? "Does any part feel familiar? Compare it with what really happened. A resemblance cannot establish that face reading works."
-                      : "哪些描述与你的经历相似？请结合真实经历自行核对；描述相似并不能证明面相预测准确。"}</p>
                   </div>
                 )}
                 {reportMode === "detailed" && (<>
