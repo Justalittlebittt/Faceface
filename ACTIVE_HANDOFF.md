@@ -1,5 +1,5 @@
 # Faceface 当前交接
-基线 M20.3（2026-12-08）。
+基线 M20.4（2026-12-08）。
 ## 核心目标
 免费、手机优先国际面相文化体验；照片本地处理→可观察形态→可追溯传统文化及象征性反思→单一公开报告。英文优先、中英切换；外貌不作为人格、过往、未来或健康事实证据。
 ## 当前状态
@@ -10,7 +10,8 @@
 - 设备级HAR、SDK及法律审核待完成。
 - M20.2 实际重读识典上下卷至卷终，新增45条五类主题记录（24参考、21待核），31条关联PDF既有ID；14段范围审计。保留M19.3的33条形态候选，不把关联当等价，不补缺字。非逐句完整蒸馏、非固定底本核验、未上线。research/M20_2_SHIDIAN_DISTILLATION.json。
 - M20.3 归并PDF69、识典主题45、异版形态33共147条原记录为19主题索引，7组概念别名去重；32项视觉词典逐项关联，33形态候选分流，其中13条含已实现字段，仅待核可观察片段。所有来源ID保留，不宣称147条独立知识；未复核原文或上线。research/M20_3_UNIFIED_KNOWLEDGE_INDEX.json。
+- M20.4 实际目视1925第一数字卷6页（52、66、77–79、90，0基），13候选分流：4已有卡可复用、2部分关联、7保留待核；无异版整句核实，无新上线卡。发现鼻长卡77页实际为鼻图，旧定位需纠正。research/M20_4_FIXED_SCAN_REVIEW.json。
 ## 下一项
-按M20.3 sourceReviewQueue中review_observable_fragment_only批次直接定位1925原页，先核可观察片段，复用既有正式卡；缺条件不补造。八相七字残文保持待核。只接入有可靠出处且可观测的形态文化材料，不编译个人命运判断。无需重复架构设计。
+优先查找鼻长卡真实诗句页，修正正式来源定位；再对剩余待核形态按价值批量核对，避免重复既有卡。八相七字残文保持待核。只接入有可靠出处且可观测的形态文化材料，不编译个人命运判断。无需重复架构设计。
 ## 索引
 research/cangjie-luckclub-pdf/PIPELINE_STATE.md、BOOK_OVERVIEW.md、candidates.json；docs/CANGJIE_BATCH_RUNBOOK.md；src/knowledge/visual-language-v1.json。测试站 https://justalittlebittt.github.io/Faceface/

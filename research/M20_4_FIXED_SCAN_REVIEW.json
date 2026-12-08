@@ -1,0 +1,444 @@
+{
+  "milestone": "M20.4",
+  "edition": "1925年文明书局秦慎安校勘本",
+  "scan": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf",
+  "date": "2026-12-08",
+  "pagesInspectedZeroBased": [
+    52,
+    66,
+    77,
+    78,
+    79,
+    90
+  ],
+  "findings": [
+    {
+      "page": 52,
+      "section": "论面邻接诗句",
+      "observation": "圆面和光泽并列；仅形态文化词可复用"
+    },
+    {
+      "page": 66,
+      "section": "相目图",
+      "observation": "牛眼图描述眼大、睛圆；图中眼形不等同眼裂比例"
+    },
+    {
+      "page": 77,
+      "section": "相鼻图",
+      "observation": "虎、胡羊、狮、悬胆鼻图；此前目录将鼻长诗定位于77，本次实际看到图页，旧定位需要纠正，不作为本批证据"
+    },
+    {
+      "page": 78,
+      "section": "相鼻图",
+      "observation": "伏犀、牛、截筒、蒜鼻图；局部形状和高度组合"
+    },
+    {
+      "page": 79,
+      "section": "相鼻图",
+      "observation": "盛囊、猴、鹰嘴、狗鼻图；鼻尖与梁脊等条件并列"
+    },
+    {
+      "page": 90,
+      "section": "相唇",
+      "observation": "正文有厚薄、上下唇相称等词；不支持以扁平口直接替代薄唇"
+    }
+  ],
+  "reviewed": [
+    {
+      "key": "ALT:M193-006",
+      "locator": "upper:109",
+      "label": "眼形纵横延展并带神彩",
+      "metrics": [
+        {
+          "id": "eyes.openness",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-EYE-01",
+            "MY25-EYE-OX-01"
+          ]
+        },
+        {
+          "id": "eyes.width",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "partial_existing",
+      "limit": "神彩不可测，不能只用眼睑比例确认组合",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [
+        "MY25-EYE-01"
+      ],
+      "pageInspectedZeroBased": 66,
+      "reason": "眼形图示存在眼大等词，但纵横延展与神彩的原组合未定位；已有细长卡仅为相关观测，非同义核验。",
+      "exactAlternatePassageVerified": false
+    },
+    {
+      "key": "ALT:M193-011",
+      "locator": "upper:248",
+      "label": "脸大与鼻小的组合",
+      "metrics": [
+        {
+          "id": "nose.width",
+          "status": "implemented",
+          "existingCards": []
+        },
+        {
+          "id": "nose.length",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-NOSE-LONG-01"
+          ]
+        },
+        {
+          "id": "face.aspect",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-FACE-ROUND-01"
+          ]
+        }
+      ],
+      "route": "hold",
+      "limit": "绝对脸大小不可由单张图推断；鼻小未明确纵横尺度",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [],
+      "pageInspectedZeroBased": 78,
+      "reason": "鼻图涉及鼻部大小和局部形态，但未定位脸大鼻小相对组合；不能将鼻长或鼻翼宽直接代替鼻整体大小。",
+      "exactAlternatePassageVerified": false
+    },
+    {
+      "key": "ALT:M193-012",
+      "locator": "upper:250",
+      "label": "鼻部瘦与面部丰满的组合",
+      "metrics": [
+        {
+          "id": "nose.width",
+          "status": "implemented",
+          "existingCards": []
+        },
+        {
+          "id": "cheek.relief",
+          "status": "unsupported",
+          "existingCards": []
+        }
+      ],
+      "route": "hold",
+      "limit": "体积非平面宽度",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [],
+      "pageInspectedZeroBased": 79,
+      "reason": "鼻图有局部宽窄及轮廓词；鼻瘦与面丰组合未定位，且面部丰厚不可由2D宽度代替。",
+      "exactAlternatePassageVerified": false
+    },
+    {
+      "key": "ALT:M193-016",
+      "locator": "upper:551",
+      "label": "唇薄与唇掀",
+      "metrics": [
+        {
+          "id": "mouth.lip",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-MOUTH-OX-01",
+            "MY25-LIP-THIN-01",
+            "MY25-LIP-THICK-01"
+          ]
+        }
+      ],
+      "route": "reuse_existing",
+      "limit": "厚度可局部测量，唇掀未测且原句重复",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [
+        "MY25-LIP-THIN-01",
+        "MY25-LIP-THICK-01"
+      ],
+      "pageInspectedZeroBased": 90,
+      "reason": "相唇正文可见厚薄对比；薄唇片段已覆盖，唇掀组合未核实，不追加规则。",
+      "exactAlternatePassageVerified": false
+    },
+    {
+      "key": "ALT:M193-017",
+      "locator": "lower:15",
+      "label": "方额及宽脸组合",
+      "metrics": [
+        {
+          "id": "forehead.width",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "face.aspect",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-FACE-ROUND-01"
+          ]
+        }
+      ],
+      "route": "hold",
+      "limit": "额部方形未测；宽脸仅相对比率",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [],
+      "pageInspectedZeroBased": 52,
+      "reason": "论面及邻接额部文字未证实方额宽脸组合；额方非脸宽。",
+      "exactAlternatePassageVerified": false
+    },
+    {
+      "key": "ALT:M193-020",
+      "locator": "lower:46",
+      "label": "眼大并显露眼睛",
+      "metrics": [
+        {
+          "id": "eyes.openness",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-EYE-01",
+            "MY25-EYE-OX-01"
+          ]
+        },
+        {
+          "id": "eyes.width",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "eyes.sclera",
+          "status": "deferred",
+          "existingCards": []
+        }
+      ],
+      "route": "reuse_existing",
+      "limit": "眼球大小、显露范围不可从开合比例直接确认",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [
+        "MY25-EYE-OX-01"
+      ],
+      "pageInspectedZeroBased": 66,
+      "reason": "牛眼图正文可见眼大睛圓，现有开合比例仅部分对照；显露条件不确认。",
+      "exactAlternatePassageVerified": false
+    },
+    {
+      "key": "ALT:M193-022",
+      "locator": "lower:50",
+      "label": "额尖且鼻小",
+      "metrics": [
+        {
+          "id": "forehead.width",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "nose.width",
+          "status": "implemented",
+          "existingCards": []
+        },
+        {
+          "id": "nose.length",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-NOSE-LONG-01"
+          ]
+        }
+      ],
+      "route": "hold",
+      "limit": "额尖未测；鼻大小语义尚不确定",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [],
+      "pageInspectedZeroBased": 78,
+      "reason": "鼻图不支持额尖鼻小的完整组合，额尖也未测。",
+      "exactAlternatePassageVerified": false
+    },
+    {
+      "key": "ALT:M193-023",
+      "locator": "lower:60,85,156",
+      "label": "宽口与其他外观条件",
+      "metrics": [
+        {
+          "id": "mouth.width",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-MOUTH-01",
+            "MY25-MOUTH-OX-01",
+            "MY25-MOUTH-CATFISH-01",
+            "MY25-MOUTH-SMALL-01"
+          ]
+        }
+      ],
+      "route": "partial_existing",
+      "limit": "仅宽度可观察；不能删掉完整组合的其他条件",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [
+        "MY25-MOUTH-01",
+        "MY25-MOUTH-CATFISH-01"
+      ],
+      "pageInspectedZeroBased": null,
+      "reason": "既有正式卡覆盖宽口方向；本轮未重新读取口图原页，不能声称重新核查或证实异版组合。",
+      "exactAlternatePassageVerified": false
+    },
+    {
+      "key": "ALT:M193-024",
+      "locator": "lower:76",
+      "label": "眼部外形圆",
+      "metrics": [
+        {
+          "id": "eyes.openness",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-EYE-01",
+            "MY25-EYE-OX-01"
+          ]
+        },
+        {
+          "id": "eyes.width",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "reuse_existing",
+      "limit": "圆形轮廓与开合比例不等价",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [
+        "MY25-EYE-OX-01"
+      ],
+      "pageInspectedZeroBased": 66,
+      "reason": "牛眼图的眼大睛圆仅作相关历史词；眼球圆与眼部外轮廓非同义，不增加卡。",
+      "exactAlternatePassageVerified": false
+    },
+    {
+      "key": "ALT:M193-027",
+      "locator": "lower:93,107",
+      "label": "圆脸意象",
+      "metrics": [
+        {
+          "id": "face.aspect",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-FACE-ROUND-01"
+          ]
+        },
+        {
+          "id": "face.contour",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "reuse_existing",
+      "limit": "已有宽长比例关联；不能确认完整圆形",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [
+        "MY25-FACE-ROUND-01"
+      ],
+      "pageInspectedZeroBased": 52,
+      "reason": "原页论面附近诗句含面圓光澤；已覆盖圆面历史意象，脸部宽长比非完整圆形。",
+      "exactAlternatePassageVerified": false
+    },
+    {
+      "key": "ALT:M193-028",
+      "locator": "lower:130",
+      "label": "头面宽且厚",
+      "metrics": [
+        {
+          "id": "face.aspect",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-FACE-ROUND-01"
+          ]
+        },
+        {
+          "id": "cheek.relief",
+          "status": "unsupported",
+          "existingCards": []
+        }
+      ],
+      "route": "hold",
+      "limit": "厚度未测；头部非脸部比例",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [],
+      "pageInspectedZeroBased": 52,
+      "reason": "原页未证实头面宽厚组合；头形、脸形与厚度不等同。",
+      "exactAlternatePassageVerified": false
+    },
+    {
+      "key": "ALT:M193-029",
+      "locator": "lower:179",
+      "label": "三角眼形",
+      "metrics": [
+        {
+          "id": "eyes.tilt",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "eyes.openness",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-EYE-01",
+            "MY25-EYE-OX-01"
+          ]
+        }
+      ],
+      "route": "hold",
+      "limit": "需要轮廓测量，不能用角度或开合替代",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [],
+      "pageInspectedZeroBased": 66,
+      "reason": "本页眼图未证实三角眼形；眼开合不等于三角形轮廓。",
+      "exactAlternatePassageVerified": false
+    },
+    {
+      "key": "ALT:M193-031",
+      "locator": "lower:281",
+      "label": "扁平口形",
+      "metrics": [
+        {
+          "id": "mouth.lip",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-MOUTH-OX-01",
+            "MY25-LIP-THIN-01",
+            "MY25-LIP-THICK-01"
+          ]
+        },
+        {
+          "id": "mouth.width",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-MOUTH-01",
+            "MY25-MOUTH-OX-01",
+            "MY25-MOUTH-CATFISH-01",
+            "MY25-MOUTH-SMALL-01"
+          ]
+        }
+      ],
+      "route": "hold",
+      "limit": "扁形语义及轮廓未核对，不等于薄唇",
+      "fixedEditionPage": null,
+      "publish": false,
+      "reuse": [],
+      "pageInspectedZeroBased": 90,
+      "reason": "相唇有厚薄和平不起等表述，但不能将扁平口形直接等同薄唇或宽口。",
+      "exactAlternatePassageVerified": false
+    }
+  ],
+  "stats": {
+    "partial_existing": 2,
+    "hold": 7,
+    "reuse_existing": 4
+  },
+  "criticalCorrection": "MY25-NOSE-LONG-01 的77页来源定位与实际截图不符，需要找到诗句真实页后纠正；本次不修改卡，避免无证据替换。",
+  "limitations": [
+    "不是13条异版原文逐一核实；本次查找的是固定底本相关片段。",
+    "没有新增生产卡；不推断个人属性。"
+  ]
+}
