@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="color-scheme" content="dark">
@@ -16,13 +18,13 @@
 <main>
   <p><a href="./">← Faceface</a></p>
   <h1>Privacy notice / 隐私说明</h1>
-  <p><strong>Experimental test site · 技术测试站点</strong> — last updated November 13, 2026. This is not a complete commercial service or scientific personality analysis.</p>
+  <p><strong>Experimental test site · 技术测试站点</strong> — last updated December 8, 2026. This is not a complete commercial service or scientific personality analysis.</p>
   <h2>Camera and image processing / 摄像头与照片处理</h2>
   <p>Camera permission is requested only when you tap the camera button. As an optional fallback, you can select a local image file without sending it to a server. Camera frames and selected files are processed locally in your browser using MediaPipe Face Landmarker. We do not provide a face-photo upload endpoint, user account, or server-side face-photo database. Image frames, landmarks and report data are not deliberately uploaded by the Faceface application. You may choose to save or share a text report using your own device.</p>
   <p>只有主动点击按钮才会申请摄像头权限。如果摄像头不可用，也可主动选择本地照片作为备用入口，文件不会上传服务器。面部照片在浏览器内使用 MediaPipe 本地分析。Faceface 当前没有照片上传接口、用户账号或服务端照片数据库；本应用不会主动上传照片、面部关键点或报告。只有你主动选择保存或分享时，文字报告才会交给设备上的下载或分享功能。</p>
   <h2>External requests / 第三方网络请求</h2>
-  <p>The test site is served by GitHub Pages; loading it may disclose ordinary connection details such as your IP address to the hosting service. MediaPipe runtime files are requested from jsDelivr and the model is downloaded from Google-hosted storage. These services can receive network metadata. We have not fully audited all SDK telemetry or providers' retention behavior; do not interpret “local inference” as a guarantee of absolutely no third-party data processing.</p>
-  <p>测试站点由 GitHub Pages 提供网页服务，网站请求可能将 IP 等连接信息交给托管商。模型运行文件来自 jsDelivr，模型权重从 Google 托管服务下载。相关服务可能处理网络元数据；SDK 遥测及第三方保留政策尚待完整审查，因此“本地分析”不等于没有任何第三方网络信息处理。</p>
+  <p>The test site is served by GitHub Pages; loading it may disclose ordinary connection details such as your IP address to the hosting service. MediaPipe runtime files are requested from jsDelivr and the model is downloaded from Google-hosted storage. These services can receive network metadata. The application uses a restrictive browser content policy to limit resource and connection destinations; this is not a guarantee against all possible data transfers. We have not fully audited all SDK telemetry or providers' retention behavior; do not interpret “local inference” as a guarantee of absolutely no third-party data processing.</p>
+  <p>测试站点由 GitHub Pages 提供网页服务，网站请求可能将 IP 等连接信息交给托管商。模型运行文件来自 jsDelivr，模型权重从 Google 托管服务下载。相关服务可能处理网络元数据；应用通过浏览器内容安全策略限制资源与连接目的地，但不能保证阻止所有可能的数据传输；SDK 遥测及第三方保留政策尚待完整审查，因此“本地分析”不等于没有任何第三方网络信息处理。</p>
   <h2>Storage, advertising and analytics / 存储、广告与分析</h2>
   <p>Faceface does not intentionally write your photo, landmarks or reports to localStorage, sessionStorage or an application database. Clearing or leaving the page discards the in-memory photo and report, except a text file you explicitly downloaded or shared. We do not currently include advertising or product analytics scripts. A browser or service provider may maintain its normal cache and access logs.</p>
   <p>本应用不主动把照片、关键点或报告写入浏览器持久化存储或数据库。清除/离开页面会丢弃应用内的临时内容，用户主动保存到设备的文件除外。当前不接广告或产品分析脚本；浏览器缓存及托管商访问日志不在应用控制范围内。</p>

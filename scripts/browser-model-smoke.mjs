@@ -36,6 +36,7 @@ try {
   const mobileProfile = engine === "webkit" ? devices["iPhone 13"] : devices["Pixel 7"];
   const page = await browser.newPage({ ...mobileProfile, viewport: { width: 390, height: 844 } });
   console.log("Mobile-engine integration test:", engine);
+  const blockedProbe = "https://example.invalid/faceface-csp-probe";
   const scriptErrors = [];
   const remoteFailures = [];
   const unexpectedNetworkWrites = [];
@@ -109,6 +110,21 @@ try {
   await page.goto(origin + "/#audit", { waitUntil: "domcontentloaded", timeout: 30000 });
   const robots = await page.locator('meta[name="robots"]').getAttribute("content");
   if (!robots?.includes("noindex")) throw new Error("Preview must remain noindex");
+  // The probe contains no user data; intercept if CSP regresses so it never leaves the test browser.
+  let probeReachedNetwork = false;
+  await page.route(blockedProbe, route => { probeReachedNetwork=true; return route.abort(); });
+  const blocked = await page.evaluate(async url => {
+    const violation = new Promise(resolve => {
+      document.addEventListener("securitypolicyviolation", event => {
+        if(event.violatedDirective === "connect-src" && event.blockedURI.includes("example.invalid")) resolve(true);
+      });
+      setTimeout(() => resolve(false), 3000);
+    });
+    try { await fetch(url); } catch { /* expected */ }
+    return violation;
+  },blockedProbe);
+  if(!blocked || probeReachedNetwork) throw new Error("Production CSP failed to block an unexpected connection");
+  await page.unroute(blockedProbe);
   // The actual international preview defaults to English, without persistent storage.
   const initialHeading = await page.locator(".hero h1").textContent();
   if (!initialHeading?.includes("You don't have to")) throw new Error("English must be default");
