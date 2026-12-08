@@ -1,3 +1,4 @@
+import catalog from "../src/knowledge/maiyi-source-checked-v5.json" with { type: "json" };
 /**
  * CI-only integration smoke. Uses Google's public MediaPipe example portrait.
  * The portrait is downloaded temporarily in CI; no user images are required,
@@ -263,6 +264,7 @@ try {
     briefInsightCount: document.querySelectorAll(".reading-insights p").length,
     detailedCollapsed: !document.querySelector("details.source-details")?.open,
     historicalCards: document.querySelectorAll(".source-detail").length,
+    optionalReflection: document.querySelector(".life-reading-brief [aria-label=\"可选反思练习\"]")?.textContent || null,
     historicalFrameworks: document.querySelectorAll(".framework-note").length,
     threeSectionsVisible: document.querySelectorAll(".three-sections-reading").length,
     threeSectionsParts: document.querySelectorAll(".three-sections-part").length,
@@ -280,11 +282,11 @@ try {
   if (diagnostics.descriptionCount !== 10 ||
       diagnostics.historicalHighlights < 1 || diagnostics.historicalHighlights > 2 ||
       diagnostics.briefInsightCount < 1 || !diagnostics.detailedCollapsed ||
-      diagnostics.historicalCards !== 10 || diagnostics.historicalFrameworks !== 3 ||
+      diagnostics.historicalCards !== catalog.cards.length || diagnostics.historicalFrameworks !== catalog.framework_notes.length ||
       diagnostics.threeSectionsVisible !== 1 || diagnostics.threeSectionsParts !== 3 ||
       !diagnostics.threeSectionsHasCaveat ||
       !diagnostics.detailedReport?.includes("不据此作出相型判断") ||
-      diagnostics.cameraError || scriptErrors.length) {
+      !diagnostics.optionalReflection || diagnostics.cameraError || scriptErrors.length) {
     throw new Error("Real browser face-to-source-linked report integration failed");
   }
   if (diagnostics.historicalHighlights === 2 &&
@@ -321,7 +323,7 @@ try {
       !savedText.includes("PDF 零起页86") ||
       !savedText.includes("扫描 PDF 零起页87") ||
       !savedText.includes("扫描 PDF 零起页52") ||
-      !savedText.includes("扫描 PDF 零起页77") ||
+      !savedText.includes("扫描 PDF 零起页76") ||
       !savedText.includes("扫描 PDF 零起页34") ||
       !savedText.includes("面上三停仔細看") ||
       !savedText.includes("PDF零起页35") ||
@@ -340,7 +342,7 @@ try {
   }
   await page.getByRole("button", { name: "Switch language / 切换语言" }).click();
   const englishBriefText = await page.locator(".life-reading-brief").textContent();
-  if (!englishBriefText?.includes("Observed basis")) {
+  if (!englishBriefText?.includes("Observed basis") || !englishBriefText?.includes("Optional reflection")) {
     throw new Error("English brief report is missing the measured basis for its themes");
   }
   const englishObservations = await page.locator(".observation strong").allTextContents();
@@ -376,7 +378,7 @@ try {
       !englishReport.includes("PDF zero-based page 89") ||
       !englishReport.includes("Original wording: 鮎魚口闊角低尖") ||
       !englishReport.includes("PDF zero-based page 52") ||
-      !englishReport.includes("PDF zero-based page 77") ||
+      !englishReport.includes("PDF zero-based page 76") ||
       !englishReport.includes("PDF zero-based page 34") ||
       !englishReport.includes("Three face sections (approximate photo study)") ||
       !englishReport.includes("PDF zero-based page 35") ||
@@ -407,7 +409,7 @@ try {
   await page.getByRole("button", { name: "Detailed Reading" }).click();
   await page.waitForSelector(".consistency-panel", { timeout: 90000 });
   const comparisonStats = await page.locator(".consistency-totals strong").allTextContents();
-  if (comparisonStats.join("|") !== "0 / 10|0 / 10") {
+  if (comparisonStats.join("|") !== `0 / 10|0 / ${catalog.cards.length}`) {
     throw new Error("M9 identical-picture local comparison drifted: " + comparisonStats.join("|"));
   }
   await page.locator(".consistency-details summary").click();

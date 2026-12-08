@@ -311,7 +311,7 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
       : "这些历史用语可以帮助理解传统相术如何描述外观，但不应被当作现实人格或未来事件的证据。需要做重要决定时，应优先依据真实行为与客观信息。",
     evidenceNotice: language === "en"
       ? "Source: Mai Yi Xiang Fa (麻衣相法), 1925 Wenming Press edition with Qin Shen'an collation. Catalog PDF zero-based pages: " + pages + ". All refer to the same Wikimedia digital file labelled 第1卷. English glosses are explanatory; geometry thresholds are modern experiments, not book criteria."
-      : "依据：1925年文明书局秦慎安校勘《麻衣相法》。目录对应同一数字文件第1卷的PDF零起页：" + pages + "。英文释义非权威译文，现代几何阈值并非古籍标准。"
+      : "依据：1925年文明书局秦慎安校勘《麻衣相法》。目录对应同一数字文件第1卷的PDF零起页：" + pages + "。英文释义非权威译文，现代几何阈值是项目实验设定，并非古籍标准。"
   };
 }
 

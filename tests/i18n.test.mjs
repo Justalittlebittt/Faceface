@@ -1,3 +1,4 @@
+import catalog from "../src/knowledge/maiyi-source-checked-v5.json" with { type: "json" };
 import assert from "node:assert/strict";
 import test from "node:test";
 import { copy, t, localizeDescriptor, localizeAnalysisMessage } from "../src/i18n.ts";
@@ -62,7 +63,7 @@ test("English and Chinese reports share source IDs and retain original historica
   assert.match(englishText,/Original wording: 頦為地，欲方而闊/);
   for(const page of [34,52,76]) assert.ok(englishText.includes("PDF zero-based page "+page));
   for(const phrase of ["面圓光澤","鼻長有壽","頦為地"]) assert.ok(chineseText.includes(phrase));
-  assert.equal(en.sourceLinks.length,10);
+  assert.deepEqual(en.sourceLinks.map(x=>x.cardId),catalog.cards.map(x=>x.id));
   assert.match(englishText,/Ox mouth/);
   assert.match(englishText,/What the historic text says/);
   assert.match(englishText,/Four Rivers/);

@@ -1,3 +1,4 @@
+import catalog from "../src/knowledge/maiyi-source-checked-v5.json" with { type: "json" };
 import assert from "node:assert/strict";
 import test from "node:test";
 import { comparePhotoAnalyses } from "../src/consistency.ts";
@@ -21,7 +22,7 @@ test("same photo descriptors yield no spurious category or classical source chan
   assert.ok(result);
   assert.equal(result.labelChangeCount,0);
   assert.equal(result.historicalChangeCount,0);
-  assert.equal(result.historical.length,10);
+  assert.deepEqual(result.historical.map(x=>x.cardId),catalog.cards.map(x=>x.id));
   assert.ok(result.descriptors.every(d=>d.ratioDelta===0));
 });
 
