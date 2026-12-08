@@ -1,0 +1,3080 @@
+{
+  "milestone": "M20.3",
+  "inputs": [
+    "research/cangjie-luckclub-pdf/candidates.json",
+    "research/M20_2_SHIDIAN_DISTILLATION.json",
+    "research/M19_3_ALTERNATE_EDITION_CANDIDATES.json",
+    "src/knowledge/visual-language-v1.json"
+  ],
+  "method": "基于已存候选归并，不重读或宣称核查原文；概念别名与主题关联分开；原候选ID不删。",
+  "records": [
+    {
+      "key": "PDF:F01",
+      "origin": "pdf",
+      "label": "相说总体次序",
+      "summary": "骨格、五行与多种观察维度共同构成传统分类框架；没有现代判定算法。",
+      "locator": "p3",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:F02",
+      "origin": "pdf",
+      "label": "十观清单",
+      "summary": "十观分威仪、精神、清浊、头圆、五岳三停、五官六府、腰背、手足、声音心田、形局五行；跨p3–7。",
+      "locator": "p3",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:F03",
+      "origin": "pdf",
+      "label": "五岳空间体系",
+      "summary": "额、左右颧、鼻、地阁以山岳命名；象征性区域索引。",
+      "locator": "p4",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:F04",
+      "origin": "pdf",
+      "label": "三停分区",
+      "summary": "上中下三段并列比较；传统边界不等于现有关键点分区。",
+      "locator": "p4",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:F05",
+      "origin": "pdf",
+      "label": "五官六府",
+      "summary": "五官为眉眼耳鼻口；六府为额侧、颧区、地角边腮的分组（p4–5）。",
+      "locator": "p4",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:F06",
+      "origin": "pdf",
+      "label": "五行形局",
+      "summary": "以五行与身体外观类别组织历史象征，非可验证人群分类。",
+      "locator": "p7",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:F07",
+      "origin": "pdf",
+      "label": "五法",
+      "summary": "五类传统关注问题集中于眼、鼻、神、声音；书内包含例外，非有效人事决策方法。",
+      "locator": "p10",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:F08",
+      "origin": "pdf",
+      "label": "气色时序",
+      "summary": "节气与五行色彩相配的传统理论；缺可复现测量，不能使用于健康判断。",
+      "locator": "p11",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:F09",
+      "origin": "pdf",
+      "label": "十二宫位",
+      "summary": "十二名称与面部区域的历史定位索引。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:F10",
+      "origin": "pdf",
+      "label": "宫位详解组织",
+      "summary": "各区域按形态、纹理和气色罗列，p16–21；混有现代措辞，不能认定古籍原文。",
+      "locator": "p16",
+      "sourceLayer": "mixed_compilation",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P01",
+      "origin": "pdf",
+      "label": "兼观而不孤立取相",
+      "summary": "相说列多类观察维度；仅保留文化框架，不照其推断个人。",
+      "locator": "p3",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P02",
+      "origin": "pdf",
+      "label": "避免迎合",
+      "summary": "原文要求不随对象而改变说法；用于忠实记录原文，不作人格判断。",
+      "locator": "p3",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P03",
+      "origin": "pdf",
+      "label": "头额形态",
+      "summary": "头额方圆、宽窄、高低、扁塌、发际不齐；头部与额部应区分。",
+      "locator": "p4",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "metrics": [
+        "forehead.width",
+        "forehead.height",
+        "forehead.relief"
+      ]
+    },
+    {
+      "key": "PDF:P04",
+      "origin": "pdf",
+      "label": "五岳形态组合",
+      "summary": "颧、额、地阁、鼻的中正与轮廓条件；立体突出不能由平面比例替代。",
+      "locator": "p4",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "metrics": [
+        "forehead.width",
+        "chin.contour",
+        "cheek.relief",
+        "nose.bridge"
+      ]
+    },
+    {
+      "key": "PDF:P05",
+      "origin": "pdf",
+      "label": "三停相对长短",
+      "summary": "原文比较三段长短和均衡；没有数值阈值。",
+      "locator": "p4",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "metrics": [
+        "face.upper-zone",
+        "face.middle-zone",
+        "face.lower-zone"
+      ]
+    },
+    {
+      "key": "PDF:P06",
+      "origin": "pdf",
+      "label": "眉线与眼部分类",
+      "summary": "眉线疏密、弯长与位置，眼形及眼白描述；妆容、视线影响，动物类名不可直接认定。",
+      "locator": "p4",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "metrics": [
+        "brow.shape",
+        "eyes.openness",
+        "eyes.width",
+        "eyes.sclera"
+      ]
+    },
+    {
+      "key": "PDF:P07",
+      "origin": "pdf",
+      "label": "耳部形态",
+      "summary": "耳廓、相对位置、厚薄等；首版排除耳部。",
+      "locator": "p4",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P08",
+      "origin": "pdf",
+      "label": "鼻部形态",
+      "summary": "鼻部丰隆、直、偏斜、鼻孔显露等条件；非全部可由正面照片测量。",
+      "locator": "p5",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "metrics": [
+        "nose.width",
+        "nose.length",
+        "nose.bridge",
+        "nose.tip"
+      ]
+    },
+    {
+      "key": "PDF:P09",
+      "origin": "pdf",
+      "label": "口部形态",
+      "summary": "上下唇、口角形态、人中、露齿并列；组合条件不得自动拆为等价完整相型。",
+      "locator": "p5",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "metrics": [
+        "mouth.width",
+        "mouth.corner",
+        "mouth.lip",
+        "mouth.lip-balance"
+      ]
+    },
+    {
+      "key": "PDF:P10",
+      "origin": "pdf",
+      "label": "六府轮廓",
+      "summary": "额侧、两颧、地角边腮形态；区域边界和深度需独立验证。",
+      "locator": "p5",
+      "sourceLayer": "transcribed_text",
+      "decision": "needs_review",
+      "metrics": [
+        "cheek.width",
+        "chin.contour",
+        "forehead.width"
+      ]
+    },
+    {
+      "key": "PDF:P11",
+      "origin": "pdf",
+      "label": "腰背胸腹",
+      "summary": "身体宽厚、曲直、轮廓等，跨p5–6；非首版照片范围。",
+      "locator": "p5",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P12",
+      "origin": "pdf",
+      "label": "手足形态",
+      "summary": "掌指纹理、厚薄与足部描述；非首版范围。",
+      "locator": "p6",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P13",
+      "origin": "pdf",
+      "label": "声音和举止",
+      "summary": "书中声音、视线、举止为动态或非图像输入（p6–7）；不开发声音人格评分。",
+      "locator": "p6",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P14",
+      "origin": "pdf",
+      "label": "形局与色彩",
+      "summary": "五行形局及色彩配合；历史分类，不作皮肤颜色价值判断。",
+      "locator": "p7",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P15",
+      "origin": "pdf",
+      "label": "五法例外",
+      "summary": "书中承认部分眼神与神气说法有反例；不能视为统计验证。",
+      "locator": "p10",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P16",
+      "origin": "pdf",
+      "label": "切相歌",
+      "summary": "多部位、步态及声音列举；古代断语仅存文化主题，非真人推断。",
+      "locator": "p10",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P17",
+      "origin": "pdf",
+      "label": "地域形俗",
+      "summary": "地域观察偏好之历史描述；不用于族群评价。",
+      "locator": "p10",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P18",
+      "origin": "pdf",
+      "label": "气色的观察条件",
+      "summary": "文本强调时序及观察情境；色彩会变化，不作健康或吉凶关联。",
+      "locator": "p11",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P19",
+      "origin": "pdf",
+      "label": "命宫形态",
+      "summary": "眉间区域宽窄、纹理、凹凸等；p20重复，指宽尺度未校准。",
+      "locator": "p16",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "metrics": [
+        "brow.spacing"
+      ]
+    },
+    {
+      "key": "PDF:P20",
+      "origin": "pdf",
+      "label": "迁移宫形态",
+      "summary": "额侧区域宽窄、起伏、纹理（p21重复）；现代措辞不认作古籍。",
+      "locator": "p16",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "metrics": [
+        "forehead.width",
+        "forehead.relief"
+      ]
+    },
+    {
+      "key": "PDF:P21",
+      "origin": "pdf",
+      "label": "官禄宫形态",
+      "summary": "额区轮廓、凹凸与纹理；位置版本不一致待校。",
+      "locator": "p17",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "metrics": [
+        "forehead.relief"
+      ]
+    },
+    {
+      "key": "PDF:P22",
+      "origin": "pdf",
+      "label": "财帛宫形态",
+      "summary": "鼻部长度、宽窄、鼻尖、鼻梁、鼻孔等；不同维度不得互相替代。",
+      "locator": "p17",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "metrics": [
+        "nose.width",
+        "nose.length",
+        "nose.bridge",
+        "nose.tip"
+      ]
+    },
+    {
+      "key": "PDF:P23",
+      "origin": "pdf",
+      "label": "福德宫形态",
+      "summary": "眉尾上方区域尖削、凹凸等；与现代译注太阳穴说法需区分。",
+      "locator": "p17",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "metrics": [
+        "brow.ridge"
+      ]
+    },
+    {
+      "key": "PDF:P24",
+      "origin": "pdf",
+      "label": "夫妻宫形态",
+      "summary": "眼尾方向及周边纹理；眼角倾角仅为候选测量，婚姻断语不采用。",
+      "locator": "p18",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "metrics": [
+        "eyes.tilt"
+      ]
+    },
+    {
+      "key": "PDF:P25",
+      "origin": "pdf",
+      "label": "兄弟宫形态",
+      "summary": "眉毛长度、疏密、连续、形状；受修饰影响，低优先级。",
+      "locator": "p18",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "metrics": [
+        "brow.shape"
+      ]
+    },
+    {
+      "key": "PDF:P26",
+      "origin": "pdf",
+      "label": "子女宫形态",
+      "summary": "眼下区域宽窄、起伏和纹理；不判断子女情况。",
+      "locator": "p18",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P27",
+      "origin": "pdf",
+      "label": "交友宫形态",
+      "summary": "腮颊轮廓与形状（延续p19）；不判断社交能力。",
+      "locator": "p18",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "metrics": [
+        "jaw.width",
+        "chin.contour",
+        "cheek.relief"
+      ]
+    },
+    {
+      "key": "PDF:P28",
+      "origin": "pdf",
+      "label": "田宅宫形态",
+      "summary": "上眼睑区域宽窄和纹理；不等同眼裂开合比例。",
+      "locator": "p19",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P29",
+      "origin": "pdf",
+      "label": "父母宫形态",
+      "summary": "额部日月角形态与相对均衡；不判断家人情况。",
+      "locator": "p19",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "PDF:P30",
+      "origin": "pdf",
+      "label": "疾厄宫形态",
+      "summary": "山根及周边纹理等；不作健康风险或灾祸预测。",
+      "locator": "p19",
+      "sourceLayer": "mixed_compilation",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "PDF:C01",
+      "origin": "pdf",
+      "label": "裴度还带",
+      "summary": "原文转述历史道德故事，绑定心田主题；未独立查证史实，不能证明面相效度。",
+      "locator": "p6",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:C02",
+      "origin": "pdf",
+      "label": "宋郊渡蚁",
+      "summary": "原文转述故事，绑定心田主题；未独立查证。",
+      "locator": "p6",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:C03",
+      "origin": "pdf",
+      "label": "廉颇相关叙述",
+      "summary": "原文将扶危相关叙述并列，句义及人物归属待核；不补造细节。",
+      "locator": "p6",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:B01",
+      "origin": "pdf",
+      "label": "不宜一概而论",
+      "summary": "头额、部位和三停须综合比较；限制单一局部直接套用完整古籍分类。",
+      "locator": "p4",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:B02",
+      "origin": "pdf",
+      "label": "不可拘执局部",
+      "summary": "五法批评局限于局部特征的历史方法；不据此选择高风险真人判断指标。",
+      "locator": "p10",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:B03",
+      "origin": "pdf",
+      "label": "眼与神的例外",
+      "summary": "五法列举反向情形，说明书内承认例外；不是现实预测证据。",
+      "locator": "p10",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:B04",
+      "origin": "pdf",
+      "label": "心田与相貌不一致",
+      "summary": "书中以道德故事限制外表决定论；保留文化史背景。",
+      "locator": "p6",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:B05",
+      "origin": "pdf",
+      "label": "气色不能孤立解释",
+      "summary": "书内提出神色与气色配合及例外；不用于医学判断。",
+      "locator": "p11",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:B06",
+      "origin": "pdf",
+      "label": "命宫重复",
+      "summary": "p16与p20重复；p16与p21迁移宫重复；重复不增加证据权重（编辑审计而非原文反例）。",
+      "locator": "p20",
+      "sourceLayer": "editorial_audit",
+      "decision": "rejected",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G01",
+      "origin": "pdf",
+      "label": "十观",
+      "summary": "书中十项观察纲目，跨p3–7。",
+      "locator": "p3",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G02",
+      "origin": "pdf",
+      "label": "五岳",
+      "summary": "额、两颧、鼻、地阁的山岳命名。",
+      "locator": "p4",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G03",
+      "origin": "pdf",
+      "label": "三停",
+      "summary": "面部三段的历史划分。",
+      "locator": "p4",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G04",
+      "origin": "pdf",
+      "label": "五官",
+      "summary": "眉眼耳鼻口的五种官名，跨p4–5。",
+      "locator": "p4",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G05",
+      "origin": "pdf",
+      "label": "六府",
+      "summary": "天府、人府、地府的成对区域分类。",
+      "locator": "p5",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G06",
+      "origin": "pdf",
+      "label": "五行形局",
+      "summary": "金木水火土的传统形局类别。",
+      "locator": "p7",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G07",
+      "origin": "pdf",
+      "label": "五法",
+      "summary": "书中五项观察法。",
+      "locator": "p10",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G08",
+      "origin": "pdf",
+      "label": "气色",
+      "summary": "历史色泽概念，不是现代生理指标。",
+      "locator": "p11",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G09",
+      "origin": "pdf",
+      "label": "命宫/印堂",
+      "summary": "两眉之间。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G10",
+      "origin": "pdf",
+      "label": "迁移宫",
+      "summary": "额部外侧靠发际处。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G11",
+      "origin": "pdf",
+      "label": "官禄宫",
+      "summary": "此汇编定位为左额中央，现代译注位置不同，待核。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G12",
+      "origin": "pdf",
+      "label": "财帛宫",
+      "summary": "鼻部。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G13",
+      "origin": "pdf",
+      "label": "福德宫",
+      "summary": "眉尾上方；与译注的太阳穴定位不混合。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G14",
+      "origin": "pdf",
+      "label": "夫妻宫/鱼尾/奸门",
+      "summary": "眼尾及外侧区域。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G15",
+      "origin": "pdf",
+      "label": "子女宫/泪堂/卧蚕",
+      "summary": "眼下区域。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G16",
+      "origin": "pdf",
+      "label": "交友宫",
+      "summary": "下巴两侧面颊和腮内侧。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G17",
+      "origin": "pdf",
+      "label": "兄弟宫",
+      "summary": "两眉。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G18",
+      "origin": "pdf",
+      "label": "田宅宫",
+      "summary": "上眼睑相关区域，边界含混。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G19",
+      "origin": "pdf",
+      "label": "父母宫/日月角",
+      "summary": "额部日月角至辅角。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "PDF:G20",
+      "origin": "pdf",
+      "label": "疾厄宫/山根",
+      "summary": "鼻梁周边，原文定位需核。",
+      "locator": "p14",
+      "sourceLayer": "transcribed_text",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-F01",
+      "origin": "shidian",
+      "label": "面部分区与时序象征",
+      "locator": "upper:35–51",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-F02",
+      "origin": "shidian",
+      "label": "多维观察顺序及整体条件",
+      "locator": "upper:330–359",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-F03",
+      "origin": "shidian",
+      "label": "五行类别间相互作用",
+      "locator": "lower:209–254",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-F04",
+      "origin": "shidian",
+      "label": "区域、纹理和时序的传统组织",
+      "locator": "lower:250–266",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-F05",
+      "origin": "shidian",
+      "label": "区域基础与动态色泽两层",
+      "locator": "lower:334–338",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-F06",
+      "origin": "shidian",
+      "label": "八相分类：威厚清古孤薄恶俗",
+      "locator": "lower:373–438",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-F07",
+      "origin": "shidian",
+      "label": "七字分类：清古秀怪端异嫩",
+      "locator": "lower:439–480",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P01",
+      "origin": "shidian",
+      "label": "三停、五岳及额颏的形态比较",
+      "locator": "upper:41–60",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P02",
+      "origin": "shidian",
+      "label": "鼻尖、面部轮廓、发际及手足形态",
+      "locator": "upper:68–78",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P03",
+      "origin": "shidian",
+      "label": "复合形态和动物比喻；不拆成单特征结论",
+      "locator": "upper:95–105",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P04",
+      "origin": "shidian",
+      "label": "眼下区域、人中、鼻梁及下段长度",
+      "locator": "upper:136–148",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P05",
+      "origin": "shidian",
+      "label": "鼻孔、露齿、眉间及脸鼻相对比例",
+      "locator": "upper:218–250",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P06",
+      "origin": "shidian",
+      "label": "色泽混合及反转条件",
+      "locator": "upper:307–322",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P07",
+      "origin": "shidian",
+      "label": "眉线、颧部、唇齿和非静态动作",
+      "locator": "upper:332–349",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P08",
+      "origin": "shidian",
+      "label": "口唇纹理、眼尾纹、眉线、额颏轮廓",
+      "locator": "upper:371–414",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P09",
+      "origin": "shidian",
+      "label": "鼻根纹理、眉骨及身体条件",
+      "locator": "upper:418–453",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P10",
+      "origin": "shidian",
+      "label": "人中偏斜、眼白显露、薄唇等描述",
+      "locator": "upper:514–559",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P11",
+      "origin": "shidian",
+      "label": "儿童外形叙述：只存历史范围，不用于评估儿童",
+      "locator": "lower:11–31",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P12",
+      "origin": "shidian",
+      "label": "上下宽窄组合及眼眉相对位置",
+      "locator": "lower:39–54",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P13",
+      "origin": "shidian",
+      "label": "性别化旧俗及组合描述：不用于真人判断",
+      "locator": "lower:56–111",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P14",
+      "origin": "shidian",
+      "label": "头面轮廓、鼻部曲线、宽口等",
+      "locator": "lower:123–158",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P15",
+      "origin": "shidian",
+      "label": "额骨、眼轮廓及眉线",
+      "locator": "lower:171–189",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P16",
+      "origin": "shidian",
+      "label": "五行组合规则；无完整可核验分类算法",
+      "locator": "lower:224–248",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P17",
+      "origin": "shidian",
+      "label": "职业身份与形态的旧分类；仅文化史",
+      "locator": "lower:273–315",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-P18",
+      "origin": "shidian",
+      "label": "地域及歌诀残段，不补写缺失条件",
+      "locator": "lower:482–545",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-C01",
+      "origin": "shidian",
+      "label": "舜、重耳的传说式例证",
+      "locator": "upper:27–29",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-C02",
+      "origin": "shidian",
+      "label": "太公、马周、洞宾、玄龄的叙事例证",
+      "locator": "upper:258–266",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-C03",
+      "origin": "shidian",
+      "label": "邓通、梁武、班超、刘裕的叙事例证",
+      "locator": "upper:269–275",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-C04",
+      "origin": "shidian",
+      "label": "陶朱、王恺的历史比附",
+      "locator": "lower:209–224",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-C05",
+      "origin": "shidian",
+      "label": "七字法中的人物比附；残文处不恢复姓名",
+      "locator": "lower:443–480",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-B01",
+      "origin": "shidian",
+      "label": "书内承认单项不足以支持完整说法",
+      "locator": "upper:105–168",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-B02",
+      "origin": "shidian",
+      "label": "混合色泽导致传统解释改变",
+      "locator": "upper:307–310",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-B03",
+      "origin": "shidian",
+      "label": "外形非单一路径；古怪外观并非单一分类",
+      "locator": "upper:324–355",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-B04",
+      "origin": "shidian",
+      "label": "正面与背部条件相抵",
+      "locator": "upper:440–442",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-B05",
+      "origin": "shidian",
+      "label": "清与厚、古与俗的区分残缺",
+      "locator": "lower:393–405",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-B06",
+      "origin": "shidian",
+      "label": "断裂歌诀不应自行重建；编辑边界",
+      "locator": "lower:510–545",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-G01",
+      "origin": "shidian",
+      "label": "地阁、财星的传统区域名称",
+      "locator": "upper:47–49",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-G02",
+      "origin": "shidian",
+      "label": "泪堂、人中、山根",
+      "locator": "upper:136–146",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-G03",
+      "origin": "shidian",
+      "label": "天仓、印堂、颧",
+      "locator": "upper:332–334",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-G04",
+      "origin": "shidian",
+      "label": "眉棱骨",
+      "locator": "upper:453–453",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-G05",
+      "origin": "shidian",
+      "label": "形与局：五行分类的不同层次",
+      "locator": "lower:209–248",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-G06",
+      "origin": "shidian",
+      "label": "火宿、承浆、地阁",
+      "locator": "lower:256–262",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-G07",
+      "origin": "shidian",
+      "label": "八相术语组",
+      "locator": "lower:373–438",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-G08",
+      "origin": "shidian",
+      "label": "七字术语组",
+      "locator": "lower:439–480",
+      "decision": "needs_review",
+      "metrics": []
+    },
+    {
+      "key": "SD:SD-G09",
+      "origin": "shidian",
+      "label": "神异赋：文本内部题名及署记",
+      "locator": "lower:370–372",
+      "decision": "reference",
+      "metrics": []
+    },
+    {
+      "key": "ALT:M193-001",
+      "origin": "shidian",
+      "label": "三段比例相近",
+      "locator": "upper:41",
+      "decision": "needs_review",
+      "metrics": [
+        "face.upper-zone",
+        "face.middle-zone",
+        "face.lower-zone"
+      ],
+      "limit": "完整传统三停边界未测，近似区段仅背景"
+    },
+    {
+      "key": "ALT:M193-002",
+      "origin": "shidian",
+      "label": "额部兼方且宽",
+      "locator": "upper:51",
+      "decision": "needs_review",
+      "metrics": [
+        "forehead.width",
+        "face.contour"
+      ],
+      "limit": "额部形状需独立指标，整体轮廓不能代替额形"
+    },
+    {
+      "key": "ALT:M193-003",
+      "origin": "shidian",
+      "label": "额部高耸",
+      "locator": "upper:58",
+      "decision": "needs_review",
+      "metrics": [
+        "forehead.relief",
+        "forehead.height"
+      ],
+      "limit": "高度与立体形态含义未消歧"
+    },
+    {
+      "key": "ALT:M193-004",
+      "origin": "shidian",
+      "label": "颏部方圆",
+      "locator": "upper:60,398",
+      "decision": "needs_review",
+      "metrics": [
+        "chin.contour"
+      ],
+      "limit": "方圆不能由下颌宽度代替"
+    },
+    {
+      "key": "ALT:M193-005",
+      "origin": "shidian",
+      "label": "鼻尖丰大",
+      "locator": "upper:68",
+      "decision": "needs_review",
+      "metrics": [
+        "nose.tip"
+      ],
+      "limit": "鼻翼宽度不能代替鼻尖"
+    },
+    {
+      "key": "ALT:M193-006",
+      "origin": "shidian",
+      "label": "眼形纵横延展并带神彩",
+      "locator": "upper:109",
+      "decision": "needs_review",
+      "metrics": [
+        "eyes.openness",
+        "eyes.width"
+      ],
+      "limit": "神彩不可测，不能只用眼睑比例确认组合"
+    },
+    {
+      "key": "ALT:M193-007",
+      "origin": "shidian",
+      "label": "鼻梁低或高",
+      "locator": "upper:146,168",
+      "decision": "needs_review",
+      "metrics": [
+        "nose.bridge"
+      ],
+      "limit": "不具备立体测量"
+    },
+    {
+      "key": "ALT:M193-008",
+      "origin": "shidian",
+      "label": "下部面区较长",
+      "locator": "upper:148",
+      "decision": "needs_review",
+      "metrics": [
+        "face.lower-zone"
+      ],
+      "limit": "近似下段与古代分界不同"
+    },
+    {
+      "key": "ALT:M193-009",
+      "origin": "shidian",
+      "label": "额尖与耳反组合",
+      "locator": "upper:199",
+      "decision": "needs_review",
+      "metrics": [
+        "forehead.width",
+        "ear.shape"
+      ],
+      "limit": "耳部排除，尖形非宽度"
+    },
+    {
+      "key": "ALT:M193-010",
+      "origin": "shidian",
+      "label": "印堂宽度窄",
+      "locator": "upper:226",
+      "decision": "needs_review",
+      "metrics": [
+        "brow.spacing"
+      ],
+      "limit": "印堂区域与眉间距不完全等同"
+    },
+    {
+      "key": "ALT:M193-011",
+      "origin": "shidian",
+      "label": "脸大与鼻小的组合",
+      "locator": "upper:248",
+      "decision": "needs_review",
+      "metrics": [
+        "nose.width",
+        "nose.length",
+        "face.aspect"
+      ],
+      "limit": "绝对脸大小不可由单张图推断；鼻小未明确纵横尺度"
+    },
+    {
+      "key": "ALT:M193-012",
+      "origin": "shidian",
+      "label": "鼻部瘦与面部丰满的组合",
+      "locator": "upper:250",
+      "decision": "needs_review",
+      "metrics": [
+        "nose.width",
+        "cheek.relief"
+      ],
+      "limit": "体积非平面宽度"
+    },
+    {
+      "key": "ALT:M193-013",
+      "origin": "shidian",
+      "label": "两眼形态存在差异",
+      "locator": "upper:383",
+      "decision": "needs_review",
+      "metrics": [
+        "eyes.asymmetry"
+      ],
+      "limit": "古文此处残缺，具体差异含义未明"
+    },
+    {
+      "key": "ALT:M193-014",
+      "origin": "shidian",
+      "label": "眉棱骨突起",
+      "locator": "upper:453",
+      "decision": "needs_review",
+      "metrics": [
+        "brow.ridge"
+      ],
+      "limit": "正面2D不能测立体骨骼"
+    },
+    {
+      "key": "ALT:M193-015",
+      "origin": "shidian",
+      "label": "眼周可见较多眼白",
+      "locator": "upper:537",
+      "decision": "needs_review",
+      "metrics": [
+        "eyes.sclera"
+      ],
+      "limit": "需要眼白分割及视线控制"
+    },
+    {
+      "key": "ALT:M193-016",
+      "origin": "shidian",
+      "label": "唇薄与唇掀",
+      "locator": "upper:551",
+      "decision": "needs_review",
+      "metrics": [
+        "mouth.lip"
+      ],
+      "limit": "厚度可局部测量，唇掀未测且原句重复"
+    },
+    {
+      "key": "ALT:M193-017",
+      "origin": "shidian",
+      "label": "方额及宽脸组合",
+      "locator": "lower:15",
+      "decision": "needs_review",
+      "metrics": [
+        "forehead.width",
+        "face.aspect"
+      ],
+      "limit": "额部方形未测；宽脸仅相对比率"
+    },
+    {
+      "key": "ALT:M193-018",
+      "origin": "shidian",
+      "label": "鼻梁低塌",
+      "locator": "lower:27",
+      "decision": "needs_review",
+      "metrics": [
+        "nose.bridge"
+      ],
+      "limit": "立体鼻梁不可可靠测"
+    },
+    {
+      "key": "ALT:M193-019",
+      "origin": "shidian",
+      "label": "发际齐整且额宽",
+      "locator": "lower:31",
+      "decision": "needs_review",
+      "metrics": [
+        "forehead.width",
+        "forehead.height"
+      ],
+      "limit": "真实发际线未测"
+    },
+    {
+      "key": "ALT:M193-020",
+      "origin": "shidian",
+      "label": "眼大并显露眼睛",
+      "locator": "lower:46",
+      "decision": "needs_review",
+      "metrics": [
+        "eyes.openness",
+        "eyes.width",
+        "eyes.sclera"
+      ],
+      "limit": "眼球大小、显露范围不可从开合比例直接确认"
+    },
+    {
+      "key": "ALT:M193-021",
+      "origin": "shidian",
+      "label": "上部宽而下部尖",
+      "locator": "lower:48",
+      "decision": "needs_review",
+      "metrics": [
+        "forehead.width",
+        "chin.contour"
+      ],
+      "limit": "需要两区域独立轮廓；文本跨图处"
+    },
+    {
+      "key": "ALT:M193-022",
+      "origin": "shidian",
+      "label": "额尖且鼻小",
+      "locator": "lower:50",
+      "decision": "needs_review",
+      "metrics": [
+        "forehead.width",
+        "nose.width",
+        "nose.length"
+      ],
+      "limit": "额尖未测；鼻大小语义尚不确定"
+    },
+    {
+      "key": "ALT:M193-023",
+      "origin": "shidian",
+      "label": "宽口与其他外观条件",
+      "locator": "lower:60,85,156",
+      "decision": "needs_review",
+      "metrics": [
+        "mouth.width"
+      ],
+      "limit": "仅宽度可观察；不能删掉完整组合的其他条件"
+    },
+    {
+      "key": "ALT:M193-024",
+      "origin": "shidian",
+      "label": "眼部外形圆",
+      "locator": "lower:76",
+      "decision": "needs_review",
+      "metrics": [
+        "eyes.openness",
+        "eyes.width"
+      ],
+      "limit": "圆形轮廓与开合比例不等价"
+    },
+    {
+      "key": "ALT:M193-025",
+      "origin": "shidian",
+      "label": "颧部立体突出",
+      "locator": "lower:78",
+      "decision": "needs_review",
+      "metrics": [
+        "cheek.relief"
+      ],
+      "limit": "不能用平面宽度代替"
+    },
+    {
+      "key": "ALT:M193-026",
+      "origin": "shidian",
+      "label": "鼻尖形态尖与额低",
+      "locator": "lower:79",
+      "decision": "needs_review",
+      "metrics": [
+        "nose.tip",
+        "forehead.height"
+      ],
+      "limit": "两项尚不可用"
+    },
+    {
+      "key": "ALT:M193-027",
+      "origin": "shidian",
+      "label": "圆脸意象",
+      "locator": "lower:93,107",
+      "decision": "needs_review",
+      "metrics": [
+        "face.aspect",
+        "face.contour"
+      ],
+      "limit": "已有宽长比例关联；不能确认完整圆形"
+    },
+    {
+      "key": "ALT:M193-028",
+      "origin": "shidian",
+      "label": "头面宽且厚",
+      "locator": "lower:130",
+      "decision": "needs_review",
+      "metrics": [
+        "face.aspect",
+        "cheek.relief"
+      ],
+      "limit": "厚度未测；头部非脸部比例"
+    },
+    {
+      "key": "ALT:M193-029",
+      "origin": "shidian",
+      "label": "三角眼形",
+      "locator": "lower:179",
+      "decision": "needs_review",
+      "metrics": [
+        "eyes.tilt",
+        "eyes.openness"
+      ],
+      "limit": "需要轮廓测量，不能用角度或开合替代"
+    },
+    {
+      "key": "ALT:M193-030",
+      "origin": "shidian",
+      "label": "头尖且额窄",
+      "locator": "lower:273",
+      "decision": "needs_review",
+      "metrics": [
+        "forehead.width"
+      ],
+      "limit": "头形未测；额宽待研究"
+    },
+    {
+      "key": "ALT:M193-031",
+      "origin": "shidian",
+      "label": "扁平口形",
+      "locator": "lower:281",
+      "decision": "needs_review",
+      "metrics": [
+        "mouth.lip",
+        "mouth.width"
+      ],
+      "limit": "扁形语义及轮廓未核对，不等于薄唇"
+    },
+    {
+      "key": "ALT:M193-032",
+      "origin": "shidian",
+      "label": "鼻尖直齐",
+      "locator": "lower:311",
+      "decision": "needs_review",
+      "metrics": [
+        "nose.tip"
+      ],
+      "limit": "需确定轮廓语义和测量方法"
+    },
+    {
+      "key": "ALT:M193-033",
+      "origin": "shidian",
+      "label": "平直眉线及其他条件",
+      "locator": "lower:315",
+      "decision": "needs_review",
+      "metrics": [
+        "brow.shape"
+      ],
+      "limit": "修饰干扰，复合条件未测"
+    }
+  ],
+  "clusters": [
+    {
+      "id": "overall",
+      "title": "总体观察",
+      "records": [
+        "PDF:F01",
+        "PDF:F02",
+        "PDF:F07",
+        "PDF:P01",
+        "PDF:P02",
+        "PDF:P15",
+        "PDF:B01",
+        "PDF:B02",
+        "PDF:B03",
+        "PDF:G01",
+        "PDF:G07",
+        "SD:SD-F02",
+        "SD:SD-B01",
+        "SD:SD-B03"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": []
+    },
+    {
+      "id": "mountains",
+      "title": "五岳及区域位置",
+      "records": [
+        "PDF:F03",
+        "PDF:P04",
+        "PDF:G02",
+        "SD:SD-F05",
+        "SD:SD-P01",
+        "ALT:M193-002",
+        "ALT:M193-004",
+        "ALT:M193-025"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": [
+        "forehead.width",
+        "chin.contour",
+        "cheek.relief",
+        "nose.bridge",
+        "face.contour"
+      ]
+    },
+    {
+      "id": "sections",
+      "title": "三停",
+      "records": [
+        "PDF:F04",
+        "PDF:P05",
+        "PDF:G03",
+        "SD:SD-F01",
+        "ALT:M193-001",
+        "ALT:M193-008"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": [
+        "face.upper-zone",
+        "face.middle-zone",
+        "face.lower-zone"
+      ]
+    },
+    {
+      "id": "officials",
+      "title": "五官六府",
+      "records": [
+        "PDF:F05",
+        "PDF:P10",
+        "PDF:G04",
+        "PDF:G05"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": [
+        "cheek.width",
+        "chin.contour",
+        "forehead.width"
+      ]
+    },
+    {
+      "id": "elements",
+      "title": "五行形局",
+      "records": [
+        "PDF:F06",
+        "PDF:P14",
+        "PDF:G06",
+        "SD:SD-F03",
+        "SD:SD-P16",
+        "SD:SD-G05"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": []
+    },
+    {
+      "id": "color",
+      "title": "气色与时序",
+      "records": [
+        "PDF:F08",
+        "PDF:P18",
+        "PDF:B05",
+        "PDF:G08",
+        "SD:SD-F04",
+        "SD:SD-P06",
+        "SD:SD-B02"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": []
+    },
+    {
+      "id": "palaces",
+      "title": "十二宫及详解",
+      "records": [
+        "PDF:F09",
+        "PDF:F10"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": []
+    },
+    {
+      "id": "forehead",
+      "title": "头额及发际",
+      "records": [
+        "PDF:P03",
+        "PDF:P20",
+        "PDF:P21",
+        "PDF:P29",
+        "PDF:G10",
+        "PDF:G11",
+        "PDF:G19",
+        "SD:SD-P15",
+        "ALT:M193-003",
+        "ALT:M193-009",
+        "ALT:M193-017",
+        "ALT:M193-019",
+        "ALT:M193-021",
+        "ALT:M193-030"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": [
+        "forehead.width",
+        "forehead.height",
+        "forehead.relief",
+        "ear.shape",
+        "face.aspect",
+        "chin.contour"
+      ]
+    },
+    {
+      "id": "brows",
+      "title": "眉及眉间",
+      "records": [
+        "PDF:P19",
+        "PDF:P23",
+        "PDF:P25",
+        "PDF:G09",
+        "PDF:G13",
+        "PDF:G17",
+        "SD:SD-P09",
+        "SD:SD-G03",
+        "SD:SD-G04",
+        "ALT:M193-010",
+        "ALT:M193-014",
+        "ALT:M193-033"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": [
+        "brow.spacing",
+        "brow.ridge",
+        "brow.shape"
+      ]
+    },
+    {
+      "id": "eyes",
+      "title": "眼部轮廓与开合",
+      "records": [
+        "PDF:P06",
+        "PDF:P24",
+        "PDF:P26",
+        "PDF:P28",
+        "PDF:G14",
+        "PDF:G15",
+        "PDF:G18",
+        "SD:SD-P08",
+        "SD:SD-P10",
+        "SD:SD-P12",
+        "SD:SD-G02",
+        "ALT:M193-006",
+        "ALT:M193-013",
+        "ALT:M193-015",
+        "ALT:M193-020",
+        "ALT:M193-024",
+        "ALT:M193-029"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": [
+        "brow.shape",
+        "eyes.openness",
+        "eyes.width",
+        "eyes.sclera",
+        "eyes.tilt",
+        "eyes.asymmetry"
+      ]
+    },
+    {
+      "id": "nose",
+      "title": "鼻部形态",
+      "records": [
+        "PDF:P08",
+        "PDF:P22",
+        "PDF:P30",
+        "PDF:G12",
+        "PDF:G20",
+        "SD:SD-P02",
+        "SD:SD-P04",
+        "SD:SD-P05",
+        "SD:SD-P14",
+        "SD:SD-G01",
+        "ALT:M193-005",
+        "ALT:M193-007",
+        "ALT:M193-011",
+        "ALT:M193-012",
+        "ALT:M193-018",
+        "ALT:M193-022",
+        "ALT:M193-026",
+        "ALT:M193-032"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": [
+        "nose.width",
+        "nose.length",
+        "nose.bridge",
+        "nose.tip",
+        "face.aspect",
+        "cheek.relief",
+        "forehead.width",
+        "forehead.height"
+      ]
+    },
+    {
+      "id": "mouth",
+      "title": "口唇形态",
+      "records": [
+        "PDF:P09",
+        "SD:SD-P03",
+        "SD:SD-P07",
+        "ALT:M193-016",
+        "ALT:M193-023",
+        "ALT:M193-031"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": [
+        "mouth.width",
+        "mouth.corner",
+        "mouth.lip",
+        "mouth.lip-balance"
+      ]
+    },
+    {
+      "id": "jaw",
+      "title": "颏颊和面缘",
+      "records": [
+        "PDF:P27",
+        "PDF:G16",
+        "ALT:M193-027",
+        "ALT:M193-028"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": [
+        "jaw.width",
+        "chin.contour",
+        "cheek.relief",
+        "face.aspect",
+        "face.contour"
+      ]
+    },
+    {
+      "id": "nonface",
+      "title": "非面部及动态输入",
+      "records": [
+        "PDF:P07",
+        "PDF:P11",
+        "PDF:P12",
+        "PDF:P13"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": []
+    },
+    {
+      "id": "stories",
+      "title": "历史转述",
+      "records": [
+        "PDF:C01",
+        "PDF:C02",
+        "PDF:C03",
+        "PDF:B04",
+        "SD:SD-C01",
+        "SD:SD-C02",
+        "SD:SD-C03",
+        "SD:SD-C04",
+        "SD:SD-C05"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": []
+    },
+    {
+      "id": "social",
+      "title": "历史社会分类与歌诀",
+      "records": [
+        "PDF:P16",
+        "PDF:P17",
+        "SD:SD-P11",
+        "SD:SD-P13",
+        "SD:SD-P17",
+        "SD:SD-P18"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": []
+    },
+    {
+      "id": "eight",
+      "title": "八相",
+      "records": [
+        "SD:SD-F06",
+        "SD:SD-B05",
+        "SD:SD-G07"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": []
+    },
+    {
+      "id": "seven",
+      "title": "七字",
+      "records": [
+        "SD:SD-F07",
+        "SD:SD-G08"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": []
+    },
+    {
+      "id": "editorial",
+      "title": "编辑与复合边界",
+      "records": [
+        "PDF:B06",
+        "SD:SD-B04",
+        "SD:SD-B06",
+        "SD:SD-G06",
+        "SD:SD-G09"
+      ],
+      "relation": "主题归并，非逐条同义",
+      "metrics": []
+    }
+  ],
+  "conceptAliases": [
+    {
+      "canonical": "PDF:F02",
+      "alias": "PDF:G01",
+      "relation": "同一概念的框架/术语双记录；检索入口合并，保留两条证据及角色，不合并具体规则"
+    },
+    {
+      "canonical": "PDF:F03",
+      "alias": "PDF:G02",
+      "relation": "同一概念的框架/术语双记录；检索入口合并，保留两条证据及角色，不合并具体规则"
+    },
+    {
+      "canonical": "PDF:F04",
+      "alias": "PDF:G03",
+      "relation": "同一概念的框架/术语双记录；检索入口合并，保留两条证据及角色，不合并具体规则"
+    },
+    {
+      "canonical": "PDF:F06",
+      "alias": "PDF:G06",
+      "relation": "同一概念的框架/术语双记录；检索入口合并，保留两条证据及角色，不合并具体规则"
+    },
+    {
+      "canonical": "PDF:F07",
+      "alias": "PDF:G07",
+      "relation": "同一概念的框架/术语双记录；检索入口合并，保留两条证据及角色，不合并具体规则"
+    },
+    {
+      "canonical": "SD:SD-F06",
+      "alias": "SD:SD-G07",
+      "relation": "同一概念的框架/术语双记录；检索入口合并，保留两条证据及角色，不合并具体规则"
+    },
+    {
+      "canonical": "SD:SD-F07",
+      "alias": "SD:SD-G08",
+      "relation": "同一概念的框架/术语双记录；检索入口合并，保留两条证据及角色，不合并具体规则"
+    }
+  ],
+  "priorCrossVersionLinks": [
+    {
+      "from": "SD:SD-F01",
+      "to": "PDF:F04",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-F02",
+      "to": "PDF:F01",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-F03",
+      "to": "PDF:F06",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-F04",
+      "to": "PDF:F08",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-F05",
+      "to": "PDF:F03",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P01",
+      "to": "PDF:P05",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P02",
+      "to": "PDF:P08",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P03",
+      "to": "PDF:P09",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P04",
+      "to": "PDF:P26",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P05",
+      "to": "PDF:P22",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P06",
+      "to": "PDF:P18",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P07",
+      "to": "PDF:P09",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P08",
+      "to": "PDF:P24",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P09",
+      "to": "PDF:P30",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P10",
+      "to": "PDF:P09",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P12",
+      "to": "PDF:P06",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P14",
+      "to": "PDF:P22",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P15",
+      "to": "PDF:P03",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P16",
+      "to": "PDF:P14",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P17",
+      "to": "PDF:P17",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-P18",
+      "to": "PDF:P16",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-B01",
+      "to": "PDF:B01",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-B02",
+      "to": "PDF:B05",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-B03",
+      "to": "PDF:B02",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-B04",
+      "to": "PDF:B01",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-G01",
+      "to": "PDF:G12",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-G02",
+      "to": "PDF:G15",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-G03",
+      "to": "PDF:G09",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-G04",
+      "to": "PDF:G13",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-G05",
+      "to": "PDF:G06",
+      "relation": "related_only"
+    },
+    {
+      "from": "SD:SD-G06",
+      "to": "PDF:G03",
+      "relation": "related_only"
+    }
+  ],
+  "visualCoverage": [
+    {
+      "id": "face.aspect",
+      "status": "implemented",
+      "existingCards": [
+        "MY25-FACE-ROUND-01"
+      ],
+      "recordKeys": [
+        "ALT:M193-011",
+        "ALT:M193-017",
+        "ALT:M193-027",
+        "ALT:M193-028"
+      ]
+    },
+    {
+      "id": "eyes.openness",
+      "status": "implemented",
+      "existingCards": [
+        "MY25-EYE-01",
+        "MY25-EYE-OX-01"
+      ],
+      "recordKeys": [
+        "PDF:P06",
+        "ALT:M193-006",
+        "ALT:M193-020",
+        "ALT:M193-024",
+        "ALT:M193-029"
+      ]
+    },
+    {
+      "id": "eyes.spacing",
+      "status": "implemented",
+      "existingCards": [],
+      "recordKeys": []
+    },
+    {
+      "id": "nose.width",
+      "status": "implemented",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P08",
+        "PDF:P22",
+        "ALT:M193-011",
+        "ALT:M193-012",
+        "ALT:M193-022"
+      ]
+    },
+    {
+      "id": "nose.length",
+      "status": "implemented",
+      "existingCards": [
+        "MY25-NOSE-LONG-01"
+      ],
+      "recordKeys": [
+        "PDF:P08",
+        "PDF:P22",
+        "ALT:M193-011",
+        "ALT:M193-022"
+      ]
+    },
+    {
+      "id": "mouth.width",
+      "status": "implemented",
+      "existingCards": [
+        "MY25-MOUTH-01",
+        "MY25-MOUTH-OX-01",
+        "MY25-MOUTH-CATFISH-01",
+        "MY25-MOUTH-SMALL-01"
+      ],
+      "recordKeys": [
+        "PDF:P09",
+        "ALT:M193-023",
+        "ALT:M193-031"
+      ]
+    },
+    {
+      "id": "mouth.corner",
+      "status": "implemented",
+      "existingCards": [
+        "MY25-MOUTH-ARC-01",
+        "MY25-MOUTH-CATFISH-01"
+      ],
+      "recordKeys": [
+        "PDF:P09"
+      ]
+    },
+    {
+      "id": "mouth.lip",
+      "status": "implemented",
+      "existingCards": [
+        "MY25-MOUTH-OX-01",
+        "MY25-LIP-THIN-01",
+        "MY25-LIP-THICK-01"
+      ],
+      "recordKeys": [
+        "PDF:P09",
+        "ALT:M193-016",
+        "ALT:M193-031"
+      ]
+    },
+    {
+      "id": "jaw.width",
+      "status": "implemented",
+      "existingCards": [
+        "MY25-CHIN-WIDE-01"
+      ],
+      "recordKeys": [
+        "PDF:P27"
+      ]
+    },
+    {
+      "id": "chin.height",
+      "status": "implemented",
+      "existingCards": [],
+      "recordKeys": []
+    },
+    {
+      "id": "face.upper-zone",
+      "status": "existing_context",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P05",
+        "ALT:M193-001"
+      ]
+    },
+    {
+      "id": "face.middle-zone",
+      "status": "existing_context",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P05",
+        "ALT:M193-001"
+      ]
+    },
+    {
+      "id": "face.lower-zone",
+      "status": "existing_context",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P05",
+        "ALT:M193-001",
+        "ALT:M193-008"
+      ]
+    },
+    {
+      "id": "forehead.width",
+      "status": "candidate",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P03",
+        "PDF:P04",
+        "PDF:P10",
+        "PDF:P20",
+        "ALT:M193-002",
+        "ALT:M193-009",
+        "ALT:M193-017",
+        "ALT:M193-019",
+        "ALT:M193-021",
+        "ALT:M193-022",
+        "ALT:M193-030"
+      ]
+    },
+    {
+      "id": "face.contour",
+      "status": "candidate",
+      "existingCards": [],
+      "recordKeys": [
+        "ALT:M193-002",
+        "ALT:M193-027"
+      ]
+    },
+    {
+      "id": "cheek.width",
+      "status": "candidate",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P10"
+      ]
+    },
+    {
+      "id": "eyes.width",
+      "status": "candidate",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P06",
+        "ALT:M193-006",
+        "ALT:M193-020",
+        "ALT:M193-024"
+      ]
+    },
+    {
+      "id": "eyes.tilt",
+      "status": "candidate",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P24",
+        "ALT:M193-029"
+      ]
+    },
+    {
+      "id": "eyes.asymmetry",
+      "status": "candidate",
+      "existingCards": [],
+      "recordKeys": [
+        "ALT:M193-013"
+      ]
+    },
+    {
+      "id": "brow.spacing",
+      "status": "deferred",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P19",
+        "ALT:M193-010"
+      ]
+    },
+    {
+      "id": "brow.shape",
+      "status": "deferred",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P06",
+        "PDF:P25",
+        "ALT:M193-033"
+      ]
+    },
+    {
+      "id": "brow.ridge",
+      "status": "unsupported",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P23",
+        "ALT:M193-014"
+      ]
+    },
+    {
+      "id": "forehead.height",
+      "status": "unsupported",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P03",
+        "ALT:M193-003",
+        "ALT:M193-019",
+        "ALT:M193-026"
+      ]
+    },
+    {
+      "id": "forehead.relief",
+      "status": "unsupported",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P03",
+        "PDF:P20",
+        "PDF:P21",
+        "ALT:M193-003"
+      ]
+    },
+    {
+      "id": "nose.bridge",
+      "status": "unsupported",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P04",
+        "PDF:P08",
+        "PDF:P22",
+        "ALT:M193-007",
+        "ALT:M193-018"
+      ]
+    },
+    {
+      "id": "nose.tip",
+      "status": "candidate",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P08",
+        "PDF:P22",
+        "ALT:M193-005",
+        "ALT:M193-026",
+        "ALT:M193-032"
+      ]
+    },
+    {
+      "id": "mouth.lip-balance",
+      "status": "candidate",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P09"
+      ]
+    },
+    {
+      "id": "chin.contour",
+      "status": "candidate",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P04",
+        "PDF:P10",
+        "PDF:P27",
+        "ALT:M193-004",
+        "ALT:M193-021"
+      ]
+    },
+    {
+      "id": "cheek.relief",
+      "status": "unsupported",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P04",
+        "PDF:P27",
+        "ALT:M193-012",
+        "ALT:M193-025",
+        "ALT:M193-028"
+      ]
+    },
+    {
+      "id": "eyes.sclera",
+      "status": "deferred",
+      "existingCards": [],
+      "recordKeys": [
+        "PDF:P06",
+        "ALT:M193-015",
+        "ALT:M193-020"
+      ]
+    },
+    {
+      "id": "ear.shape",
+      "status": "excluded",
+      "existingCards": [],
+      "recordKeys": [
+        "ALT:M193-009"
+      ]
+    },
+    {
+      "id": "skin.luster",
+      "status": "excluded",
+      "existingCards": [],
+      "recordKeys": []
+    }
+  ],
+  "sourceReviewQueue": [
+    {
+      "key": "ALT:M193-001",
+      "locator": "upper:41",
+      "label": "三段比例相近",
+      "metrics": [
+        {
+          "id": "face.upper-zone",
+          "status": "existing_context",
+          "existingCards": []
+        },
+        {
+          "id": "face.middle-zone",
+          "status": "existing_context",
+          "existingCards": []
+        },
+        {
+          "id": "face.lower-zone",
+          "status": "existing_context",
+          "existingCards": []
+        }
+      ],
+      "route": "context_only",
+      "limit": "完整传统三停边界未测，近似区段仅背景",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-002",
+      "locator": "upper:51",
+      "label": "额部兼方且宽",
+      "metrics": [
+        {
+          "id": "forehead.width",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "face.contour",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "measurement_research",
+      "limit": "额部形状需独立指标，整体轮廓不能代替额形",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-003",
+      "locator": "upper:58",
+      "label": "额部高耸",
+      "metrics": [
+        {
+          "id": "forehead.relief",
+          "status": "unsupported",
+          "existingCards": []
+        },
+        {
+          "id": "forehead.height",
+          "status": "unsupported",
+          "existingCards": []
+        }
+      ],
+      "route": "defer_or_exclude",
+      "limit": "高度与立体形态含义未消歧",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-004",
+      "locator": "upper:60,398",
+      "label": "颏部方圆",
+      "metrics": [
+        {
+          "id": "chin.contour",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "measurement_research",
+      "limit": "方圆不能由下颌宽度代替",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-005",
+      "locator": "upper:68",
+      "label": "鼻尖丰大",
+      "metrics": [
+        {
+          "id": "nose.tip",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "measurement_research",
+      "limit": "鼻翼宽度不能代替鼻尖",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-006",
+      "locator": "upper:109",
+      "label": "眼形纵横延展并带神彩",
+      "metrics": [
+        {
+          "id": "eyes.openness",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-EYE-01",
+            "MY25-EYE-OX-01"
+          ]
+        },
+        {
+          "id": "eyes.width",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "神彩不可测，不能只用眼睑比例确认组合",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-007",
+      "locator": "upper:146,168",
+      "label": "鼻梁低或高",
+      "metrics": [
+        {
+          "id": "nose.bridge",
+          "status": "unsupported",
+          "existingCards": []
+        }
+      ],
+      "route": "defer_or_exclude",
+      "limit": "不具备立体测量",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-008",
+      "locator": "upper:148",
+      "label": "下部面区较长",
+      "metrics": [
+        {
+          "id": "face.lower-zone",
+          "status": "existing_context",
+          "existingCards": []
+        }
+      ],
+      "route": "context_only",
+      "limit": "近似下段与古代分界不同",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-009",
+      "locator": "upper:199",
+      "label": "额尖与耳反组合",
+      "metrics": [
+        {
+          "id": "forehead.width",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "ear.shape",
+          "status": "excluded",
+          "existingCards": []
+        }
+      ],
+      "route": "measurement_research",
+      "limit": "耳部排除，尖形非宽度",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-010",
+      "locator": "upper:226",
+      "label": "印堂宽度窄",
+      "metrics": [
+        {
+          "id": "brow.spacing",
+          "status": "deferred",
+          "existingCards": []
+        }
+      ],
+      "route": "defer_or_exclude",
+      "limit": "印堂区域与眉间距不完全等同",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-011",
+      "locator": "upper:248",
+      "label": "脸大与鼻小的组合",
+      "metrics": [
+        {
+          "id": "nose.width",
+          "status": "implemented",
+          "existingCards": []
+        },
+        {
+          "id": "nose.length",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-NOSE-LONG-01"
+          ]
+        },
+        {
+          "id": "face.aspect",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-FACE-ROUND-01"
+          ]
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "绝对脸大小不可由单张图推断；鼻小未明确纵横尺度",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-012",
+      "locator": "upper:250",
+      "label": "鼻部瘦与面部丰满的组合",
+      "metrics": [
+        {
+          "id": "nose.width",
+          "status": "implemented",
+          "existingCards": []
+        },
+        {
+          "id": "cheek.relief",
+          "status": "unsupported",
+          "existingCards": []
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "体积非平面宽度",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-013",
+      "locator": "upper:383",
+      "label": "两眼形态存在差异",
+      "metrics": [
+        {
+          "id": "eyes.asymmetry",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "measurement_research",
+      "limit": "古文此处残缺，具体差异含义未明",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-014",
+      "locator": "upper:453",
+      "label": "眉棱骨突起",
+      "metrics": [
+        {
+          "id": "brow.ridge",
+          "status": "unsupported",
+          "existingCards": []
+        }
+      ],
+      "route": "defer_or_exclude",
+      "limit": "正面2D不能测立体骨骼",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-015",
+      "locator": "upper:537",
+      "label": "眼周可见较多眼白",
+      "metrics": [
+        {
+          "id": "eyes.sclera",
+          "status": "deferred",
+          "existingCards": []
+        }
+      ],
+      "route": "defer_or_exclude",
+      "limit": "需要眼白分割及视线控制",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-016",
+      "locator": "upper:551",
+      "label": "唇薄与唇掀",
+      "metrics": [
+        {
+          "id": "mouth.lip",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-MOUTH-OX-01",
+            "MY25-LIP-THIN-01",
+            "MY25-LIP-THICK-01"
+          ]
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "厚度可局部测量，唇掀未测且原句重复",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-017",
+      "locator": "lower:15",
+      "label": "方额及宽脸组合",
+      "metrics": [
+        {
+          "id": "forehead.width",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "face.aspect",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-FACE-ROUND-01"
+          ]
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "额部方形未测；宽脸仅相对比率",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-018",
+      "locator": "lower:27",
+      "label": "鼻梁低塌",
+      "metrics": [
+        {
+          "id": "nose.bridge",
+          "status": "unsupported",
+          "existingCards": []
+        }
+      ],
+      "route": "defer_or_exclude",
+      "limit": "立体鼻梁不可可靠测",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-019",
+      "locator": "lower:31",
+      "label": "发际齐整且额宽",
+      "metrics": [
+        {
+          "id": "forehead.width",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "forehead.height",
+          "status": "unsupported",
+          "existingCards": []
+        }
+      ],
+      "route": "measurement_research",
+      "limit": "真实发际线未测",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-020",
+      "locator": "lower:46",
+      "label": "眼大并显露眼睛",
+      "metrics": [
+        {
+          "id": "eyes.openness",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-EYE-01",
+            "MY25-EYE-OX-01"
+          ]
+        },
+        {
+          "id": "eyes.width",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "eyes.sclera",
+          "status": "deferred",
+          "existingCards": []
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "眼球大小、显露范围不可从开合比例直接确认",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-021",
+      "locator": "lower:48",
+      "label": "上部宽而下部尖",
+      "metrics": [
+        {
+          "id": "forehead.width",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "chin.contour",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "measurement_research",
+      "limit": "需要两区域独立轮廓；文本跨图处",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-022",
+      "locator": "lower:50",
+      "label": "额尖且鼻小",
+      "metrics": [
+        {
+          "id": "forehead.width",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "nose.width",
+          "status": "implemented",
+          "existingCards": []
+        },
+        {
+          "id": "nose.length",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-NOSE-LONG-01"
+          ]
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "额尖未测；鼻大小语义尚不确定",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-023",
+      "locator": "lower:60,85,156",
+      "label": "宽口与其他外观条件",
+      "metrics": [
+        {
+          "id": "mouth.width",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-MOUTH-01",
+            "MY25-MOUTH-OX-01",
+            "MY25-MOUTH-CATFISH-01",
+            "MY25-MOUTH-SMALL-01"
+          ]
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "仅宽度可观察；不能删掉完整组合的其他条件",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-024",
+      "locator": "lower:76",
+      "label": "眼部外形圆",
+      "metrics": [
+        {
+          "id": "eyes.openness",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-EYE-01",
+            "MY25-EYE-OX-01"
+          ]
+        },
+        {
+          "id": "eyes.width",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "圆形轮廓与开合比例不等价",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-025",
+      "locator": "lower:78",
+      "label": "颧部立体突出",
+      "metrics": [
+        {
+          "id": "cheek.relief",
+          "status": "unsupported",
+          "existingCards": []
+        }
+      ],
+      "route": "defer_or_exclude",
+      "limit": "不能用平面宽度代替",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-026",
+      "locator": "lower:79",
+      "label": "鼻尖形态尖与额低",
+      "metrics": [
+        {
+          "id": "nose.tip",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "forehead.height",
+          "status": "unsupported",
+          "existingCards": []
+        }
+      ],
+      "route": "measurement_research",
+      "limit": "两项尚不可用",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-027",
+      "locator": "lower:93,107",
+      "label": "圆脸意象",
+      "metrics": [
+        {
+          "id": "face.aspect",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-FACE-ROUND-01"
+          ]
+        },
+        {
+          "id": "face.contour",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "已有宽长比例关联；不能确认完整圆形",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-028",
+      "locator": "lower:130",
+      "label": "头面宽且厚",
+      "metrics": [
+        {
+          "id": "face.aspect",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-FACE-ROUND-01"
+          ]
+        },
+        {
+          "id": "cheek.relief",
+          "status": "unsupported",
+          "existingCards": []
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "厚度未测；头部非脸部比例",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-029",
+      "locator": "lower:179",
+      "label": "三角眼形",
+      "metrics": [
+        {
+          "id": "eyes.tilt",
+          "status": "candidate",
+          "existingCards": []
+        },
+        {
+          "id": "eyes.openness",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-EYE-01",
+            "MY25-EYE-OX-01"
+          ]
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "需要轮廓测量，不能用角度或开合替代",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-030",
+      "locator": "lower:273",
+      "label": "头尖且额窄",
+      "metrics": [
+        {
+          "id": "forehead.width",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "measurement_research",
+      "limit": "头形未测；额宽待研究",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-031",
+      "locator": "lower:281",
+      "label": "扁平口形",
+      "metrics": [
+        {
+          "id": "mouth.lip",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-MOUTH-OX-01",
+            "MY25-LIP-THIN-01",
+            "MY25-LIP-THICK-01"
+          ]
+        },
+        {
+          "id": "mouth.width",
+          "status": "implemented",
+          "existingCards": [
+            "MY25-MOUTH-01",
+            "MY25-MOUTH-OX-01",
+            "MY25-MOUTH-CATFISH-01",
+            "MY25-MOUTH-SMALL-01"
+          ]
+        }
+      ],
+      "route": "review_observable_fragment_only",
+      "limit": "扁形语义及轮廓未核对，不等于薄唇",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-032",
+      "locator": "lower:311",
+      "label": "鼻尖直齐",
+      "metrics": [
+        {
+          "id": "nose.tip",
+          "status": "candidate",
+          "existingCards": []
+        }
+      ],
+      "route": "measurement_research",
+      "limit": "需确定轮廓语义和测量方法",
+      "fixedEditionPage": null,
+      "publish": false
+    },
+    {
+      "key": "ALT:M193-033",
+      "locator": "lower:315",
+      "label": "平直眉线及其他条件",
+      "metrics": [
+        {
+          "id": "brow.shape",
+          "status": "deferred",
+          "existingCards": []
+        }
+      ],
+      "route": "defer_or_exclude",
+      "limit": "修饰干扰，复合条件未测",
+      "fixedEditionPage": null,
+      "publish": false
+    }
+  ],
+  "counts": {
+    "context_only": 2,
+    "measurement_research": 10,
+    "defer_or_exclude": 8,
+    "review_observable_fragment_only": 13
+  },
+  "limitations": [
+    "候选索引不等于独立原子规则总数；仅7组概念入口别名去重。",
+    "无原页定位或来源复核；既有电子版行号沿用，未重新验证。",
+    "含已实现字段不意味着完整组合可测；优先核查可观察片段，禁止补写其余条件。",
+    "不修改生产匹配、不从外貌推断个人属性。"
+  ]
+}
