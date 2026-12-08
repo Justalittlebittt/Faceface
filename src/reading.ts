@@ -233,7 +233,10 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
   });
 
   const undecided = analysis.descriptors.filter(d=>d.usable===false||d.certainty==="borderline"||d.certainty==="unavailable"||!Number.isFinite(d.ratio)||d.ratio<=0);
-  const uncertainty = undecided.length ? (language==="en"?"Some measurements remain undecided: ":"以下项目暂不作判断：")+undecided.map(d=>localizeDescriptor(d,language).region).join(language==="en"?", ":"、")+(language==="en"?". Retake in even light with a relaxed expression if you wish.":"。如需重拍，可使用均匀光线与自然表情。") : "";
+  const uncertainty = undecided.length ? (language==="en"?"Some measurements remain undecided: ":"以下项目暂不作判断：")+[...new Set(undecided.map(d=> {
+    const group=publicObservationGroups.groups.find(g=>g.metrics.includes(d.id));
+    return group?.[language] ?? (language==="en"?"Other measurements":"其他测量");
+  }))].join(language==="en"?", ":"、")+(language==="en"?". Retake in even light with a relaxed expression if you wish.":"。如需重拍，可使用均匀光线与自然表情。") : "";
   const publicStory=buildPublicStory(sourceLinks,narrativeLinks,uncertainty,language);
 
   const briefInsights = featuredLinks.length

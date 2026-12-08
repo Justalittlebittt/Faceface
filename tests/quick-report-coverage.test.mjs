@@ -99,3 +99,17 @@ test("public story consumes every required cultural source in the fixed acceptan
   }
  }
 });
+
+test("MVP reflection bridges relate the selected symbols and uncertainty uses localized anatomical labels",()=>{
+ const fixture=acceptance.cases.find(c=>c.id==="uncertain");
+ const descriptors=Object.entries({...acceptance.baseline,...fixture.patch}).map(([id,[ratio,text,certainty="clear"]])=>({id,ratio,text,certainty,usable:certainty!=="unavailable",region:id.split(".")[0],measurement:id,caveat:"synthetic"}));
+ const zh=makeReading({status:"ok",message:"synthetic",descriptors},"zh");
+ assert.match(zh.publicStory.uncertainty,/眼部/);
+ assert.doesNotMatch(zh.publicStory.uncertainty,/eyes|nose|mouth/);
+ const en=makeReading({status:"ok",message:"synthetic",descriptors},"en");
+ assert.match(en.publicStory.uncertainty,/Eyes/);
+ const three=acceptance.cases.find(c=>c.id==="three-regions");
+ const d=Object.entries({...acceptance.baseline,...three.patch}).map(([id,[ratio,text]])=>({id,ratio,text,region:id,measurement:id,caveat:"synthetic",certainty:"clear"}));
+ const story=makeReading({status:"ok",message:"synthetic",descriptors:d},"en").publicStory;
+ assert.match(story.next,/long-term goal.*daily routine/);
+});
