@@ -1,0 +1,822 @@
+{
+  "milestone": "M20.2",
+  "sources": {
+    "upper": {
+      "work": "新刊图相麻衣相法",
+      "edition": "明·佚名，识典古籍电子转录；非1925固定底本",
+      "section": "上卷",
+      "url": "https://www.shidianguji.com/book/NGJ89241199903149974518/chapter/1mk415hvk47qr"
+    },
+    "lower": {
+      "work": "新刊图相麻衣相法",
+      "edition": "同书异于1925固定底本",
+      "section": "卷下",
+      "url": "https://www.shidianguji.com/book/NGJ89241199903149974518/chapter/1lq8kgwg2g56c"
+    }
+  },
+  "retrieved": "2026-12-08",
+  "method": "沿用仓颉五类提取提示；GPT串行主题提取；真实网页上下卷读取至卷终；非CLI执行。",
+  "candidates": [
+    {
+      "id": "SD-F01",
+      "role": "framework",
+      "source": "upper",
+      "lines": "35–51",
+      "summary": "面部分区与时序象征",
+      "relatedPdfId": "F04",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-F02",
+      "role": "framework",
+      "source": "upper",
+      "lines": "330–359",
+      "summary": "多维观察顺序及整体条件",
+      "relatedPdfId": "F01",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-F03",
+      "role": "framework",
+      "source": "lower",
+      "lines": "209–254",
+      "summary": "五行类别间相互作用",
+      "relatedPdfId": "F06",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-F04",
+      "role": "framework",
+      "source": "lower",
+      "lines": "250–266",
+      "summary": "区域、纹理和时序的传统组织",
+      "relatedPdfId": "F08",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-F05",
+      "role": "framework",
+      "source": "lower",
+      "lines": "334–338",
+      "summary": "区域基础与动态色泽两层",
+      "relatedPdfId": "F03",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-F06",
+      "role": "framework",
+      "source": "lower",
+      "lines": "373–438",
+      "summary": "八相分类：威厚清古孤薄恶俗",
+      "relatedPdfId": null,
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-F07",
+      "role": "framework",
+      "source": "lower",
+      "lines": "439–480",
+      "summary": "七字分类：清古秀怪端异嫩",
+      "relatedPdfId": null,
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P01",
+      "role": "principle",
+      "source": "upper",
+      "lines": "41–60",
+      "summary": "三停、五岳及额颏的形态比较",
+      "relatedPdfId": "P05",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P02",
+      "role": "principle",
+      "source": "upper",
+      "lines": "68–78",
+      "summary": "鼻尖、面部轮廓、发际及手足形态",
+      "relatedPdfId": "P08",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P03",
+      "role": "principle",
+      "source": "upper",
+      "lines": "95–105",
+      "summary": "复合形态和动物比喻；不拆成单特征结论",
+      "relatedPdfId": "P09",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P04",
+      "role": "principle",
+      "source": "upper",
+      "lines": "136–148",
+      "summary": "眼下区域、人中、鼻梁及下段长度",
+      "relatedPdfId": "P26",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P05",
+      "role": "principle",
+      "source": "upper",
+      "lines": "218–250",
+      "summary": "鼻孔、露齿、眉间及脸鼻相对比例",
+      "relatedPdfId": "P22",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P06",
+      "role": "principle",
+      "source": "upper",
+      "lines": "307–322",
+      "summary": "色泽混合及反转条件",
+      "relatedPdfId": "P18",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P07",
+      "role": "principle",
+      "source": "upper",
+      "lines": "332–349",
+      "summary": "眉线、颧部、唇齿和非静态动作",
+      "relatedPdfId": "P09",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P08",
+      "role": "principle",
+      "source": "upper",
+      "lines": "371–414",
+      "summary": "口唇纹理、眼尾纹、眉线、额颏轮廓",
+      "relatedPdfId": "P24",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P09",
+      "role": "principle",
+      "source": "upper",
+      "lines": "418–453",
+      "summary": "鼻根纹理、眉骨及身体条件",
+      "relatedPdfId": "P30",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P10",
+      "role": "principle",
+      "source": "upper",
+      "lines": "514–559",
+      "summary": "人中偏斜、眼白显露、薄唇等描述",
+      "relatedPdfId": "P09",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P11",
+      "role": "principle",
+      "source": "lower",
+      "lines": "11–31",
+      "summary": "儿童外形叙述：只存历史范围，不用于评估儿童",
+      "relatedPdfId": null,
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P12",
+      "role": "principle",
+      "source": "lower",
+      "lines": "39–54",
+      "summary": "上下宽窄组合及眼眉相对位置",
+      "relatedPdfId": "P06",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P13",
+      "role": "principle",
+      "source": "lower",
+      "lines": "56–111",
+      "summary": "性别化旧俗及组合描述：不用于真人判断",
+      "relatedPdfId": null,
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P14",
+      "role": "principle",
+      "source": "lower",
+      "lines": "123–158",
+      "summary": "头面轮廓、鼻部曲线、宽口等",
+      "relatedPdfId": "P22",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P15",
+      "role": "principle",
+      "source": "lower",
+      "lines": "171–189",
+      "summary": "额骨、眼轮廓及眉线",
+      "relatedPdfId": "P03",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P16",
+      "role": "principle",
+      "source": "lower",
+      "lines": "224–248",
+      "summary": "五行组合规则；无完整可核验分类算法",
+      "relatedPdfId": "P14",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P17",
+      "role": "principle",
+      "source": "lower",
+      "lines": "273–315",
+      "summary": "职业身份与形态的旧分类；仅文化史",
+      "relatedPdfId": "P17",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-P18",
+      "role": "principle",
+      "source": "lower",
+      "lines": "482–545",
+      "summary": "地域及歌诀残段，不补写缺失条件",
+      "relatedPdfId": "P16",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-C01",
+      "role": "case",
+      "source": "upper",
+      "lines": "27–29",
+      "summary": "舜、重耳的传说式例证",
+      "relatedPdfId": null,
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-C02",
+      "role": "case",
+      "source": "upper",
+      "lines": "258–266",
+      "summary": "太公、马周、洞宾、玄龄的叙事例证",
+      "relatedPdfId": null,
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-C03",
+      "role": "case",
+      "source": "upper",
+      "lines": "269–275",
+      "summary": "邓通、梁武、班超、刘裕的叙事例证",
+      "relatedPdfId": null,
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-C04",
+      "role": "case",
+      "source": "lower",
+      "lines": "209–224",
+      "summary": "陶朱、王恺的历史比附",
+      "relatedPdfId": null,
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-C05",
+      "role": "case",
+      "source": "lower",
+      "lines": "443–480",
+      "summary": "七字法中的人物比附；残文处不恢复姓名",
+      "relatedPdfId": null,
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-B01",
+      "role": "counterexample",
+      "source": "upper",
+      "lines": "105–168",
+      "summary": "书内承认单项不足以支持完整说法",
+      "relatedPdfId": "B01",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-B02",
+      "role": "counterexample",
+      "source": "upper",
+      "lines": "307–310",
+      "summary": "混合色泽导致传统解释改变",
+      "relatedPdfId": "B05",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-B03",
+      "role": "counterexample",
+      "source": "upper",
+      "lines": "324–355",
+      "summary": "外形非单一路径；古怪外观并非单一分类",
+      "relatedPdfId": "B02",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-B04",
+      "role": "counterexample",
+      "source": "upper",
+      "lines": "440–442",
+      "summary": "正面与背部条件相抵",
+      "relatedPdfId": "B01",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-B05",
+      "role": "counterexample",
+      "source": "lower",
+      "lines": "393–405",
+      "summary": "清与厚、古与俗的区分残缺",
+      "relatedPdfId": null,
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-B06",
+      "role": "counterexample",
+      "source": "lower",
+      "lines": "510–545",
+      "summary": "断裂歌诀不应自行重建；编辑边界",
+      "relatedPdfId": null,
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-G01",
+      "role": "glossary",
+      "source": "upper",
+      "lines": "47–49",
+      "summary": "地阁、财星的传统区域名称",
+      "relatedPdfId": "G12",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-G02",
+      "role": "glossary",
+      "source": "upper",
+      "lines": "136–146",
+      "summary": "泪堂、人中、山根",
+      "relatedPdfId": "G15",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-G03",
+      "role": "glossary",
+      "source": "upper",
+      "lines": "332–334",
+      "summary": "天仓、印堂、颧",
+      "relatedPdfId": "G09",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-G04",
+      "role": "glossary",
+      "source": "upper",
+      "lines": "453–453",
+      "summary": "眉棱骨",
+      "relatedPdfId": "G13",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-G05",
+      "role": "glossary",
+      "source": "lower",
+      "lines": "209–248",
+      "summary": "形与局：五行分类的不同层次",
+      "relatedPdfId": "G06",
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-G06",
+      "role": "glossary",
+      "source": "lower",
+      "lines": "256–262",
+      "summary": "火宿、承浆、地阁",
+      "relatedPdfId": "G03",
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-G07",
+      "role": "glossary",
+      "source": "lower",
+      "lines": "373–438",
+      "summary": "八相术语组",
+      "relatedPdfId": null,
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-G08",
+      "role": "glossary",
+      "source": "lower",
+      "lines": "439–480",
+      "summary": "七字术语组",
+      "relatedPdfId": null,
+      "decision": "needs_review",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    },
+    {
+      "id": "SD-G09",
+      "role": "glossary",
+      "source": "lower",
+      "lines": "370–372",
+      "summary": "神异赋：文本内部题名及署记",
+      "relatedPdfId": null,
+      "decision": "reference",
+      "publish": false,
+      "verification": {
+        "V1": "电子正文范围可定位；未核扫描原页",
+        "V2": "未证实为可执行个人推断",
+        "V3": "内部文化分类或来源检索"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "upper",
+      "start": 7,
+      "end": 34,
+      "theme": "序与传承",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "upper",
+      "start": 35,
+      "end": 105,
+      "theme": "区段及复合形态",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "upper",
+      "start": 106,
+      "end": 252,
+      "theme": "部位与传统断语",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "upper",
+      "start": 253,
+      "end": 285,
+      "theme": "人物比附",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "upper",
+      "start": 286,
+      "end": 359,
+      "theme": "色泽及综合观察",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "upper",
+      "start": 360,
+      "end": 459,
+      "theme": "形态、声音、身体",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "upper",
+      "start": 460,
+      "end": 561,
+      "theme": "历史灾病观与形态；不执行断语",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "lower",
+      "start": 9,
+      "end": 111,
+      "theme": "儿童及性别旧俗；不用于真人",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "lower",
+      "start": 112,
+      "end": 206,
+      "theme": "复合外观",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "lower",
+      "start": 207,
+      "end": 266,
+      "theme": "五行及区段",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "lower",
+      "start": 267,
+      "end": 372,
+      "theme": "身份分类、宗教观及署记",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "lower",
+      "start": 373,
+      "end": 438,
+      "theme": "八相",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "lower",
+      "start": 439,
+      "end": 480,
+      "theme": "七字",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    },
+    {
+      "source": "lower",
+      "start": 481,
+      "end": 547,
+      "theme": "形俗及残缺歌诀",
+      "disposition": "主题阅读；残缺处隔离，不声称逐句提取"
+    }
+  ],
+  "counts": {
+    "framework": 7,
+    "principle": 18,
+    "case": 5,
+    "counterexample": 6,
+    "glossary": 9
+  },
+  "decisions": {
+    "reference": 24,
+    "needs_review": 21
+  },
+  "merge": {
+    "pdfRecords": 69,
+    "previousAlternateRecords": 33,
+    "newRoleRecords": 45,
+    "linkedPdfRecords": 31,
+    "distinctLinkedPdfIds": 27,
+    "policy": "关联而非宣称同义；保留原版本及ID；不将数量相加作为独立知识总数。既有33形态候选不重复抄写。",
+    "unresolved": "逐条语义去重、固定底本原页确认、缺字与插图补核"
+  },
+  "limitations": [
+    "网页行号为本次读取定位，非书页。",
+    "非逐句完整审计；缺字、图中文字未核。",
+    "不将历史人物叙述视作史实证据或推断效度。",
+    "无已验证可执行能力；不进入线上匹配。"
+  ]
+}
