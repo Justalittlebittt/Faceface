@@ -1,6 +1,6 @@
 {
   "dataset": "faceface-source-checked-v5",
-  "revision": "M19.4",
+  "revision": "M20.5",
   "provenance": {
     "original_record": "五官原文规则卡_V0.6.json",
     "version": "0.6.0",
@@ -238,9 +238,10 @@
         "edition": "1925年文明书局秦慎安校勘本",
         "volume": "卷二",
         "section": "相鼻·诗",
-        "pdf_page_zero_based": 77,
+        "pdf_page_zero_based": 76,
         "source_url": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
-        "verification": "direct_visual_scan_verified_2026-11-16_pdf_index_77"
+        "verification": "direct_web_pdf_screenshot_verified_2026-12-08_page_76",
+        "printed_page": 29
       },
       "caveat": "古籍语句将鼻长与长寿联系，是旧时相术观念；现代照片只测二维鼻部纵向比例，不能判断鼻梁立体结构、健康情况或实际寿命",
       "conditions": [

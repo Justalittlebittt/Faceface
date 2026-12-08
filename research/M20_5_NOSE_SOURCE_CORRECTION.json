@@ -1,0 +1,24 @@
+{
+  "milestone": "M20.5",
+  "date": "2026-12-08",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf",
+  "pagesInspected": [
+    75,
+    76,
+    77,
+    80,
+    81
+  ],
+  "cardId": "MY25-NOSE-LONG-01",
+  "before": 77,
+  "after": 76,
+  "printedPage": 29,
+  "observation": "第75索引页末有詩曰；第76索引页右起第三直栏下部鼻長有壽百年過；第77索引页为四种鼻图。只确认历史文字来源，非寿命证据。",
+  "unchanged": [
+    "conditions",
+    "historical_view_zh",
+    "historical_view_en",
+    "matching logic"
+  ],
+  "tests": "not executed"
+}
