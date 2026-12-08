@@ -7,3 +7,5 @@
 - Execute coherent batches. Store detailed evidence in existing relevant files; update ACTIVE_HANDOFF.md in place after each substantive batch. Keep it under 60 lines and preferably under 1200 Chinese characters. Do not append a running history.
 - Chat output: result, evidence link, blocker if any, next task. Do not duplicate repository logs. Read historical decisions only when a concrete conflict arises.
 - If current evidence contradicts the handoff, verify the targeted source and correct the handoff. Preserve history in Git; never claim work or tests not performed.
+
+- Batch granularity: complete a usable knowledge/product/launch deliverable per batch; bundle fixes and tests. Do not end a turn solely for a source page correction or candidate counting when implementation is unblocked.

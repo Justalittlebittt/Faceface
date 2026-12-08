@@ -1,3 +1,4 @@
+import culturalContext from "./knowledge/report-cultural-context-v1.json" with { type: "json" };
 import catalog from "./knowledge/maiyi-source-checked-v5.json" with { type: "json" };
 import type { Analysis, Descriptor } from "./descriptors";
 import { localizeDescriptor, type Language } from "./i18n.ts";
@@ -82,6 +83,7 @@ export type FaceReading = {
   threeSections: ThreeSectionsReading | null;
   reflection: string;
   evidenceNotice: string;
+  culturalPrompts: {title:string; text:string; topicId:string; kind:"matched-symbolism"|"general-reflection"}[];
 };
 
 import content from "./knowledge/report-content-v1.json" with { type: "json" };
@@ -271,6 +273,14 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
     source: note.source
   }));
 
+  const matchedTopics = culturalContext.topics.filter(topic =>
+    narrativeLinks.some(link => topic.cardIds.includes(link.cardId)));
+  const culturalPrompts: FaceReading["culturalPrompts"] = matchedTopics.length
+    ? matchedTopics.map(topic => ({...topic[language], topicId:topic.topicId, kind:"matched-symbolism"}))
+    : [{...culturalContext.general[language], topicId:"general", kind:"general-reflection"}];
+
+  const locations = [...catalog.cards, ...catalog.framework_notes].map(row => row.source.pdf_page_zero_based);
+  const pages = [...new Set(locations)].sort((a,b)=>a-b).join(", ");
   // Do not transform measured morphology into purported personal history,
   // disposition, capability, health, moral attributes, destiny or wealth.
   return {
@@ -295,12 +305,13 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
     classicalLifeOutcomes: archivedClassicalLifeOutcomes(sourceLinks, language),
     frameworkNotes,
     threeSections,
+    culturalPrompts,
     reflection: language === "en"
       ? "These historical terms show how one tradition described appearance; they do not establish real personality or future events. Use observable evidence, not facial appearance, for important decisions."
       : "这些历史用语可以帮助理解传统相术如何描述外观，但不应被当作现实人格或未来事件的证据。需要做重要决定时，应优先依据真实行为与客观信息。",
     evidenceNotice: language === "en"
-      ? "Source: Mai Yi Xiang Fa (麻衣相法), 1925 Wenming Press edition with Qin Shen'an collation. Verified scan references: volume 1 'General Discussion of the Five Features' (五官总论), PDF page 27; 'Five Mountains' (五岳), page 27; 'Four Rivers' (四渎), page 28; illustrated eye category on PDF page 66, mouth illustrations on pages 86–87, plus 'On the Face' on page 52 and 'On the Nose' on page 77 (printed volume 2); the 'Catfish-mouth' illustration in 'On the Mouth' on page 89 (printed volume 2), and 'Three Talents and Three Sections' (三才三停) on page 34 and the 'Three Sections' passage on page 35 (printed volume 1). All PDF pages are zero-based and refer to the same Wikimedia digital file labelled 第1卷. English glosses are explanatory, not an authoritative translation. Modern geometry thresholds do not originate in the book."
-      : "依据：1925年文明书局秦慎安校勘《麻衣相法》，已核对卷一《五官总论》《五岳》（PDF零起页27）、《四渎》（页28），及印刷卷二《相目》《相口》图例（同一数字文件PDF零起页66、86、87、89）、卷二《论面》（页52）和《相鼻》（页77）、卷一《三才三停》（页34）及《三停》（页35）。现代几何阈值是项目实验设定，并非古籍原文；英文释义非权威译文。"
+      ? "Source: Mai Yi Xiang Fa (麻衣相法), 1925 Wenming Press edition with Qin Shen'an collation. Catalog PDF zero-based pages: " + pages + ". All refer to the same Wikimedia digital file labelled 第1卷. English glosses are explanatory; geometry thresholds are modern experiments, not book criteria."
+      : "依据：1925年文明书局秦慎安校勘《麻衣相法》。目录对应同一数字文件第1卷的PDF零起页：" + pages + "。英文释义非权威译文，现代几何阈值并非古籍标准。"
   };
 }
 
@@ -334,6 +345,8 @@ export function shortLifeReadingAsText(reading: FaceReading, language: Language 
     const evidence = reading.sourceLinks.find(link => link.cardId === item.sourceCardId);
     if (evidence) parts.push((en ? "OBSERVED BASIS: " : "对应的形态依据：") + item.title, evidence.observation, "");
   }
+  parts.push(en ? "OPTIONAL REFLECTION" : "可选反思练习");
+  for(const prompt of reading.culturalPrompts) parts.push(prompt.title, prompt.text, "");
   parts.push(en
     ? "Check the past suggestions against your own experience. A resemblance does not validate the prediction. The underlying cultural references are retained for internal source review."
     : "请自行核对过往的描述；即使有所相似也不代表预测得到验证。原书出处和判断限制保留用于内部内容核查。");

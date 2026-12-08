@@ -660,6 +660,10 @@ export default function App() {
                         ) : null;
                       })}
                     </section>
+                    <section className="life-reading-segment" aria-label={language === "en" ? "Optional reflection" : "可选反思练习"}>
+                      <h4>{language === "en" ? "Optional reflection" : "可选反思练习"}</h4>
+                      {reading.culturalPrompts.map(prompt => <div className="life-reading-segment" key={prompt.topicId}><h5>{prompt.title}</h5><p>{prompt.text}</p></div>)}
+                    </section>
                     <p className="life-reading-footnote">{language === "en"
                       ? "Does any part feel familiar? Compare it with what really happened. A resemblance cannot establish that face reading works."
                       : "哪些描述与你的经历相似？请结合真实经历自行核对；描述相似并不能证明面相预测准确。"}</p>

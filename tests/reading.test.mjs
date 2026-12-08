@@ -228,7 +228,7 @@ test("three verified face, nose and chin source cards use distinct scan pages", 
   const reading=makeReading(ok);
   const expected={
     "MY25-FACE-ROUND-01":{page:52,volume:"卷二",phrase:"面圓光澤"},
-    "MY25-NOSE-LONG-01":{page:77,volume:"卷二",phrase:"鼻長有壽"},
+    "MY25-NOSE-LONG-01":{page:76,volume:"卷二",phrase:"鼻長有壽"},
     "MY25-CHIN-WIDE-01":{page:34,volume:"卷一",phrase:"頦為地，欲方而闊"}
   };
   for(const [id,exp] of Object.entries(expected)){
@@ -562,7 +562,7 @@ test("only real source-checked classical outcome wording appears in detailed edi
       assert.equal(record.appliesToUserAsFact,false);
       assert.equal(record.isVerifiedFuturePrediction,false);
       assert.match(record.source.source_url,/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
-      assert.ok([77,87].includes(record.source.pdf_page_zero_based));
+      assert.ok([76,87].includes(record.source.pdf_page_zero_based));
     }
     const brief=shortLifeReadingAsText(reading,lang);
     for (const quote of ["鼻長有壽","平生衣祿更昌隆"]) {
@@ -582,4 +582,12 @@ test("historical outcomes remain archived even when photo does not match their s
   assert.equal(ox?.sourceCardMatchStatus,"insufficient");
   assert.ok(readingAsText(reading,"en").includes("do not apply the historical claim"));
   assert.ok(!shortLifeReadingAsText(reading,"en").includes("longevity"));
+});
+
+test("public optional reflection has a general fallback without inventing a match",()=>{
+ const neutral={...ok,descriptors:descriptors.map(d=>({...d,usable:false}))};
+ for(const lang of ["zh","en"]){const r=makeReading(neutral,lang);assert.equal(r.lifeNarratives.length,0);assert.equal(r.culturalPrompts.length,1);assert.equal(r.culturalPrompts[0].kind,"general-reflection");assert.ok(shortLifeReadingAsText(r,lang).includes(r.culturalPrompts[0].text));}
+});
+test("matched optional reflection remains cultural rather than a personal claim",()=>{
+ const r=makeReading(ok,"en");assert.ok(r.culturalPrompts.length);assert.ok(r.culturalPrompts.every(p=>p.kind==="matched-symbolism"));assert.equal(new Set(r.culturalPrompts.map(p=>p.topicId)).size,r.culturalPrompts.length);
 });

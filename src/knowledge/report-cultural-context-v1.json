@@ -1,0 +1,67 @@
+{
+  "revision": "M21.0",
+  "scope": "Original modern reflections based on already checked cultural themes; not ancient quotes or claims about people. Research topic IDs are indexing links only, not source verification.",
+  "topics": [
+    {
+      "topicId": "overall",
+      "cardIds": [
+        "MY25-EYE-01",
+        "MY25-EYE-OX-01"
+      ],
+      "en": {
+        "title": "Observation and perspective",
+        "text": "The tradition organizes visible forms through multiple regions rather than a single feature. Consider what changes when you look at a situation from another angle."
+      },
+      "zh": {
+        "title": "观察与视角",
+        "text": "传统形态术语分布于多个部位，而非单一特征。面对一件事，试着从不同角度重新观察。"
+      }
+    },
+    {
+      "topicId": "mountains",
+      "cardIds": [
+        "MY25-FACE-ROUND-01",
+        "MY25-NOSE-LONG-01",
+        "MY25-CHIN-WIDE-01"
+      ],
+      "en": {
+        "title": "A landscape of forms",
+        "text": "Classical mountain imagery treats the face as a landscape. In modern reflection, a landscape can be a reminder to distinguish the whole from its individual parts."
+      },
+      "zh": {
+        "title": "面部的山岳意象",
+        "text": "古籍以山岳比喻面部区域。作为现代反思，这一意象可以提醒我们区分整体与局部。"
+      }
+    },
+    {
+      "topicId": "officials",
+      "cardIds": [
+        "MY25-MOUTH-01",
+        "MY25-MOUTH-ARC-01",
+        "MY25-MOUTH-CATFISH-01",
+        "MY25-MOUTH-SMALL-01",
+        "MY25-MOUTH-OX-01",
+        "MY25-LIP-THIN-01",
+        "MY25-LIP-THICK-01"
+      ],
+      "en": {
+        "title": "The language of expression",
+        "text": "Historical mouth-shape vocabulary offers a starting point for reflecting on conversation. Choose a situation where clearer words could help, rather than treating a shape as evidence of character."
+      },
+      "zh": {
+        "title": "表达的文化意象",
+        "text": "古籍口部形态术语可以作为思考交流的起点。选一个可以通过清晰表达改善的情境，而不是从口形判断性格。"
+      }
+    }
+  ],
+  "general": {
+    "en": {
+      "title": "A moment for reflection",
+      "text": "Choose one experience you remember clearly and one practical step you want to take next. This optional exercise is not selected from your appearance."
+    },
+    "zh": {
+      "title": "留一点自我思考的时间",
+      "text": "选一件自己记得清楚的经历，再想一个接下来愿意采取的小行动。这是通用反思练习，并非根据你的外貌选出的判断。"
+    }
+  }
+}

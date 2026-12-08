@@ -92,7 +92,9 @@ def source_short_catalog(data:dict, workspace:ReviewWorkspace)->list[dict]:
                   "never_confirm_complete_type"):
         if policy.get(field) is not True:
             raise ValueError("Unsafe historical physiognomy site policy")
-    items=[("card",r) for r in data.get("cards",[])]+[
+    # M16.13 is a frozen ten-card pilot, not a count gate on the live catalog.
+    extension_ids={"MY25-MOUTH-SMALL-01","MY25-LIP-THIN-01","MY25-LIP-THICK-01"}
+    items=[("card",r) for r in data.get("cards",[]) if r.get("id") not in extension_ids]+[
         ("framework_note",r) for r in data.get("framework_notes",[])
     ]
     if len(items)!=13 or sum(x[0]=="card" for x in items)!=10:
