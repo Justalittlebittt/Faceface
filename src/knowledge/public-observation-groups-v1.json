@@ -1,0 +1,51 @@
+{
+  "revision": "M22.0",
+  "scope": "Public photo-only observations; not new historical matches or calibrated population comparisons.",
+  "groups": [
+    {
+      "id": "face",
+      "en": "Face outline",
+      "zh": "整体脸型",
+      "metrics": [
+        "face.aspect"
+      ]
+    },
+    {
+      "id": "eyes",
+      "en": "Eyes",
+      "zh": "眼部",
+      "metrics": [
+        "eyes.openness",
+        "eyes.spacing"
+      ]
+    },
+    {
+      "id": "nose",
+      "en": "Nose",
+      "zh": "鼻部",
+      "metrics": [
+        "nose.width",
+        "nose.length"
+      ]
+    },
+    {
+      "id": "mouth",
+      "en": "Mouth and lips",
+      "zh": "口唇",
+      "metrics": [
+        "mouth.width",
+        "mouth.corner",
+        "mouth.lip"
+      ]
+    },
+    {
+      "id": "chin",
+      "en": "Lower face",
+      "zh": "下颌与下巴",
+      "metrics": [
+        "jaw.width",
+        "chin.height"
+      ]
+    }
+  ]
+}

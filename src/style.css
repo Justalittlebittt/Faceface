@@ -561,3 +561,10 @@ footer a { color: #bfe6c8; text-decoration: underline; text-underline-offset: 3p
 .life-reading-basis { margin-top:24px; padding-top:18px; }
 .life-reading-basis h4 { font-size:16px; font-weight:550; margin:0 0 10px; }
 .life-reading-basis p { font-size:13px; }
+
+/* Public observation expansion: same approved black/gold report, no new diagnostics. */
+.visible-feature-details summary { cursor:pointer; color:#d0af77; font-size:14px; padding:4px 0; }
+.visible-feature-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:10px; margin-top:14px; }
+.visible-feature-group { border:1px solid #554732; border-radius:8px; padding:12px; background:#171513; min-width:0; }
+.visible-feature-group h5 { margin:0 0 8px; }
+.visible-feature-group p + p { margin-top:6px; }

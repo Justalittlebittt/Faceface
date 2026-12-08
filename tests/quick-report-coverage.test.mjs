@@ -64,3 +64,24 @@ test("new descriptive references respect borderline and unusable lip observation
  }
  }
 });
+
+import groups from "../src/knowledge/public-observation-groups-v1.json" with {type:"json"};
+import vocabulary from "../src/knowledge/visual-language-v1.json" with {type:"json"};
+test("public observation groups cover all implemented metrics exactly once",()=>{
+ const ids=groups.groups.flatMap(g=>g.metrics);
+ assert.equal(new Set(ids).size,ids.length);
+ assert.deepEqual(ids.sort(),vocabulary.entries.filter(e=>e.status==="implemented").map(e=>e.id).sort());
+ for(const language of ["en","zh"]){
+  const descriptors=Object.entries(baseline).map(([id,ratio])=>({id,ratio,region:id,measurement:id,text:id,caveat:"synthetic",certainty:"clear"}));
+  const reading=makeReading({status:"ok",message:"synthetic",descriptors},language);
+  assert.equal(reading.visibleGroups.length,5);
+  assert.equal(reading.visibleGroups.flatMap(g=>g.observations).length,10);
+  assert.equal(reading.lifeNarratives.length,0);
+  const output=shortLifeReadingAsText(reading,language);
+  assert.ok(output.includes(language==="en"?"PHOTO DETAILS":"照片局部观察"));
+  const uncertain=makeReading({status:"ok",message:"synthetic",descriptors:descriptors.map(d=>({...d,certainty:d.id==="eyes.spacing"?"borderline":d.id==="mouth.lip"?"unavailable":"clear",usable:d.id!=="nose.width"}))},language);
+  const actual=uncertain.visibleGroups.flatMap(g=>g.observations.map(o=>o.id));
+  assert.equal(actual.length,7);
+  for(const id of ["eyes.spacing","mouth.lip","nose.width"]) assert.ok(!actual.includes(id));
+ }
+});

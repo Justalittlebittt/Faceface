@@ -660,6 +660,15 @@ export default function App() {
                         ) : null;
                       })}
                     </section>
+                    {reading.visibleGroups.length > 0 && <details className="life-reading-segment visible-feature-details">
+                      <summary>{language === "en" ? "Explore your visible features" : "展开全部可见形态"}</summary>
+                      <div className="visible-feature-grid">
+                        {reading.visibleGroups.map(group => <section key={group.id} className="visible-feature-group">
+                          <h5>{group.title}</h5>
+                          {group.observations.map(item => <p key={item.id} data-metric={item.id}>{item.text}</p>)}
+                        </section>)}
+                      </div>
+                    </details>}
                     <section className="life-reading-segment" aria-label={language === "en" ? "Optional reflection" : "可选反思练习"}>
                       <h4>{language === "en" ? "Optional reflection" : "可选反思练习"}</h4>
                       {reading.culturalPrompts.map(prompt => <div className="life-reading-segment" key={prompt.topicId}><h5>{prompt.title}</h5><p>{prompt.text}</p></div>)}

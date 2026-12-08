@@ -216,6 +216,12 @@ try {
       shortText.includes("PDF 零起页") || shortText.includes("原书扫描")) {
     throw new Error("Brief life-reading story is missing or leaks technical book citation");
   }
+  const visibleDetails=page.locator(".visible-feature-details");
+  if(await visibleDetails.count()!==1 || await visibleDetails.getAttribute("open")!==null) throw new Error("Public visible details missing or not collapsed");
+  await visibleDetails.locator("summary").click();
+  const visibleMetricIds=await visibleDetails.locator("[data-metric]").evaluateAll(nodes=>nodes.map(n=>n.getAttribute("data-metric")));
+  if(visibleMetricIds.length<1 || new Set(visibleMetricIds).size!==visibleMetricIds.length) throw new Error("Invalid public visible metric list");
+  await visibleDetails.locator("summary").click();
   // Save the *brief* version and assert no ancient source text is exposed.
   const [briefDownload]=await Promise.all([
     page.waitForEvent("download",{timeout:15000}),
@@ -224,7 +230,7 @@ try {
   const briefPath=await briefDownload.path();
   if (!briefPath) throw new Error("Brief report download missing");
   const briefFile=await readFile(briefPath,"utf8");
-  if (!briefFile.includes("回看过往") || !briefFile.includes("未来走势") ||
+  if (!briefFile.includes("回看过往") || !briefFile.includes("未来走势") || !briefFile.includes("照片局部观察") ||
       briefFile.includes("PDF 零起页") || briefFile.includes("古籍文化解读")) {
     throw new Error("Brief file contains detailed original sources or is missing life-reading sections");
   }

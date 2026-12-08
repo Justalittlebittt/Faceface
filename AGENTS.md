@@ -9,3 +9,5 @@
 - If current evidence contradicts the handoff, verify the targeted source and correct the handoff. Preserve history in Git; never claim work or tests not performed.
 
 - Batch granularity: complete a usable knowledge/product/launch deliverable per batch; bundle fixes and tests. Do not end a turn solely for a source page correction or candidate counting when implementation is unblocked.
+
+- If a problem appears, investigate, repair and validate within the current goal batch; continue unblocked implementation rather than stop for a user prompt. Stop only on completed goal, material authorization/resource limits, or major goal change.

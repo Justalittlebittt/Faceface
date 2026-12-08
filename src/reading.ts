@@ -1,3 +1,4 @@
+import publicObservationGroups from "./knowledge/public-observation-groups-v1.json" with { type: "json" };
 import culturalContext from "./knowledge/report-cultural-context-v1.json" with { type: "json" };
 import catalog from "./knowledge/maiyi-source-checked-v5.json" with { type: "json" };
 import type { Analysis, Descriptor } from "./descriptors";
@@ -71,6 +72,7 @@ export type FaceReading = {
   heading: string;
   overview: string;
   patternSummary: string;
+  visibleGroups: {id:string; title:string; observations:{id:string; text:string}[]}[];
   crossRegionStudy: { title: string; narrative: string } | null;
   observations: Descriptor[];
   sourceLinks: CulturalLink[];
@@ -191,11 +193,11 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
   // Select photographic descriptions from distinct visible regions. Put the
   // source-supported measurements first, then fill gaps from other regions.
   // Do NOT promote borderline/unusable measurements into a 'face pattern'.
-  const sourceMetricIds = featuredLinks.flatMap(link =>
+  const sourceMetricIds = narrativeLinks.flatMap(link =>
     cards.find(card => card.id === link.cardId)?.conditions.map(c => c.metric) ?? []);
   const priorityIds = [...new Set([...sourceMetricIds,
     "face.aspect", "eyes.spacing", "nose.length", "chin.height",
-    "mouth.width", "jaw.width", "eyes.openness", "nose.width", "mouth.corner"] )];
+    "mouth.width", "jaw.width", "eyes.openness", "nose.width", "mouth.corner", "mouth.lip"] )];
   const selectedRegions = new Set<string>();
   const observedOverview: string[] = [];
   for (const id of priorityIds) {
@@ -215,6 +217,18 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
     : (language === "en"
       ? "No stable cross-region photo description is available; borderline or unmeasurable regions are left undecided."
       : "本次缺少足够可用的跨部位形态线索；临界或不可测部位不勉强判断。");
+
+  // Public coverage is independent of historical matching. Every usable existing
+  // metric is shown once, grouped anatomically; uncertain observations are omitted.
+  const visibleGroups = publicObservationGroups.groups.flatMap(group => {
+    const observations = group.metrics.flatMap(id => {
+      const d = byId.get(id);
+      return d && d.usable !== false && d.certainty !== "borderline" &&
+        d.certainty !== "unavailable" && Number.isFinite(d.ratio) && d.ratio > 0
+        ? [{id, text:localizeDescriptor(d, language).text}] : [];
+    });
+    return observations.length ? [{id:group.id,title:group[language],observations}] : [];
+  });
 
   const briefInsights = featuredLinks.length
     ? featuredLinks.map(link => language === "en"
@@ -294,6 +308,7 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
         sourceLinks.filter(link => link.status === "related-observation").length +
         " 项可联系到已核对的古籍形态用语，但都不足以判定完整的传统相型。",
     patternSummary,
+    visibleGroups,
     crossRegionStudy,
     observations: analysis.descriptors.map(d => localizeDescriptor(d, language)),
     sourceLinks,
@@ -345,6 +360,8 @@ export function shortLifeReadingAsText(reading: FaceReading, language: Language 
     const evidence = reading.sourceLinks.find(link => link.cardId === item.sourceCardId);
     if (evidence) parts.push((en ? "OBSERVED BASIS: " : "对应的形态依据：") + item.title, evidence.observation, "");
   }
+  parts.push(en ? "PHOTO DETAILS" : "照片局部观察");
+  for(const group of reading.visibleGroups) parts.push(group.title, ...group.observations.map(item=>item.text), "");
   parts.push(en ? "OPTIONAL REFLECTION" : "可选反思练习");
   for(const prompt of reading.culturalPrompts) parts.push(prompt.title, prompt.text, "");
   parts.push(en
