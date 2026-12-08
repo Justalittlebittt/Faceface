@@ -1,0 +1,10 @@
+{
+  "revision": "R1",
+  "status": "pending",
+  "userApprovedStandard": false,
+  "userApprovedRelease": false,
+  "independentReviewer": null,
+  "reviewedDigest": null,
+  "caseReviews": [],
+  "note": "No independent or user acceptance performed. Do not edit to pass as developer."
+}

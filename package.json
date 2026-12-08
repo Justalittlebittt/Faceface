@@ -7,7 +7,9 @@
     "dev": "vite --host 0.0.0.0",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "test": "node --experimental-strip-types --test tests/*.test.mjs"
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "report:review": "node --experimental-strip-types scripts/report-acceptance.mjs",
+    "report:gate": "node --experimental-strip-types scripts/report-acceptance.mjs --gate"
   },
   "dependencies": {
     "@mediapipe/tasks-vision": "1.2.3",

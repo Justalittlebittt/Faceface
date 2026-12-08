@@ -1,0 +1,337 @@
+{
+  "revision": "R1",
+  "status": "proposed_for_user_acceptance",
+  "scope": "Synthetic descriptors, not real people. Bilingual target report examples, not exact-output templates or new ancient claims. Source IDs point to existing catalog, not new verification.",
+  "baseline": {
+    "face.aspect": [
+      1.4,
+      "面部长宽比例相对均衡"
+    ],
+    "eyes.openness": [
+      0.27,
+      "当前眼部开合比例居中"
+    ],
+    "nose.width": [
+      0.31,
+      "鼻翼横向比例处于中间区间"
+    ],
+    "mouth.width": [
+      0.42,
+      "口部横向比例处于中间区间"
+    ],
+    "jaw.width": [
+      0.71,
+      "下颌与颧部宽度比例居中"
+    ],
+    "eyes.spacing": [
+      0.98,
+      "双眼内眼角间距与眼宽比例居中"
+    ],
+    "nose.length": [
+      0.2,
+      "照片中鼻部纵向比例处于中间区间"
+    ],
+    "chin.height": [
+      0.25,
+      "照片中下巴纵向比例处于中间区间"
+    ],
+    "mouth.corner": [
+      0.5,
+      "本次照片中口角与唇中线接近水平"
+    ],
+    "mouth.lip": [
+      0.085,
+      "本次照片中唇部可见厚度处于中间区间"
+    ]
+  },
+  "cases": [
+    {
+      "id": "neutral",
+      "patch": {},
+      "requiredCardIds": [],
+      "frameworkIds": [
+        "MY25-FRAME-THREE-01"
+      ],
+      "excludedMetrics": [],
+      "target": {
+        "zh": {
+          "title": "均衡的面部比例",
+          "body": "这张照片的脸部长宽、眼睑开合和口部宽度都处于当前测量的中间区间。传统相书常将面部分成上、中、下三个区域来组织观察；这里没有足够理由归入某一种图谱形态。若想借这一整体意象回顾生活，可以从自己真正记得的一次取舍开始：什么值得保留，下一步又想改变什么？"
+        },
+        "en": {
+          "title": "A balanced arrangement",
+          "body": "The face, eye opening and mouth width fall within the middle ranges of this photo study. Traditional face-reading organizes the face into three sections, but there is no sufficient overlap here with a particular illustrated type. As an optional reflection on the whole rather than its parts, recall a choice you actually made: what would you keep, and what would you change next?"
+        }
+      }
+    },
+    {
+      "id": "narrow-eye-wide-mouth",
+      "patch": {
+        "eyes.openness": [
+          0.18,
+          "当前眼部开合比例偏小"
+        ],
+        "mouth.width": [
+          0.55,
+          "口部横向比例相对偏大"
+        ]
+      },
+      "requiredCardIds": [
+        "MY25-EYE-01",
+        "MY25-MOUTH-01"
+      ],
+      "frameworkIds": [],
+      "excludedMetrics": [],
+      "target": {
+        "zh": {
+          "title": "观察与表达",
+          "body": "照片中的眼睑开合较小，口部横向比例较宽。古籍分别用细长眼形与宽阔口形描述这两处，并不把它们合为一个完整相型。可以把两种意象并读为观察与表达的主题：回想自己真正经历过的一次重要谈话，倾听和开口哪个环节更有帮助？下一次试着先听完整，再说出最重要的一点。"
+        },
+        "en": {
+          "title": "Observation and expression",
+          "body": "The eyelid openings are relatively narrow in this photograph, while the mouth is relatively wide. Historical texts describe slender eye forms and broad mouths separately; they do not establish a combined type here. Read together as imagery, they offer a theme of observation and expression. Recall a conversation you genuinely remember: did listening or speaking help more? Next time, try listening fully before stating your main point."
+        }
+      }
+    },
+    {
+      "id": "open-eye-wide-jaw",
+      "patch": {
+        "eyes.openness": [
+          0.37,
+          "当前眼部开合比例偏大"
+        ],
+        "jaw.width": [
+          0.84,
+          "下颌相对颧部偏宽"
+        ]
+      },
+      "requiredCardIds": [
+        "MY25-EYE-OX-01",
+        "MY25-CHIN-WIDE-01"
+      ],
+      "frameworkIds": [],
+      "excludedMetrics": [],
+      "target": {
+        "zh": {
+          "title": "开放与根基",
+          "body": "眼部开合较大、下颌横向跨度较宽，是这张照片的两个明显比例。传统图谱借牛眼表现眼形，又以大地比喻颏部；眼球形态和下巴方正程度仍不能确认。将开阔与根基作为两种文化意象，可以回顾一次尝试新事物的经历：哪些真实支持让你愿意迈出第一步？下一次尝试时，先确定一个可靠的支点。"
+        },
+        "en": {
+          "title": "Openness and foundations",
+          "body": "Relatively open eyelids and a broad lower face stand out in this photo. The traditional eye chart uses ox imagery, while another passage likens the chin to Earth; pupil shape and chin squareness remain unestablished. As symbolic images, openness and foundations invite you to recall a real new experience. What support made it easier to begin? Identify one dependable resource for your next attempt."
+        }
+      }
+    },
+    {
+      "id": "broad-face-long-nose",
+      "patch": {
+        "face.aspect": [
+          1.19,
+          "面部轮廓在画面中相对偏宽"
+        ],
+        "nose.length": [
+          0.29,
+          "照片中鼻部纵向比例相对偏长"
+        ]
+      },
+      "requiredCardIds": [
+        "MY25-FACE-ROUND-01",
+        "MY25-NOSE-LONG-01"
+      ],
+      "frameworkIds": [],
+      "excludedMetrics": [],
+      "target": {
+        "zh": {
+          "title": "整体与长远",
+          "body": "照片里脸部比例较宽，鼻部纵向比例较长。传统相书描写圆润面形，并在鼻部诗句中寄托长寿愿望；前者还包含未测量的光泽条件，后者是历史信念而非寿命信息。把圆润与长远当作象征，可以思考自己曾经如何在不同责任之间取舍。接下来选一个长期目标，写下现在就能采取的一步。"
+        },
+        "en": {
+          "title": "The whole and the long view",
+          "body": "This photo shows a relatively broad face and a longer nasal projection in the image. The classic describes rounded facial forms and expresses a traditional wish for longevity in a nasal verse; luster is not measured, and the verse offers no lifespan information. As metaphors of wholeness and the long view, consider an actual trade-off between commitments, then choose a small concrete step toward a longer-term goal."
+        }
+      }
+    },
+    {
+      "id": "wide-full-mouth",
+      "patch": {
+        "mouth.width": [
+          0.55,
+          "口部横向比例相对偏大"
+        ],
+        "mouth.lip": [
+          0.15,
+          "本次照片中唇部可见厚度相对偏丰"
+        ]
+      },
+      "requiredCardIds": [
+        "MY25-MOUTH-OX-01"
+      ],
+      "frameworkIds": [],
+      "excludedMetrics": [],
+      "target": {
+        "zh": {
+          "title": "富足的意象",
+          "body": "照片里的口宽和可见唇厚都较大。传统牛口图将这类整体口形与衣食丰足的愿望相联系，但两项比例并不足以确认完整图式，更不能说明财富。可以把丰足理解成一种文化愿望：回顾一段自己感到生活充实的真实时期，哪些条件最重要？选一项现在可以维护的日常资源。"
+        },
+        "en": {
+          "title": "The image of abundance",
+          "body": "Both mouth width and visible lip thickness are relatively large in this photo. The historical ox-mouth illustration associates its whole form with a wish for ample livelihood, but two ratios cannot establish that form or anyone's wealth. Treat abundance as a cultural aspiration: recall a period when daily life truly felt well supported. Which conditions mattered, and which one could you protect now?"
+        }
+      }
+    },
+    {
+      "id": "small-thin-mouth",
+      "patch": {
+        "mouth.width": [
+          0.32,
+          "口部横向比例相对偏小"
+        ],
+        "mouth.lip": [
+          0.03,
+          "本次照片中唇部可见厚度相对偏薄"
+        ]
+      },
+      "requiredCardIds": [
+        "MY25-MOUTH-SMALL-01",
+        "MY25-LIP-THIN-01"
+      ],
+      "frameworkIds": [],
+      "excludedMetrics": [],
+      "target": {
+        "zh": {
+          "title": "形态与审美",
+          "body": "照片显示较小的口部横向比例和较薄的可见唇部。古籍分别以小口图谱与唇厚薄术语组织形态，其中也含时代性的审美偏好；它们并不是评价个人价值的尺度。回顾自己真实接触过的一种审美观念，哪些让你觉得有用，哪些需要重新理解？下一步选择一种不依赖外貌的自我表达方式。"
+        },
+        "en": {
+          "title": "Form and aesthetics",
+          "body": "The mouth is relatively narrow and visible lips relatively thin in this image. Historical mouth diagrams and lip-thickness descriptions distinguish these forms and reflect period-specific aesthetic preferences; neither is a measure of personal worth. Recall an aesthetic expectation you have actually encountered. Which part is useful, and which deserves reconsideration? Choose a form of self-expression that does not depend on appearance."
+        }
+      }
+    },
+    {
+      "id": "raised-corners",
+      "patch": {
+        "mouth.corner": [
+          0.62,
+          "本次照片中双侧口角相对上扬"
+        ]
+      },
+      "requiredCardIds": [
+        "MY25-MOUTH-ARC-01"
+      ],
+      "frameworkIds": [],
+      "excludedMetrics": [],
+      "target": {
+        "zh": {
+          "title": "月弧与相逢",
+          "body": "这张照片中的口角相对上扬。传统相口图使用上弯的月弧意象描写一种口形，但表情会改变口角，不能据此确定固定相型。以弧线为文化联想，回顾一次自己记得的初次见面：哪些具体言行让交流更自在？下次相遇，不妨从一个真诚的问题开始。"
+        },
+        "en": {
+          "title": "A crescent and an encounter",
+          "body": "The corners of the mouth appear raised in this photograph. A traditional illustration uses a crescent shape, but expression can alter the corners, so a fixed type is not established. Taking the crescent as a cultural image, recall a first meeting you remember: which actual words or actions made the exchange easier? Begin your next encounter with a genuine question."
+        }
+      }
+    },
+    {
+      "id": "downturned-wide-mouth",
+      "patch": {
+        "mouth.width": [
+          0.55,
+          "口部横向比例相对偏大"
+        ],
+        "mouth.corner": [
+          0.4,
+          "本次照片中双侧口角相对向下"
+        ]
+      },
+      "requiredCardIds": [
+        "MY25-MOUTH-CATFISH-01"
+      ],
+      "frameworkIds": [],
+      "excludedMetrics": [],
+      "target": {
+        "zh": {
+          "title": "轮廓与第一印象",
+          "body": "口部较宽、口角较低，是这张照片的两项局部特征。古代图谱用鱼形命名相似的口部轮廓，同时附有时代性的贫富评价；这种评价不适用于当事人。把它作为区分形态和真实经历的提醒：回忆一次自己因了解更多事实而改变第一印象的经历。下一次认识别人时，多了解一件具体事实。"
+        },
+        "en": {
+          "title": "Contour and first impressions",
+          "body": "A broad mouth and lowered corners are two visible features in this image. An old illustrated category uses fish imagery for a related contour and includes period-specific judgments about fortune; those judgments do not apply to the person pictured. Let the contrast between form and experience prompt a real recollection: when did further information change a first impression? Next time, learn one concrete fact before forming a view."
+        }
+      }
+    },
+    {
+      "id": "three-regions",
+      "patch": {
+        "face.aspect": [
+          1.19,
+          "面部轮廓在画面中相对偏宽"
+        ],
+        "nose.length": [
+          0.29,
+          "照片中鼻部纵向比例相对偏长"
+        ],
+        "jaw.width": [
+          0.84,
+          "下颌相对颧部偏宽"
+        ]
+      },
+      "requiredCardIds": [
+        "MY25-FACE-ROUND-01",
+        "MY25-NOSE-LONG-01",
+        "MY25-CHIN-WIDE-01"
+      ],
+      "frameworkIds": [],
+      "excludedMetrics": [],
+      "target": {
+        "zh": {
+          "title": "从整体到根基",
+          "body": "面部相对宽、鼻部纵向比例较长、下部脸宽较大。传统文本分别描写圆面、长鼻与方阔颏部，并以地作为颏部意象；这些是独立的形态对照，不是一个已确认的组合相型。将整体、长远与根基作为三个象征，回顾一次实际的长期选择：它如何影响生活中的其他责任？选定一个既能维持日常稳定又能向目标前进的小步骤。"
+        },
+        "en": {
+          "title": "From the whole to the foundation",
+          "body": "This image has relatively broad facial proportions, a longer nasal proportion and a wide lower face. Traditional passages describe rounded faces, long noses and broad chins separately, with Earth imagery for the chin. These are independent visual parallels, not a confirmed combined type. Taking the whole, the long view and the foundation as symbolic themes, recall a real long-term choice and its effect on other commitments. Choose one next step that supports both stability and progress."
+        }
+      }
+    },
+    {
+      "id": "uncertain",
+      "patch": {
+        "eyes.openness": [
+          0.213,
+          "眼部开合比例接近实验分类边界，暂不判定偏小、居中或偏大",
+          "borderline"
+        ],
+        "mouth.lip": [
+          0.15,
+          "照片中嘴唇有明显张开，暂不判断唇部厚薄",
+          "unavailable"
+        ],
+        "nose.width": [
+          0.31,
+          "鼻翼横向比例处于中间区间",
+          "unavailable"
+        ]
+      },
+      "requiredCardIds": [],
+      "frameworkIds": [
+        "MY25-FRAME-THREE-01"
+      ],
+      "excludedMetrics": [
+        "eyes.openness",
+        "mouth.lip",
+        "nose.width"
+      ],
+      "target": {
+        "zh": {
+          "title": "保留不确定性",
+          "body": "本次照片仍可描述整体脸型等清晰比例，但眼部开合接近分类边界、唇部厚度及鼻宽暂不作判断。传统三段观察可作为整体结构的文化背景，并不意味着必须将照片归入某一相型。无需勉强寻找对应判词；可以选择一件实际经历作为反思起点，或在自然表情和均匀光线下重新拍摄。"
+        },
+        "en": {
+          "title": "Leaving uncertainty open",
+          "body": "Some visible proportions remain available, but eye opening is near a classification boundary and lip thickness and nose width are left undecided. The traditional three-section framework offers cultural context without requiring a particular face type. There is no need to force an interpretation: choose a real experience as a reflection prompt, or take another photo in even light with a relaxed expression."
+        }
+      }
+    }
+  ]
+}

@@ -19,6 +19,14 @@ jobs:
         run: npm run build
       - name: Geometry unit tests (not real camera acceptance)
         run: npm test
+      - name: Generate report acceptance comparison (not independent approval)
+        run: npm run report:review
+      - name: Preserve actual versus target reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: faceface-report-review
+          path: report-review-output/
+          if-no-files-found: error
       - name: Preserve production bundle and dependency lock for inspection
         uses: actions/upload-artifact@v4
         with:

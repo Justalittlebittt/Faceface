@@ -10,6 +10,8 @@ on:
       - "index.html"
       - "package.json"
       - "tsconfig.json"
+      - "product/**"
+      - "scripts/report-acceptance.mjs"
   workflow_dispatch:
 
 permissions:
@@ -39,6 +41,11 @@ jobs:
           npm test
           npx tsc --noEmit
           npx vite build --base="./"
+      - name: Enforce report approval before allowing indexed release
+        run: |
+          if ! grep -q 'name="robots" content="noindex,nofollow,noarchive"' dist/index.html; then
+            npm run report:gate
+          fi
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
         with:

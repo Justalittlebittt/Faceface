@@ -1,13 +1,6 @@
 # Faceface execution protocol
-
-- Start each new session with ACTIVE_HANDOFF.md only (plus this file). Read targeted code or evidence only as required by the current task. Do not routinely load README, full STATUS, historical chats, OCR corpora, or old test logs.
-- Goal: ship a free international mobile-first traditional face-reading cultural experience with manual camera capture, observable morphology, concise default and detailed source-linked reports. Traditional interpretations are cultural narratives, not factual deductions about a person's character, past or future.
-- Preserve approved camera interaction and privacy constraints. No upload or retention of facial data by default. Do not fabricate sources, verification or personal predictions.
-- On “continue”, choose the highest-value unblocked task against the goal. Avoid repeated extraction of known sources, redundant audits and unnecessary intermediate artifacts.
-- Execute coherent batches. Store detailed evidence in existing relevant files; update ACTIVE_HANDOFF.md in place after each substantive batch. Keep it under 60 lines and preferably under 1200 Chinese characters. Do not append a running history.
-- Chat output: result, evidence link, blocker if any, next task. Do not duplicate repository logs. Read historical decisions only when a concrete conflict arises.
-- If current evidence contradicts the handoff, verify the targeted source and correct the handoff. Preserve history in Git; never claim work or tests not performed.
-
-- Batch granularity: complete a usable knowledge/product/launch deliverable per batch; bundle fixes and tests. Do not end a turn solely for a source page correction or candidate counting when implementation is unblocked.
-
-- If a problem appears, investigate, repair and validate within the current goal batch; continue unblocked implementation rather than stop for a user prompt. Stop only on completed goal, material authorization/resource limits, or major goal change.
+- Read product/REPORT_CONTRACT.md, ACTIVE_HANDOFF.md and this file at session start. The contract outranks the handoff for task choice. Do not recreate history.
+- Current phase REPORT_QUALITY: first produce actual vs target reports (npm run report:review). Choose the largest content gap in the actual output and implement a coherent batch; repair blockers inside that batch. Do not use source-count, test-count, or deployment as phase exit.
+- Do not move to launch or unrelated tooling while npm run report:gate is blocked, except a genuine blocker to report evaluation. Existing noindex test preview may update for acceptance. The target standard and independent/user approval cannot be self-approved or loosened by the developer. Preserve original evidence; no personal inference or invented source.
+- Keep existing approved UI/camera/privacy. Developer may freely choose implementation, not change product goal. User may authorize contract or fixtures changes; independent review must be a real separate reviewer or user, not this developer impersonating one.
+- Commit meaningful batches and overwrite ACTIVE_HANDOFF.md with actual result, evidence, blocker and next content gap. Report only verified outcomes. Stop for real limits or a completed batch, not every local issue.
