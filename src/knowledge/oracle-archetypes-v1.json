@@ -1,184 +1,328 @@
 {
-  "scope": "Fictional literary characters inspired by cultural motifs, not inferred human traits. Modern original writing, not ancient quotations.",
+  "scope": "Original fictional literary character narratives inspired by verified historical passages or explicitly labeled editorial extensions. A photo may select related cultural imagery, never establish a person's character, history, or fate. Source metadata documents historical beliefs and the limits of the comparison.",
   "profiles": [
     {
       "id": "MY25-EYE-01",
       "en": {
         "title": "The Lantern Keeper",
-        "past": "In the old tales, the keeper learned to wait while others rushed into darkness. Silence became a place to gather thoughts.",
-        "present": "The keeper's strength is patient attention; the shadow of that strength is hesitation. Even a careful mind cannot demand certainty of every road.",
-        "future": "Let the next chapter open with a single deliberate step. A lantern need not illuminate the entire road."
+        "past": "I tell of a life in which careful observation gradually became a habit. Early misunderstandings taught this imagined character the difference between what is seen and what is known.",
+        "present": "This character is thoughtful and deliberate, slow to accept the first explanation of an event. In unfamiliar situations, they prefer to gather information before speaking. Their strength is discernment; their difficulty is deciding when enough is known to act.",
+        "future": "When an uncertain choice becomes clear enough, the story can turn from observation to action. The outcome depends on what the character chooses, not on a fixed fate."
       },
       "zh": {
         "title": "守灯人",
-        "past": "旧日的故事里，守灯人在众人匆匆走入夜色时选择等待。沉默成为整理思绪的地方。",
-        "present": "耐心与审慎是守灯人的长处，迟疑则是它的影子。再缜密的心，也无法要求每条路都毫无未知。",
-        "future": "下一卷故事，不妨始于一次从容的行动。灯火无需照亮整条道路。"
+        "past": "我讲述这样一段往事：故事中的人曾因误解而学会观察，渐渐懂得眼前所见与事情真相并不相同。",
+        "present": "此人心思审慎，遇到陌生的事情，习惯先观察再作判断。他不急于接受第一个解释，善于留意细节；但有时想得太多，在已有足够把握时仍会迟疑。",
+        "future": "当故事来到需要抉择的时刻，若他能把判断化为行动，审慎便有了施展之处。之后的道路仍取决于他的选择。"
+      },
+      "basis": {
+        "sourceCardId": "MY25-EYE-01",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "pdfPageZeroBased": 27,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "shapePhrase": "或細長",
+        "sourceContext": "五官总论称眼为监察官；细长是其中局部形态，未说细长者性格审慎。",
+        "derivation": "监察的职能→观察与判断→审慎；迟疑是文学人物的内在矛盾。",
+        "tier": "image_extension",
+        "review": "scan_context_read_2026-12-09",
+        "scope": "Historical textual or modern literary theme only; not a validated personality inference, full morphology match, or personal prediction."
       }
     },
     {
       "id": "MY25-EYE-OX-01",
       "en": {
         "title": "The Seeker",
-        "past": "The seeker of the old tales followed unfamiliar paths, learning that every new horizon offered another way to see the world.",
-        "present": "Curiosity and openness are the seeker's gifts. Yet a longing for many horizons can scatter attention.",
-        "future": "Choose a horizon worth following. Let wonder guide the first step, and patience guide those that follow."
+        "past": "In this tale, unfamiliar sights drew the character away from familiar paths. New encounters gradually widened the range of questions they asked.",
+        "present": "The character is curious, receptive to new ideas and quick to notice possibilities. Novelty is attractive, but an abundance of possibilities can make sustained attention difficult.",
+        "future": "A later chapter might find curiosity becoming expertise, if an interest is pursued long enough to deepen it."
       },
       "zh": {
         "title": "寻光者",
-        "past": "古老故事中的寻光者踏过陌生的道路，发现每一道新的地平线，都意味着看待世界的另一种方式。",
-        "present": "好奇与开放是寻光者的天赋，却也可能因太多向往而分散心力。",
-        "future": "择一处值得追寻的远方。让好奇引领第一步，让耐心陪伴余下的路。"
+        "past": "故事中的人曾被陌生事物吸引，在一次次探索中渐渐形成自己的见解。",
+        "present": "此人好奇心强，愿意接触新的想法，也容易发现别人尚未留意的可能性。新鲜感能激发他的热情；若同时追逐太多方向，专注便成为考验。",
+        "future": "未来的故事中，若一份兴趣得以长久积累，好奇便可能逐渐沉淀为见识。"
+      },
+      "basis": {
+        "sourceCardId": "MY25-EYE-OX-01",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "pdfPageZeroBased": 66,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "shapePhrase": "牛眼·眼大睛圓",
+        "sourceContext": "牛眼图述眼大睛圆，原页另有远近辨识和吉祥断语；邻栏虎眼的性刚沉重不可移用。",
+        "derivation": "眼与视野的取象→探索与观察；并非古籍直述开放性。",
+        "tier": "image_extension",
+        "review": "scan_context_read_2026-12-09",
+        "scope": "Historical textual or modern literary theme only; not a validated personality inference, full morphology match, or personal prediction."
       }
     },
     {
       "id": "MY25-MOUTH-01",
       "en": {
         "title": "The Herald",
-        "past": "In the herald's tale, words were bridges between people, sometimes misunderstood and sometimes remembered for years.",
-        "present": "The herald prizes clarity and connection. The gift of expression is strongest when paired with the ability to listen.",
-        "future": "Speak what matters without haste. Let understanding, rather than the last word, be the aim of the next encounter."
+        "past": "I recall a fictional life shaped by conversations: some words opened doors, while others revealed how easily intentions can be misunderstood.",
+        "present": "This character communicates readily and values clear answers. They enjoy exchanging ideas and making their position understood. Directness is a strength, though impatience with indirect speech can create friction.",
+        "future": "In the chapters ahead, communication could become a bridge between differing viewpoints when expression is joined by attention to others."
       },
       "zh": {
         "title": "传声者",
-        "past": "传声者的故事里，言语曾是人与人之间的桥梁，有时引来误解，有时被记住多年。",
-        "present": "传声者珍视清晰与联结。表达的力量，在懂得倾听时最为完整。",
-        "future": "不必急于说尽所有话。愿下一次相逢以理解为终点，而非争得最后一句。"
+        "past": "这段往事由许多交谈串起。有些话让人与人走近，有些误解则使故事中的人懂得表达并不总能传达本意。",
+        "present": "此人重视清楚地表达自己的看法，愿意交流，不喜欢事情长久含糊不清。直率使人容易理解他的立场；面对迂回的表达，他也可能失去耐心。",
+        "future": "若表达与倾听在后来的故事中相互成全，不同立场便可能找到共同之处。"
+      },
+      "basis": {
+        "sourceCardId": "MY25-MOUTH-01",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "pdfPageZeroBased": 27,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "shapePhrase": "口須方大",
+        "sourceContext": "五官总论将口称作出纳官，方大为完整形态要求之一；并无直接人格结论。",
+        "derivation": "出纳与言语→表达、沟通；直率与倾听的张力。",
+        "tier": "image_extension",
+        "review": "scan_context_read_2026-12-09",
+        "scope": "Historical textual or modern literary theme only; not a validated personality inference, full morphology match, or personal prediction."
       }
     },
     {
       "id": "MY25-MOUTH-ARC-01",
       "en": {
         "title": "The Crescent",
-        "past": "In the crescent's tale, a small gesture often marked the beginning of a new acquaintance.",
-        "present": "The crescent symbolizes warmth and tact, with the challenge of staying sincere rather than pleasing everyone.",
-        "future": "Let the next encounter begin with genuine interest, not a performance."
+        "past": "In this imagined history, words and stories became a way to give shape to experiences that were difficult to explain.",
+        "present": "This character delights in language and finding an apt expression for an idea. They value grace as well as clarity, and may spend too long refining a thought before sharing it.",
+        "future": "A later chapter could give those cultivated interests a more substantial form through writing, learning or another creative practice."
       },
       "zh": {
         "title": "弦月使者",
-        "past": "弦月的故事中，一个微小的善意，常成为新相逢的开端。",
-        "present": "弦月象征温和与分寸，而它的考验在于保持真诚，而非讨好所有人。",
-        "future": "愿下一次相逢始于真正的关心，而不是刻意的表现。"
+        "past": "故事中的人曾借文字和叙述整理难以言明的经历，也渐渐体会到语言能够呈现不同的世界。",
+        "present": "此人对表达与文字之美有浓厚兴趣，善于寻找恰当的说法，既追求清楚，也在意分寸。反复琢磨能令作品精细，却也可能让他迟迟不愿完成。",
+        "future": "若这种兴趣在日后的故事中获得持续实践，所学与所思便可能逐渐化为作品。"
+      },
+      "basis": {
+        "sourceCardId": "MY25-MOUTH-ARC-01",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "pdfPageZeroBased": 86,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "shapePhrase": "仰月口",
+        "sourceContext": "仰月口图含满腹文章与声价美的文才意象；完整图式另有齿、唇色等条件，口角趋势不足以认定相型。",
+        "derivation": "以原文文才意象为主，补充创作兴趣与表达的分寸；不再以微笑推断亲和。",
+        "tier": "direct_literary_theme",
+        "review": "scan_context_read_2026-12-09",
+        "scope": "Historical textual or modern literary theme only; not a validated personality inference, full morphology match, or personal prediction."
       }
     },
     {
       "id": "MY25-MOUTH-OX-01",
       "en": {
         "title": "The Hearth Keeper",
-        "past": "In the hearth keeper's tale, abundance meant a place of shelter, shared food and a fire kept alive through winter.",
-        "present": "The keeper values security and generosity; the challenge is to distinguish enough from the endless pursuit of more.",
-        "future": "Tend what sustains life before seeking new treasures. A well-kept hearth is its own kind of wealth."
+        "past": "In this story, obstacles often called for a different approach. The character learned to make use of what was available instead of relying on a single method.",
+        "present": "This character is resourceful and adaptable. When one approach fails, they look for another and enjoy finding practical solutions. The same quickness can tempt them to switch methods before a slower approach has had time to work.",
+        "future": "A future chapter may bring greater skill when ingenuity is paired with sustained effort. The story makes no promise of wealth or rank."
       },
       "zh": {
         "title": "守炉人",
-        "past": "守炉人的故事里，丰足意味着遮风避雨的屋檐、分享的食物和熬过寒冬的炉火。",
-        "present": "守炉人珍视安稳与慷慨；它的考验是分清何为足够，何为无尽的追逐。",
-        "future": "先照料支撑生活的一切，再寻找新的珍宝。长明的炉火，本身便是一种丰足。"
+        "past": "这段往事中，难题屡屡要求换一种办法。故事中的人学会从已有条件寻找出路，而不是只依赖一种方法。",
+        "present": "此人心思灵巧，遇事善于变通。一条路走不通时，他愿意尝试另一种办法，也乐于找到更省力的解决方式。但灵活有时会使他过早改变方向，难以等待一个方法慢慢见效。",
+        "future": "若后来能把机巧与持续的积累结合，这份本领便可能日渐成熟。"
+      },
+      "basis": {
+        "sourceCardId": "MY25-MOUTH-OX-01",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "pdfPageZeroBased": 87,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "shapePhrase": "牛口·雙唇厚且豐",
+        "sourceContext": "牛口图同栏明确有心靈巧之语，另含衣禄、寿数吉祥说法；完整古籍相型不等于口宽加唇厚。",
+        "derivation": "心灵巧→思路灵活、善于应变；把机巧与长期积累的矛盾作为文学补充，不预测财富寿命。",
+        "tier": "direct_character_theme",
+        "review": "scan_context_read_2026-12-09",
+        "scope": "Historical textual or modern literary theme only; not a validated personality inference, full morphology match, or personal prediction."
       }
     },
     {
       "id": "MY25-FACE-ROUND-01",
       "en": {
         "title": "The Weaver",
-        "past": "In the weaver's tale, conflicting paths met in one cloth; not every thread could be kept.",
-        "present": "The weaver represents flexibility and harmony. A wish to preserve everything can also make choices difficult.",
-        "future": "Choose which thread deserves your care. Let the rest find its own place."
+        "past": "In the imagined past, the character encountered moments when remaining silent was easier than taking a stand. Such moments became turning points in the tale.",
+        "present": "This character values courage and responsibility, and is drawn to challenges that demand initiative. A wish to carry a burden alone can also make it difficult to accept help.",
+        "future": "A future chapter might explore the difference between taking responsibility and carrying every burden alone; courage can be shared."
       },
       "zh": {
         "title": "织衡者",
-        "past": "织衡者的故事里，不同道路汇成一匹织物，却不是每根丝线都能留下。",
-        "present": "织衡者象征圆融与变通；想保全一切的愿望，也可能令选择变得艰难。",
-        "future": "择一根值得守护的丝线，其余的，让它们各得其所。"
+        "past": "在这段虚构往事中，故事曾来到一些必须作出选择的时刻。沉默固然容易，站出来却要承担后果。",
+        "present": "此人看重勇气与担当，面对困难愿意主动寻求出路，也愿意为自己的决定承担责任。若过于习惯独自承担，接受他人的帮助反而会成为难事。",
+        "future": "后来的篇章或许会探寻担当与独自负重的区别。勇气也可以在彼此扶持中延续。"
+      },
+      "basis": {
+        "sourceCardId": "MY25-FACE-ROUND-01",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "pdfPageZeroBased": 52,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "shapePhrase": "面圓光澤",
+        "sourceContext": "面圓光澤逞英豪见于论面标题前的诗句（邻接额部论述）；不可截取面宽作为完整条件。",
+        "derivation": "保留英豪文学意象，取勇气与担当；原文不是现代性格量表。",
+        "tier": "direct_literary_theme",
+        "review": "scan_context_read_2026-12-09",
+        "scope": "Historical textual or modern literary theme only; not a validated personality inference, full morphology match, or personal prediction."
       }
     },
     {
       "id": "MY25-NOSE-LONG-01",
       "en": {
         "title": "The Far-Walker",
-        "past": "In the far-walker's tale, the meaning of earlier choices appeared only after many seasons.",
-        "present": "The far-walker represents patience and purpose; the danger is overlooking the present while looking toward a distant horizon.",
-        "future": "A distant destination is reached through ordinary steps. Let today's step serve what matters tomorrow."
+        "past": "In this tale, an early ambition survived changes of circumstance. Its meaning was gradually reshaped through years of experience.",
+        "present": "This character thinks in terms of long horizons. They value lasting progress over quick excitement and can persist through ordinary setbacks. Focusing too much on distant aims can make the present feel like mere preparation.",
+        "future": "A later chapter could see enduring projects take shape through repeated ordinary effort, while leaving room for the life being lived along the way."
       },
       "zh": {
         "title": "远行者",
-        "past": "远行者的故事里，昔日选择的意义，直到许多个季节以后才逐渐显现。",
-        "present": "远行者象征耐心与目标感；它的考验，是望向远方时不要忽略脚下。",
-        "future": "遥远的终点由平凡的步伐抵达。让今日的一步，服务于真正重要的明日。"
+        "past": "故事里的早期愿望经历了许多变化，在漫长的积累中逐渐拥有不同的意义。",
+        "present": "此人习惯从长远考虑事情，看重持续的进步而非一时的兴奋，也愿意为目标付出耐心。若过于专注远方，他有时会把眼下的生活仅仅视为准备。",
+        "future": "后来的篇章可以由一次次平凡努力写成。长久的计划与当下的生活，也有并行的可能。"
+      },
+      "basis": {
+        "sourceCardId": "MY25-NOSE-LONG-01",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "pdfPageZeroBased": 76,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "shapePhrase": "鼻長有壽",
+        "sourceContext": "相鼻诗的鼻長有壽是旧时寿数观念，非耐心或目标感的直接性格论述。",
+        "derivation": "长久的文学意象→长期视角与持久投入；绝不推断健康、寿命。",
+        "tier": "image_extension",
+        "review": "scan_context_read_2026-12-09",
+        "scope": "Historical textual or modern literary theme only; not a validated personality inference, full morphology match, or personal prediction."
       }
     },
     {
       "id": "MY25-CHIN-WIDE-01",
       "en": {
         "title": "The Earth Keeper",
-        "past": "In the earth keeper's tale, seasons changed, but a dependable foundation remained a place to return.",
-        "present": "The keeper represents steadiness and commitment. Stability can become rigidity when change is needed.",
-        "future": "Keep a firm foundation, yet leave a door open for change."
+        "past": "I tell of a character who learned, through repeated changes of circumstance, to value dependable commitments. What endured became a foundation for later choices.",
+        "present": "This character is steady and rarely rushes a decision. They prefer to understand a situation before acting, and are reluctant to abandon an established direction merely because others disagree. Persistence is a strength; unexpected changes can take longer for them to accept.",
+        "future": "The next chapter may test whether a reliable foundation can accommodate change. When circumstances evolve, steadiness can coexist with a different course."
       },
       "zh": {
         "title": "守土者",
-        "past": "守土者的故事里，四季流转，而可靠的根基始终是一处归途。",
-        "present": "守土者象征稳重与坚持；当改变已成必要，安稳也可能化为固执。",
-        "future": "守住根基，也为改变留下一扇门。"
+        "past": "我讲述这样一段往事：故事中的人经历过环境的变化，逐渐看重可靠的承诺。那些经得起时间的事，成为后来选择的根基。",
+        "present": "此人性情沉稳，遇事不轻易慌乱，习惯在看清局势之后作出决定。认定一个方向，便很少仅因外界的声音而改变。坚持是他的长处；面对突如其来的变化，他也往往需要更多时间才能接受。",
+        "future": "下一篇章或将迎来新的变化。稳固的根基并不排斥新的方向，故事仍有重新安排的余地。"
+      },
+      "basis": {
+        "sourceCardId": "MY25-CHIN-WIDE-01",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "pdfPageZeroBased": 34,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "shapePhrase": "頦為地，欲方而闊",
+        "sourceContext": "三才三停将颏比为地、欲方而阔，原文另有有地者富；没有明确说稳重不急躁。现有下颌宽度不能判断厚度或方正。",
+        "derivation": "大地→根基、承载、稳固→虚构人物的沉稳与坚持；保守为创作矛盾。",
+        "tier": "image_extension",
+        "review": "scan_context_read_2026-12-09",
+        "scope": "Historical textual or modern literary theme only; not a validated personality inference, full morphology match, or personal prediction."
       }
     },
     {
       "id": "MY25-MOUTH-CATFISH-01",
       "en": {
         "title": "The Veil Lifter",
-        "past": "In the veil lifter's tale, appearances often concealed a more complicated story.",
-        "present": "The archetype represents discernment: a willingness to question an impression without turning suspicion into a habit.",
-        "future": "Seek one more piece of truth before passing judgment."
+        "past": "In this fictional account, a first impression proved incomplete. The character discovered that appearances could conceal a much more complex story.",
+        "present": "The character in this story values careful interpretation and asks questions before drawing conclusions. They prefer explanations supported by evidence, though prolonged scrutiny can delay an answer.",
+        "future": "A future encounter could bring a new perspective when the character has an opportunity to examine evidence from more than one side."
       },
       "zh": {
         "title": "揭幕者",
-        "past": "揭幕者的故事里，表象之后往往还有更复杂的故事。",
-        "present": "揭幕者象征辨别与审视：愿意质疑第一印象，却不让怀疑成为习惯。",
-        "future": "在作出判断之前，再寻找一片真实。"
+        "past": "这段虚构往事中，最初的印象后来被更多事实改变。故事中的人由此认识到，表象之后也许还有更复杂的情节。",
+        "present": "这个人物重视辨别与理解，习惯在形成结论前追问原因。他看重有依据的解释，长久的审视有时也会推迟决定。",
+        "future": "往后的故事中，若有机会从不同角度理解同一件事，新的认识便可能逐渐形成。"
+      },
+      "basis": {
+        "sourceCardId": "MY25-MOUTH-CATFISH-01",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "pdfPageZeroBased": 89,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "shapePhrase": "鮎魚口闊角低尖",
+        "sourceContext": "鲇鱼口图所附贫贱与死亡断语属于历史偏见，不可沿用；本卡仅留形态图谱作为创作入口。",
+        "derivation": "口部图形的变化→表象与理解的文学主题，不将历史贬抑或怀疑性格赋给现实人。",
+        "tier": "image_extension",
+        "review": "scan_context_read_2026-12-09",
+        "scope": "Historical textual or modern literary theme only; not a validated personality inference, full morphology match, or personal prediction."
       }
     },
     {
       "id": "MY25-MOUTH-SMALL-01",
       "en": {
         "title": "The Quiet Scribe",
-        "past": "The quiet scribe's tale preserves a few carefully chosen words rather than a multitude of speeches.",
-        "present": "The scribe represents restraint and precision. Its tension is between protecting silence and expressing a necessary truth.",
-        "future": "Let an important word be spoken when its moment arrives."
+        "past": "In the imagined past, a few carefully chosen words mattered more than a long speech. The character came to appreciate the difference between silence and thoughtful expression.",
+        "present": "This character is reserved in conversation and prefers precise language to lengthy explanations. They may listen for a while before contributing. Restraint gives their words weight, but it can also leave important feelings unspoken.",
+        "future": "The next chapter could open through a conversation in which a previously unspoken thought finally finds its proper words."
       },
       "zh": {
         "title": "静默书吏",
-        "past": "静默书吏的故事里，留下的是几句慎重选择的话，而非无数喧嚣。",
-        "present": "书吏象征克制与专注。守护沉默与说出必要的真话，是它面对的两种力量。",
-        "future": "当重要的话语迎来它的时刻，便让它被说出。"
+        "past": "故事中的人曾发现，几句恰当的话比长篇诉说更有分量，也逐渐懂得沉默与慎重表达之间的区别。",
+        "present": "此人言语节制，偏好简明而准确的表达。交谈时常先听再开口，并不急于填满沉默。这份克制能让话语更有分量，却也可能使重要的感受迟迟没有说出。",
+        "future": "往后的篇章中，一次恰当的交谈可能让未曾说出的话找到合适的表达。"
+      },
+      "basis": {
+        "sourceCardId": "MY25-MOUTH-SMALL-01",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "pdfPageZeroBased": 89,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "shapePhrase": "鯽魚口小",
+        "sourceContext": "鲫鱼口图描述口小并附旧式贫困断语；原文没有可用的克制性格结论。",
+        "derivation": "口作为言语意象，小与少→节制表达的文学主题；不转译古籍贫困贬抑。",
+        "tier": "image_extension",
+        "review": "scan_context_read_2026-12-09",
+        "scope": "Historical textual or modern literary theme only; not a validated personality inference, full morphology match, or personal prediction."
       }
     },
     {
       "id": "MY25-LIP-THIN-01",
       "en": {
         "title": "The Clear Mirror",
-        "past": "The clear mirror's tale asks which inherited standards deserve to remain.",
-        "present": "The mirror represents independence of judgment and simplicity; a clear standard need not become a harsh one.",
-        "future": "Keep the values that withstand reflection, and let outdated expectations fade."
+        "past": "In this imagined tale, the meaning of a promise became clear only through the actions that followed it.",
+        "present": "This fictional character values precision in language and examines the meaning of a commitment. They prefer specific agreements over vague assurances. Their challenge is balancing exactness with room for nuance.",
+        "future": "A later chapter might explore how words become trustworthy when agreements and actions remain consistent."
       },
       "zh": {
         "title": "明镜",
-        "past": "明镜的故事追问，那些沿袭而来的标准，究竟哪些值得留下。",
-        "present": "明镜象征独立判断与简明。清晰的标准，不必成为苛刻的标准。",
-        "future": "留下经得起反思的价值，让过时的期待渐渐消散。"
+        "past": "这段虚构往事围绕一项承诺展开：承诺的意义，最终要由其后的行动来呈现。",
+        "present": "这个人物注重措辞的准确性，看重承诺背后的具体含义，相比含糊保证，更喜欢明确的约定。追求明确的同时，也需要理解有些事情存在细微的差别。",
+        "future": "后来的故事或会继续探索言语与行动的关系，在两者相互印证时，信任才有积累的空间。"
+      },
+      "basis": {
+        "sourceCardId": "MY25-LIP-THIN-01",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "pdfPageZeroBased": 90,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "shapePhrase": "欲厚而不欲薄",
+        "sourceContext": "相唇篇有上下俱薄者妄语之贬抑断语；不是可信的人格判断。上下两唇各自厚薄亦非当前合计比例可确认。",
+        "derivation": "唇为言语之门→语言、承诺与事实主题；不把不诚实等贬抑归给任何照片或角色类别。",
+        "tier": "image_extension",
+        "review": "scan_context_read_2026-12-09",
+        "scope": "Historical textual or modern literary theme only; not a validated personality inference, full morphology match, or personal prediction."
       }
     },
     {
       "id": "MY25-LIP-THICK-01",
       "en": {
         "title": "The Cup Bearer",
-        "past": "In the cup bearer's tale, ideas of beauty changed with the seasons.",
-        "present": "The cup represents appreciation and receptiveness; delight need not depend on the approval of others.",
-        "future": "Find a source of delight that can remain meaningful when fashions change."
+        "past": "In this story, an agreement kept through difficult circumstances became the basis of a lasting friendship. The character learned the weight of a promise.",
+        "present": "This fictional character takes commitments seriously and values consistency between words and actions. They prefer dependable relationships to empty assurances. At times, loyalty to a promise may lead them to take on more than they can reasonably carry.",
+        "future": "A later chapter may explore how trust grows through mutual responsibility rather than obligations borne by one person alone."
       },
       "zh": {
         "title": "执杯者",
-        "past": "执杯者的故事里，关于美的观念随季节不断变化。",
-        "present": "杯盏象征欣赏与接纳。愉悦不必依赖他人的认可。",
-        "future": "寻找一种即使风尚更迭、仍能令生活有意义的喜悦。"
+        "past": "故事中的人曾在困难中守住一项约定，那份约定成为一段关系的根基。由此，故事展开了关于承诺分量的主题。",
+        "present": "此人重视承诺，珍视言行一致，比起轻易许下的保证，更看重能够兑现的约定。有时也可能因过于看重承诺，承担超过自己能力的责任。",
+        "future": "往后的篇章或将探索双方共同承担责任的关系。信任不必只由一方的付出来维系。"
+      },
+      "basis": {
+        "sourceCardId": "MY25-LIP-THICK-01",
+        "edition": "1925年文明书局秦慎安校勘本",
+        "pdfPageZeroBased": 90,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+        "shapePhrase": "欲厚而不欲薄",
+        "sourceContext": "相唇篇明确有上下俱厚者忠信之人，另述上下两相称者言语正直；合计唇厚不能确认上下俱厚或相称。",
+        "derivation": "忠信→重承诺、言行一致；承担过多为现代文学补充；不判断照片持有者的诚信。",
+        "tier": "direct_character_theme",
+        "review": "scan_context_read_2026-12-09",
+        "scope": "Historical textual or modern literary theme only; not a validated personality inference, full morphology match, or personal prediction."
       }
     },
     {
