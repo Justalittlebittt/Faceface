@@ -55,7 +55,23 @@
     95,
     96,
     97,
-    98
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
   ],
   "unreviewed_pages_zero_based": [
     0,
@@ -107,22 +123,6 @@
     51,
     52,
     53,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107,
-    108,
-    109,
-    110,
-    111,
-    112,
-    113,
-    114,
     115,
     116,
     117,
@@ -169,7 +169,8 @@
     "同图多条短语不等于多个底色。仅供历史源文定位，未读页不能判定缺失。",
     "第63页承前段与第73页断句需后续复核；其余短句为扫描视觉转录，尚无独立校勘。",
     "既有牛眼卡遗漏卷二印刷17页牛眼多慈；既有牛口、厚唇两条品性出处得到复读。",
-    "第二批读取54–62、74–83、91–98；论眉、相目前后、相鼻、人中、舌齿及相耳。77、80、81、96、97、98等页未新增短摘录不等于无相关内容；仍需全面复核。原63/73页两条待校勘未解决。第二册115页已确认，未读。"
+    "第二批读取54–62、74–83、91–98；论眉、相目前后、相鼻、人中、舌齿及相耳。77、80、81、96、97、98等页未新增短摘录不等于无相关内容；仍需全面复核。原63/73页两条待校勘未解决。第二册115页已确认，未读。",
+    "第三批视觉读取第一册99–114号扫描页（从0编号）。99为卷二结束页，100–114为卷三论四肢、论手、论掌纹、论手背纹及手纹图。新增10条仅作历史品性语汇索引；其他页未新增短摘录不等于无相关内容。100页性鄙后字及全段条件仍待校勘；不作手纹或面貌到现实性格的映射。"
   ],
   "records": [
     {
@@ -1029,16 +1030,146 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=95",
       "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-067",
+      "pdf_index": 100,
+      "printed_page": 1,
+      "volume": "卷三",
+      "section": "論手",
+      "excerpt": "性慈而好施",
+      "literal_topic": "慈悲、乐施",
+      "context_note": "正文将慈与施舍并述；属于手部相法的历史陈述，未校勘完整条件。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=101",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-068",
+      "pdf_index": 100,
+      "printed_page": 1,
+      "volume": "卷三",
+      "section": "論手",
+      "excerpt": "性鄙",
+      "literal_topic": "古代贬抑性评价",
+      "context_note": "与前句相对，后续取字前一字待复核；仅记录历史语汇。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=101",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-069",
+      "pdf_index": 103,
+      "printed_page": 4,
+      "volume": "卷三",
+      "section": "論掌紋",
+      "excerpt": "性亂而災",
+      "literal_topic": "古代贬抑性评价",
+      "context_note": "正文将性乱和灾祸并述；不作为现实人格或灾祸判断。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=104",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-070",
+      "pdf_index": 104,
+      "printed_page": 5,
+      "volume": "卷三",
+      "section": "論掌紋（續）",
+      "excerpt": "兇逆而妨害",
+      "literal_topic": "古代贬抑性评价",
+      "context_note": "承前页掌纹正文，妨害与兇逆并述；仅文化史。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=105",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-071",
+      "pdf_index": 105,
+      "printed_page": 6,
+      "volume": "卷三",
+      "section": "拜相文",
+      "excerpt": "性情敦厚",
+      "literal_topic": "敦厚",
+      "context_note": "图下诗句同时讨论文章；不将掌纹当作性格证据。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=106",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-072",
+      "pdf_index": 108,
+      "printed_page": 9,
+      "volume": "卷三",
+      "section": "高扶紋",
+      "excerpt": "膽氣高強",
+      "literal_topic": "胆气",
+      "context_note": "图下诗句，胆气与其他赞语同现；不推导行为特点。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=109",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-073",
+      "pdf_index": 111,
+      "printed_page": 12,
+      "volume": "卷三",
+      "section": "福厚紋",
+      "excerpt": "憐貧好施多陰德",
+      "literal_topic": "怜贫、乐施、阴德",
+      "context_note": "图下诗句同时包含传统福祸内容；仅保留历史品性语汇。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=112",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-074",
+      "pdf_index": 113,
+      "printed_page": 14,
+      "volume": "卷三",
+      "section": "三才紋",
+      "excerpt": "無情",
+      "literal_topic": "古代贬抑性评价",
+      "context_note": "图下诗末句；传统条件尚未全段转录。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=114",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-075",
+      "pdf_index": 114,
+      "printed_page": 15,
+      "volume": "卷三",
+      "section": "陰德紋",
+      "excerpt": "常懷陰德",
+      "literal_topic": "阴德",
+      "context_note": "图下诗句，阴德与聪明并述，未归并主题。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=115",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-076",
+      "pdf_index": 114,
+      "printed_page": 15,
+      "volume": "卷三",
+      "section": "陰德紋",
+      "excerpt": "好善慈悲",
+      "literal_topic": "好善、慈悲",
+      "context_note": "图下诗末句与念经并述；保留宗教语境，非现实推断。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=115",
+      "use": "internal historical research only; no personal inference, no executable mapping"
     }
   ],
   "counts": {
-    "pages_read": 50,
-    "excerpt_records": 66,
+    "pages_read": 66,
+    "excerpt_records": 76,
     "context_pending": 2,
-    "remaining_in_this_pdf": 103,
-    "pending_new_candidates": 5,
+    "remaining_in_this_pdf": 87,
+    "pending_new_candidates": 6,
     "total_scanned_pages": 268,
-    "remaining_across_both_files": 218
+    "remaining_across_both_files": 202
   },
   "phase1_complete": false,
   "pending_transcription_candidates": [
@@ -1081,6 +1212,14 @@
       "candidate_reading": "好碌碌度",
       "reason": "图下句有好碌碌度，语义及字形未稳；暂不归类。",
       "status": "needs_reread"
+    },
+    {
+      "pdf_index": 100,
+      "printed_page": 1,
+      "section": "論手",
+      "candidate_reading": "性鄙而〔待核〕取",
+      "reason": "性鄙可辨，取字前一字待复核；不扩大摘录。",
+      "status": "needs_reread"
     }
   ],
   "source_inventory": {
@@ -1089,7 +1228,7 @@
         "file": 1,
         "pages": 153,
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf",
-        "read": 50
+        "read": 66
       },
       {
         "file": 2,
