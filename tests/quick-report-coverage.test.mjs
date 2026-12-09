@@ -131,3 +131,25 @@ test("oracle is clearly fictional, bilingual and excludes technical report conte
  assert.notEqual(shortLifeReadingAsText(readings[0],lang),shortLifeReadingAsText(readings[1],lang));
  }
  });
+
+import {buildOracle} from "../src/oracle.ts";
+test("fused oracle hides internal names and reconciles distinct narrative themes in all three chapters",()=>{
+ const ids=["MY25-CHIN-WIDE-01","MY25-MOUTH-OX-01"];
+ for(const lang of ["en","zh"]){
+  const r=buildOracle(ids,lang);
+  assert.deepEqual(r.cardIds,ids);
+  assert.equal(r.title,lang==="en"?"The Fool's Oracle":"愚者的神谕");
+  assert.match(r.chapters[1].text,lang==="en"?/resourceful and adaptable.*steady direction/:/心思灵巧.*稳定的方向/);
+  assert.match(r.chapters[2].text,lang==="en"?/changing the method without abandoning the aim/:/调整方法却保持方向/);
+  assert.doesNotMatch(r.chapters.map(c=>c.text).join(" "),/MY25-|pdfPage|sourceContext|derivation|守土者|守炉人/);
+ }
+});
+test("explicit three-region combinations produce the same coherent story regardless of source ordering",()=>{
+ const ids=["MY25-FACE-ROUND-01","MY25-NOSE-LONG-01","MY25-CHIN-WIDE-01"];
+ for(const lang of ["en","zh"]){
+ const a=buildOracle(ids,lang),b=buildOracle([...ids].reverse(),lang);
+ assert.deepEqual(a.chapters,b.chapters);
+ assert.match(a.chapters[1].text,lang==="en"?/steady.*responsibility.*long horizons/:/沉稳.*长远目标与责任/);
+ assert.match(a.chapters[2].text,lang==="en"?/Responsibility, patience and steadiness/:/承担、耐心与稳定/);
+ }
+});
