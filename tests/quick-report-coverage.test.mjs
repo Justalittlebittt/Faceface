@@ -120,3 +120,14 @@ test("oracle is clearly fictional, bilingual and excludes technical report conte
  for(const lang of ["en","zh"]){const r=makeReading({status:"ok",message:"synthetic",descriptors},lang);const out=shortLifeReadingAsText(r,lang);assert.deepEqual(r.oracle.chapters.map(c=>c.id),["past","present","future"]);assert.deepEqual(r.oracle.cardIds,r.publicStory.cardIds);assert.match(out,lang==="en"?/fictional oracle/:/虚构神谕/);assert.doesNotMatch(out,/OBSERVED BASIS|PHOTO DETAILS|实验分类|形态依据|照片局部观察|PDF/);}
  }
 });
+
+ test("clear unmatched and uncertain unmatched pictures have distinct non-inferred oracles",()=>{
+ const inputs=acceptance.cases.filter(f=>["neutral","uncertain"].includes(f.id));
+ for(const lang of ["en","zh"]){
+ const readings=inputs.map(f=>makeReading({status:"ok",message:"synthetic",descriptors:Object.entries({...acceptance.baseline,...f.patch}).map(([id,[ratio,text,certainty="clear"]])=>({id,ratio,text,certainty,usable:certainty!=="unavailable",region:id,measurement:id,caveat:"synthetic"}))},lang));
+ assert.equal(readings.length,2);
+ assert.ok(readings.every(r=>r.oracle.cardIds.length===0));
+ assert.notEqual(readings[0].oracle.title,readings[1].oracle.title);
+ assert.notEqual(shortLifeReadingAsText(readings[0],lang),shortLifeReadingAsText(readings[1],lang));
+ }
+ });

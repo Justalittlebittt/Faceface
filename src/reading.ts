@@ -320,7 +320,7 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
         " 项可联系到已核对的古籍形态用语，但都不足以判定完整的传统相型。",
     patternSummary,
     publicStory,
-    oracle:buildOracle(publicStory.cardIds,language),
+    oracle:buildOracle(publicStory.cardIds,language,undecided.length>0),
     visibleGroups,
     crossRegionStudy,
     observations: analysis.descriptors.map(d => localizeDescriptor(d, language)),

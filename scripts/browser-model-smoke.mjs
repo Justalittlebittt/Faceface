@@ -107,6 +107,29 @@ try {
 
   }
 
+  // Observe real animation frames, not just the presence of CSS or elements.
+  await page.emulateMedia({reducedMotion:"no-preference"});
+  await page.addInitScript(()=>{
+    window.__facefaceFogSamples={home:false,cover:false,opaque:false,reveal:false,clear:false,texture:false};
+    const samples=window.__facefaceFogSamples;
+    const tick=()=>{
+      const home=document.querySelector(".scene-departing .scene-veil .scene-fog-core");
+      if(home&&Number(getComputedStyle(home).opacity)>.1)samples.home=true;
+      const cover=document.querySelector(".photo-fog--cover .scene-fog-core");
+      const reveal=document.querySelector(".photo-fog--reveal .scene-fog-core");
+      if(cover){
+        const opacity=Number(getComputedStyle(cover).opacity);
+        if(opacity>.1)samples.cover=true;
+        if(opacity>=.95)samples.opaque=true;
+        const bank=document.querySelector(".photo-fog--cover .scene-fog-bank");
+        if(bank&&getComputedStyle(bank).backgroundImage!=="none")samples.texture=true;
+      }
+      if(reveal&&Number(getComputedStyle(reveal).opacity)>.1)samples.reveal=true;
+      if(samples.reveal&&!document.querySelector(".photo-fog"))samples.clear=true;
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  });
   await page.goto(origin + "/#audit", { waitUntil: "domcontentloaded", timeout: 30000 });
   const robots = await page.locator('meta[name="robots"]').getAttribute("content");
   if (!robots?.includes("noindex")) throw new Error("Preview must remain noindex");
@@ -216,6 +239,11 @@ try {
        document.querySelector(".processing-layer") === null);
   }, { timeout: 90000 });
 
+  await page.waitForFunction(()=>window.__facefaceFogSamples?.clear===true,null,{timeout:10000});
+  const fog=await page.evaluate(()=>window.__facefaceFogSamples);
+  if(!fog.home||!fog.cover||!fog.opaque||!fog.reveal||!fog.clear||!fog.texture)throw new Error("Missing visible fog animation stages: "+JSON.stringify(fog));
+  console.log("FOG PASS: "+JSON.stringify(fog));
+  
   // Short life reading MUST be the initial display: no source citations,
   // unreviewed technical diagnostics, or inferred "known" past life history.
   const briefButton=page.getByRole("button",{name:"简要版"});

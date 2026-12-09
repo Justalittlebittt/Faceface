@@ -377,12 +377,16 @@ export default function App() {
       // explicitly return the shared model to IMAGE mode after capture.
       await model.setOptions({ runningMode: "IMAGE" });
       if (request !== requestRef.current) return;
+      // Paint the full fog cover before synchronous inference can block the
+      // browser's main thread. The first reveal frame then starts opaque.
+      await fogReady;
+      if(request!==requestRef.current)return;
+      if(animateFog)await new Promise<void>(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve())));
+      if(request!==requestRef.current)return;
       const inferenceStart = performance.now();
       const result = model.detect(canvas);
       const inferenceMs = performance.now() - inferenceStart;
       if (request !== requestRef.current) return;
-      await fogReady;
-      if(request!==requestRef.current)return;
       if(animateFog)setPhotoFog("reveal");
       setTiming({ modelMs: Math.round(modelMs), inferenceMs: Math.round(inferenceMs) });
       setReportMode("brief");
