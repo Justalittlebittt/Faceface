@@ -5,15 +5,15 @@
       "id": "MY25-EYE-01",
       "en": {
         "title": "The Lantern Keeper",
-        "past": "I tell of a life in which careful observation gradually became a habit. Early misunderstandings taught this imagined character the difference between what is seen and what is known.",
-        "present": "This character is thoughtful and deliberate, slow to accept the first explanation of an event. In unfamiliar situations, they prefer to gather information before speaking. Their strength is discernment; their difficulty is deciding when enough is known to act.",
-        "future": "When an uncertain choice becomes clear enough, the story can turn from observation to action. The outcome depends on what the character chooses, not on a fixed fate."
+        "past": "Look back at the moments you could not immediately understand. Have you ever watched quietly before discovering what lay behind them?",
+        "present": "If you recognize yourself in deliberation, consider its character: observing before judging, noticing details, and questioning the first explanation. Its gift is discernment; its difficulty is weighing a choice even after enough is known.",
+        "future": "When you next encounter the unknown, thought and action may find a new balance. Judgment can reveal a direction, while action gives it substance."
       },
       "zh": {
         "title": "守灯人",
-        "past": "我讲述这样一段往事：故事中的人曾因误解而学会观察，渐渐懂得眼前所见与事情真相并不相同。",
-        "present": "此人心思审慎，遇到陌生的事情，习惯先观察再作判断。他不急于接受第一个解释，善于留意细节；但有时想得太多，在已有足够把握时仍会迟疑。",
-        "future": "当故事来到需要抉择的时刻，若他能把判断化为行动，审慎便有了施展之处。之后的道路仍取决于他的选择。"
+        "past": "回望那些未能立刻理解的事，你是否有过先观察、后来才看清缘由的时刻？",
+        "present": "若你在审慎中认出了自己，你便会理解这种心性：先观察，再判断；留意细节，不急于接受最初的解释。它的长处是细致，难处则是在已有把握时仍可能反复权衡。",
+        "future": "下一次面对未知，你或许会在思虑与行动之间找到新的尺度。判断可以指引方向，行动则让方向成为现实。"
       },
       "basis": {
         "sourceCardId": "MY25-EYE-01",
@@ -32,15 +32,15 @@
       "id": "MY25-EYE-OX-01",
       "en": {
         "title": "The Seeker",
-        "past": "In this tale, unfamiliar sights drew the character away from familiar paths. New encounters gradually widened the range of questions they asked.",
-        "present": "The character is curious, receptive to new ideas and quick to notice possibilities. Novelty is attractive, but an abundance of possibilities can make sustained attention difficult.",
-        "future": "A later chapter might find curiosity becoming expertise, if an interest is pursued long enough to deepen it."
+        "past": "Look back along your road. What unfamiliar things once caught your interest? Perhaps you remember the feeling of wanting to understand something for the first time.",
+        "present": "If curiosity and openness resonate with you, consider their character: a willingness to explore new ideas and notice possibilities. Novelty can kindle enthusiasm, while pursuing many directions at once can make concentration difficult.",
+        "future": "What you choose to explore deeply may become genuine knowledge. The path from curiosity to mastery is still unwritten."
       },
       "zh": {
         "title": "寻光者",
-        "past": "故事中的人曾被陌生事物吸引，在一次次探索中渐渐形成自己的见解。",
-        "present": "此人好奇心强，愿意接触新的想法，也容易发现别人尚未留意的可能性。新鲜感能激发他的热情；若同时追逐太多方向，专注便成为考验。",
-        "future": "未来的故事中，若一份兴趣得以长久积累，好奇便可能逐渐沉淀为见识。"
+        "past": "回望来路，哪些陌生的事物曾让你产生兴趣？或许你仍记得第一次真正想弄明白某件事的心情。",
+        "present": "若你认同好奇而开放的心性，你会懂得探索的乐趣：愿意接触新想法，留意不同的可能性。新鲜事物可以带来热情，但同时追逐许多方向，也容易让专注变得困难。",
+        "future": "你未来选择深入探索的事物，可能逐渐成为真正的见识。由好奇走向精通，是一条尚未写定的路。"
       },
       "basis": {
         "sourceCardId": "MY25-EYE-OX-01",
@@ -59,15 +59,15 @@
       "id": "MY25-MOUTH-01",
       "en": {
         "title": "The Herald",
-        "past": "I recall a fictional life shaped by conversations: some words opened doors, while others revealed how easily intentions can be misunderstood.",
-        "present": "This character communicates readily and values clear answers. They enjoy exchanging ideas and making their position understood. Directness is a strength, though impatience with indirect speech can create friction.",
-        "future": "In the chapters ahead, communication could become a bridge between differing viewpoints when expression is joined by attention to others."
+        "past": "Remember the conversations you have taken part in. Which words brought people closer, and which failed to convey their meaning?",
+        "present": "If directness resonates with you, you may value clear expression and prefer to state a view rather than leave matters unresolved. Such communication makes a position easier to understand; indirect replies can test patience.",
+        "future": "Your future conversations have many possibilities. When clear expression meets careful listening, differing viewpoints may find common ground."
       },
       "zh": {
         "title": "传声者",
-        "past": "这段往事由许多交谈串起。有些话让人与人走近，有些误解则使故事中的人懂得表达并不总能传达本意。",
-        "present": "此人重视清楚地表达自己的看法，愿意交流，不喜欢事情长久含糊不清。直率使人容易理解他的立场；面对迂回的表达，他也可能失去耐心。",
-        "future": "若表达与倾听在后来的故事中相互成全，不同立场便可能找到共同之处。"
+        "past": "回想你曾参与的交谈。哪些话让彼此更接近，哪些话却没有传达原本的意思？",
+        "present": "若你认同直率的心性，你或许珍视清楚的表达，喜欢把看法说透，而非让事情长久悬而未决。这样的交流令人容易理解你的立场；遇到迂回的说法时，耐心却可能成为考验。",
+        "future": "你将来的交谈有许多种可能。清楚表达若能与倾听相遇，不同立场也有机会找到共同之处。"
       },
       "basis": {
         "sourceCardId": "MY25-MOUTH-01",
@@ -86,15 +86,15 @@
       "id": "MY25-MOUTH-ARC-01",
       "en": {
         "title": "The Crescent",
-        "past": "In this imagined history, words and stories became a way to give shape to experiences that were difficult to explain.",
-        "present": "This character delights in language and finding an apt expression for an idea. They value grace as well as clarity, and may spend too long refining a thought before sharing it.",
-        "future": "A later chapter could give those cultivated interests a more substantial form through writing, learning or another creative practice."
+        "past": "Look back: have there been feelings that ordinary words could not easily convey? You may find an echo of them in a story or a passage you have loved.",
+        "present": "If language and expression matter to you, consider this disposition: a love of finding the right words, with care for both meaning and grace. Refinement can give expression depth, yet repeated revision can also delay completion.",
+        "future": "Your thoughts and learning may take shape in writing, a work of art, or a new form of expression. Their form will depend on what you practice."
       },
       "zh": {
         "title": "弦月使者",
-        "past": "故事中的人曾借文字和叙述整理难以言明的经历，也渐渐体会到语言能够呈现不同的世界。",
-        "present": "此人对表达与文字之美有浓厚兴趣，善于寻找恰当的说法，既追求清楚，也在意分寸。反复琢磨能令作品精细，却也可能让他迟迟不愿完成。",
-        "future": "若这种兴趣在日后的故事中获得持续实践，所学与所思便可能逐渐化为作品。"
+        "past": "回望往昔，是否有一些感受难以用寻常言语说明？你可以从自己曾喜欢的故事或文字中寻找那份回响。",
+        "present": "若你珍视文思与表达，便可在这样的心性中找到共鸣：喜欢琢磨恰当的词句，既在意意思，也在意分寸。细致能令表达更完整，却也可能让你在反复修改中迟迟不能完成。",
+        "future": "你所思、所学，可以在未来化为文字、作品或一种新的表达方式。它们的形状由你的实践决定。"
       },
       "basis": {
         "sourceCardId": "MY25-MOUTH-ARC-01",
@@ -113,15 +113,15 @@
       "id": "MY25-MOUTH-OX-01",
       "en": {
         "title": "The Hearth Keeper",
-        "past": "In this story, obstacles often called for a different approach. The character learned to make use of what was available instead of relying on a single method.",
-        "present": "This character is resourceful and adaptable. When one approach fails, they look for another and enjoy finding practical solutions. The same quickness can tempt them to switch methods before a slower approach has had time to work.",
-        "future": "A future chapter may bring greater skill when ingenuity is paired with sustained effort. The story makes no promise of wealth or rank."
+        "past": "Recall the problems you have tried to solve. Has changing an approach ever opened a way where the first one failed?",
+        "present": "If resourcefulness and adaptability resonate with you, consider their strength: trying another approach when obstacles arise and making use of what is available. Their challenge is that flexibility can become frequent changes of direction, leaving too little time for a method to work.",
+        "future": "There is no single solution to the challenges ahead of you. Ingenuity combined with sustained effort may allow the methods you choose to mature."
       },
       "zh": {
         "title": "守炉人",
-        "past": "这段往事中，难题屡屡要求换一种办法。故事中的人学会从已有条件寻找出路，而不是只依赖一种方法。",
-        "present": "此人心思灵巧，遇事善于变通。一条路走不通时，他愿意尝试另一种办法，也乐于找到更省力的解决方式。但灵活有时会使他过早改变方向，难以等待一个方法慢慢见效。",
-        "future": "若后来能把机巧与持续的积累结合，这份本领便可能日渐成熟。"
+        "past": "回望你曾尝试解决的难题。是否有过一条路走不通，却因换了方法而打开局面的经历？",
+        "present": "若你认同心思灵巧、善于变通的心性，便会理解它的力量：遇到阻碍时愿意尝试新的办法，喜欢从现有条件寻找出路。它的难处在于，灵活有时也会变成频繁改变方向，难以等待一种方法逐渐见效。",
+        "future": "你未来面对的难题并没有唯一解法。机巧与持续的积累若能相互配合，你所选择的方法便有机会逐渐成熟。"
       },
       "basis": {
         "sourceCardId": "MY25-MOUTH-OX-01",
@@ -140,15 +140,15 @@
       "id": "MY25-FACE-ROUND-01",
       "en": {
         "title": "The Weaver",
-        "past": "In the imagined past, the character encountered moments when remaining silent was easier than taking a stand. Such moments became turning points in the tale.",
-        "present": "This character values courage and responsibility, and is drawn to challenges that demand initiative. A wish to carry a burden alone can also make it difficult to accept help.",
-        "future": "A future chapter might explore the difference between taking responsibility and carrying every burden alone; courage can be shared."
+        "past": "Recall choices you have faced: what followed when you accepted responsibility, and what followed when you stepped back? The events that actually happened are the foundation for knowing yourself.",
+        "present": "If courage and responsibility resonate with your values, consider a disposition that takes initiative in difficulty and accepts the consequences of a choice. Its strength is willingness to act; its difficulty is carrying too much alone.",
+        "future": "How you accept responsibility in the future remains open. Facing a challenge alone or sharing it with others can give the same road very different forms."
       },
       "zh": {
         "title": "织衡者",
-        "past": "在这段虚构往事中，故事曾来到一些必须作出选择的时刻。沉默固然容易，站出来却要承担后果。",
-        "present": "此人看重勇气与担当，面对困难愿意主动寻求出路，也愿意为自己的决定承担责任。若过于习惯独自承担，接受他人的帮助反而会成为难事。",
-        "future": "后来的篇章或许会探寻担当与独自负重的区别。勇气也可以在彼此扶持中延续。"
+        "past": "回想你曾面对的选择：承担责任与暂时退让，各自带来了怎样的结果？那些真正发生过的事，才是你认识自己的依据。",
+        "present": "若勇气与担当与你的心愿相合，这种心性便值得细看：愿意主动面对困难，也重视对自己的选择负责。它的长处是行动力，难处是可能把太多责任揽在自己身上。",
+        "future": "你未来如何承担责任，仍有选择的余地。独自面对与彼此扶持，可能使同一条道路呈现不同的样貌。"
       },
       "basis": {
         "sourceCardId": "MY25-FACE-ROUND-01",
@@ -167,15 +167,15 @@
       "id": "MY25-NOSE-LONG-01",
       "en": {
         "title": "The Far-Walker",
-        "past": "In this tale, an early ambition survived changes of circumstance. Its meaning was gradually reshaped through years of experience.",
-        "present": "This character thinks in terms of long horizons. They value lasting progress over quick excitement and can persist through ordinary setbacks. Focusing too much on distant aims can make the present feel like mere preparation.",
-        "future": "A later chapter could see enduring projects take shape through repeated ordinary effort, while leaving room for the life being lived along the way."
+        "past": "Look back at your earlier ambitions. Which have changed meaning over time, and which still deserve your attention?",
+        "present": "If patience and a long view resonate with you, consider a disposition that values steady progress and can wait for a goal rather than chase passing excitement. A distant aim can give direction, but it can also draw attention away from the present.",
+        "future": "What you choose to pursue over time may take shape through ordinary efforts. Long-term aims and the life you live now need not exclude one another."
       },
       "zh": {
         "title": "远行者",
-        "past": "故事里的早期愿望经历了许多变化，在漫长的积累中逐渐拥有不同的意义。",
-        "present": "此人习惯从长远考虑事情，看重持续的进步而非一时的兴奋，也愿意为目标付出耐心。若过于专注远方，他有时会把眼下的生活仅仅视为准备。",
-        "future": "后来的篇章可以由一次次平凡努力写成。长久的计划与当下的生活，也有并行的可能。"
+        "past": "回望你曾经的愿望，哪些在时间里改变了意义，哪些仍然值得你投入心力？",
+        "present": "若你认同耐心与长远思考的心性，便会理解这种倾向：在意持续进步，愿意为目标等待，不只追逐一时的兴奋。远方可以给予方向，却也可能使眼前的生活被忽视。",
+        "future": "你未来选择长期投入的事务，可能由平凡的努力逐渐成形。长远目标与当下的生活，亦有并行的余地。"
       },
       "basis": {
         "sourceCardId": "MY25-NOSE-LONG-01",
@@ -194,15 +194,15 @@
       "id": "MY25-CHIN-WIDE-01",
       "en": {
         "title": "The Earth Keeper",
-        "past": "I tell of a character who learned, through repeated changes of circumstance, to value dependable commitments. What endured became a foundation for later choices.",
-        "present": "This character is steady and rarely rushes a decision. They prefer to understand a situation before acting, and are reluctant to abandon an established direction merely because others disagree. Persistence is a strength; unexpected changes can take longer for them to accept.",
-        "future": "The next chapter may test whether a reliable foundation can accommodate change. When circumstances evolve, steadiness can coexist with a different course."
+        "past": "Look back at changes you have faced. Which choices gave you a sense of stability, and which required you to reconsider your direction?",
+        "present": "If steadiness resonates with you, consider its character: taking time to understand a situation before acting, and remaining committed to a chosen direction despite outside opinions. Persistence is its gift; sudden change can take longer to accept and accommodate.",
+        "future": "When circumstances change again, you can still choose which commitments to keep and which plans to revise. Steadiness and adaptability need not be opposites."
       },
       "zh": {
         "title": "守土者",
-        "past": "我讲述这样一段往事：故事中的人经历过环境的变化，逐渐看重可靠的承诺。那些经得起时间的事，成为后来选择的根基。",
-        "present": "此人性情沉稳，遇事不轻易慌乱，习惯在看清局势之后作出决定。认定一个方向，便很少仅因外界的声音而改变。坚持是他的长处；面对突如其来的变化，他也往往需要更多时间才能接受。",
-        "future": "下一篇章或将迎来新的变化。稳固的根基并不排斥新的方向，故事仍有重新安排的余地。"
+        "past": "回望你曾面对的变化，哪些选择使你感到安定，哪些使你不得不重新考虑原来的方向？",
+        "present": "若你认同沉稳的心性，便可细看它的样貌：遇事不急于行动，习惯先看清局势；认定方向之后，不轻易因外界意见而改变。坚持是这样的心性的长处，面对突如其来的变化时，接受与调整却可能需要更多时间。",
+        "future": "下一次环境变化时，你仍可以决定哪些承诺值得守住，哪些安排需要改变。沉稳与变通并非只能择其一。"
       },
       "basis": {
         "sourceCardId": "MY25-CHIN-WIDE-01",
@@ -221,15 +221,15 @@
       "id": "MY25-MOUTH-CATFISH-01",
       "en": {
         "title": "The Veil Lifter",
-        "past": "In this fictional account, a first impression proved incomplete. The character discovered that appearances could conceal a much more complex story.",
-        "present": "The character in this story values careful interpretation and asks questions before drawing conclusions. They prefer explanations supported by evidence, though prolonged scrutiny can delay an answer.",
-        "future": "A future encounter could bring a new perspective when the character has an opportunity to examine evidence from more than one side."
+        "past": "Recall occasions when your first impression changed. What did you discover, and which judgments deserved another look?",
+        "present": "If discernment and understanding matter to you, consider this approach: asking why before reaching a conclusion, and valuing evidence over surface impressions. Careful scrutiny can deepen understanding, while also making a decision slower.",
+        "future": "You may encounter matters that deserve more than one perspective. New evidence and experience can change how you understand the same event."
       },
       "zh": {
         "title": "揭幕者",
-        "past": "这段虚构往事中，最初的印象后来被更多事实改变。故事中的人由此认识到，表象之后也许还有更复杂的情节。",
-        "present": "这个人物重视辨别与理解，习惯在形成结论前追问原因。他看重有依据的解释，长久的审视有时也会推迟决定。",
-        "future": "往后的故事中，若有机会从不同角度理解同一件事，新的认识便可能逐渐形成。"
+        "past": "回想那些第一印象后来发生变化的事情。你从中发现了什么，又有哪些判断值得重新审视？",
+        "present": "若你珍视辨别与理解，便可留意这种思考方式：形成结论前追问原因，看重有依据的解释，而非只接受表面的说法。细致的审视能丰富理解，也可能让决定来得更迟。",
+        "future": "未来你或会遇到需要从不同角度看待的事。新的证据与新的经历，可以让你对同一件事形成不同理解。"
       },
       "basis": {
         "sourceCardId": "MY25-MOUTH-CATFISH-01",
@@ -248,15 +248,15 @@
       "id": "MY25-MOUTH-SMALL-01",
       "en": {
         "title": "The Quiet Scribe",
-        "past": "In the imagined past, a few carefully chosen words mattered more than a long speech. The character came to appreciate the difference between silence and thoughtful expression.",
-        "present": "This character is reserved in conversation and prefers precise language to lengthy explanations. They may listen for a while before contributing. Restraint gives their words weight, but it can also leave important feelings unspoken.",
-        "future": "The next chapter could open through a conversation in which a previously unspoken thought finally finds its proper words."
+        "past": "Recall words you have spoken and words you chose to keep to yourself. When did silence matter, and when did expression bring understanding?",
+        "present": "If a reserved and measured disposition resonates with you, consider its character: listening before speaking, preferring concise and precise language, and leaving room for silence. Restraint can give words weight, yet important feelings can sometimes remain unspoken.",
+        "future": "A conversation ahead of you may offer words for a thought not yet expressed. Speech and silence can both remain choices you make."
       },
       "zh": {
         "title": "静默书吏",
-        "past": "故事中的人曾发现，几句恰当的话比长篇诉说更有分量，也逐渐懂得沉默与慎重表达之间的区别。",
-        "present": "此人言语节制，偏好简明而准确的表达。交谈时常先听再开口，并不急于填满沉默。这份克制能让话语更有分量，却也可能使重要的感受迟迟没有说出。",
-        "future": "往后的篇章中，一次恰当的交谈可能让未曾说出的话找到合适的表达。"
+        "past": "回想你曾说出口的话，以及你选择留在心里的话。哪一次沉默有意义，哪一次表达让彼此更理解？",
+        "present": "若你认同内敛而克制的心性，便会理解它的特点：喜欢先听再开口，偏爱简明、准确的表达，不必用言语填满每一刻沉默。这份克制能让话语更有分量，也可能让重要的感受迟迟没有表达出来。",
+        "future": "你将来的某次交谈，或许能为尚未说出的想法找到合适的语言。表达与沉默，都可以成为你主动的选择。"
       },
       "basis": {
         "sourceCardId": "MY25-MOUTH-SMALL-01",
@@ -275,15 +275,15 @@
       "id": "MY25-LIP-THIN-01",
       "en": {
         "title": "The Clear Mirror",
-        "past": "In this imagined tale, the meaning of a promise became clear only through the actions that followed it.",
-        "present": "This fictional character values precision in language and examines the meaning of a commitment. They prefer specific agreements over vague assurances. Their challenge is balancing exactness with room for nuance.",
-        "future": "A later chapter might explore how words become trustworthy when agreements and actions remain consistent."
+        "past": "Recall agreements you have made or received. Which were clear, and which only became understandable through action?",
+        "present": "If precision and clear agreements resonate with you, consider a disposition that prefers specific explanations to vague assurances and cares whether promises match actions. Clarity is a strength, though complex relationships can also require sensitivity to nuance.",
+        "future": "You can still choose how to communicate and build trust. Clear agreements and understanding another person's situation can develop together."
       },
       "zh": {
         "title": "明镜",
-        "past": "这段虚构往事围绕一项承诺展开：承诺的意义，最终要由其后的行动来呈现。",
-        "present": "这个人物注重措辞的准确性，看重承诺背后的具体含义，相比含糊保证，更喜欢明确的约定。追求明确的同时，也需要理解有些事情存在细微的差别。",
-        "future": "后来的故事或会继续探索言语与行动的关系，在两者相互印证时，信任才有积累的空间。"
+        "past": "回想你曾作出或收到的约定。哪些说法真正清楚，哪些要等到行动之后才能理解？",
+        "present": "若你重视措辞准确与约定明确，便可在这种心性中寻找共鸣：喜欢具体的说明，不满足于含糊的保证；在意承诺与行动能否相符。清晰是一种长处，但复杂的人情有时也需要理解细微的差别。",
+        "future": "未来你仍可选择怎样沟通、怎样建立信任。明确的约定与理解彼此的处境，可以在同一段关系中逐渐形成。"
       },
       "basis": {
         "sourceCardId": "MY25-LIP-THIN-01",
@@ -302,15 +302,15 @@
       "id": "MY25-LIP-THICK-01",
       "en": {
         "title": "The Cup Bearer",
-        "past": "In this story, an agreement kept through difficult circumstances became the basis of a lasting friendship. The character learned the weight of a promise.",
-        "present": "This fictional character takes commitments seriously and values consistency between words and actions. They prefer dependable relationships to empty assurances. At times, loyalty to a promise may lead them to take on more than they can reasonably carry.",
-        "future": "A later chapter may explore how trust grows through mutual responsibility rather than obligations borne by one person alone."
+        "past": "Look back at agreements you have experienced. Which were fulfilled, and which needed to be reconsidered? Your real experiences can help you understand what commitment means to you.",
+        "present": "If keeping promises resonates with you, consider what that disposition values: consistency between words and actions, dependable relationships, and commitments that can be fulfilled. Taking promises seriously can strengthen relationships; trying to carry every obligation personally can also become too much.",
+        "future": "The trust you build in the future can grow through mutual actions. Shared responsibility and understanding leave room for different possibilities."
       },
       "zh": {
         "title": "执杯者",
-        "past": "故事中的人曾在困难中守住一项约定，那份约定成为一段关系的根基。由此，故事展开了关于承诺分量的主题。",
-        "present": "此人重视承诺，珍视言行一致，比起轻易许下的保证，更看重能够兑现的约定。有时也可能因过于看重承诺，承担超过自己能力的责任。",
-        "future": "往后的篇章或将探索双方共同承担责任的关系。信任不必只由一方的付出来维系。"
+        "past": "回望你经历过的约定，哪些被兑现，哪些需要重新商量？你可以从这些真实经历中体会自己对承诺的看法。",
+        "present": "若你认同重诺守信的心性，便会理解它所珍视的事：言行一致、可靠的关系，以及能够兑现的约定。重视承诺可以使关系更有根基；若凡事都希望亲自承担，也可能让责任超出自己的能力。",
+        "future": "你未来建立的信任，可以在彼此的行动中积累。共同承担与相互理解，为关系留下不同的发展可能。"
       },
       "basis": {
         "sourceCardId": "MY25-LIP-THICK-01",
@@ -329,15 +329,15 @@
       "id": "general",
       "en": {
         "title": "The Unwritten Page",
-        "past": "Every tale begins with moments that cannot be rewritten. Their meaning remains open to reflection.",
-        "present": "The unwritten page is an invitation to choose a theme for yourself; no particular character is assigned.",
-        "future": "The next page is still yours to write."
+        "past": "Look back along the road you have travelled. Which memories matter, and which are still changing in meaning?",
+        "present": "I leave this page open: no particular character is assigned. You can look to your actual choices and actions for the qualities that describe you.",
+        "future": "The next page remains yours to write."
       },
       "zh": {
         "title": "未书之页",
-        "past": "每个故事都始于无法重写的时刻，它们的意义仍可重新理解。",
-        "present": "未书之页邀请读者自行选择主题，不为任何人指定一种性格。",
-        "future": "下一页，仍由你亲手写下。"
+        "past": "回望你已经走过的路。哪些经历值得记住，哪些事情的意义仍在改变？",
+        "present": "此刻，我不为你指定一种性格。你可以从自己真实的选择与行为中，寻找最能描述自己的心性。",
+        "future": "下一页仍由你书写。"
       }
     }
   ]

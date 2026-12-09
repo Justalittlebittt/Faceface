@@ -139,7 +139,7 @@ test("fused oracle hides internal names and reconciles distinct narrative themes
   const r=buildOracle(ids,lang);
   assert.deepEqual(r.cardIds,ids);
   assert.equal(r.title,lang==="en"?"The Fool's Oracle":"愚者的神谕");
-  assert.match(r.chapters[1].text,lang==="en"?/resourceful and adaptable.*steady direction/:/心思灵巧.*稳定的方向/);
+  assert.match(r.chapters[1].text,lang==="en"?/resourcefulness and steadiness.*steady direction/:/心思灵巧.*稳定的方向/);
   assert.match(r.chapters[2].text,lang==="en"?/changing the method without abandoning the aim/:/调整方法却保持方向/);
   assert.doesNotMatch(r.chapters.map(c=>c.text).join(" "),/MY25-|pdfPage|sourceContext|derivation|守土者|守炉人/);
  }
@@ -149,7 +149,17 @@ test("explicit three-region combinations produce the same coherent story regardl
  for(const lang of ["en","zh"]){
  const a=buildOracle(ids,lang),b=buildOracle([...ids].reverse(),lang);
  assert.deepEqual(a.chapters,b.chapters);
- assert.match(a.chapters[1].text,lang==="en"?/steady.*responsibility.*long horizons/:/沉稳.*长远目标与责任/);
- assert.match(a.chapters[2].text,lang==="en"?/Responsibility, patience and steadiness/:/承担、耐心与稳定/);
+ assert.match(a.chapters[1].text,lang==="en"?/steadiness.*responsibility.*long view/:/沉稳.*担当与长远思考/);
+ assert.match(a.chapters[2].text,lang==="en"?/Responsibility, patience and steadiness/:/担当、耐心与稳定/);
  }
+});
+
+import oracleContent from "../src/knowledge/oracle-archetypes-v1.json" with {type:"json"};
+import {oracleCombinations} from "../src/oracle-combinations.ts";
+test("all public oracle profiles and authored combinations address the reader rather than describe a third-person character",()=>{
+ for(const entry of [...oracleContent.profiles,...oracleCombinations])for(const chapter of ["past","present","future"]){
+ assert.match(entry.zh[chapter],/你/);assert.doesNotMatch(entry.zh[chapter],/此人|这个人物|故事中的人|他曾|他愿|他的心性/);
+ assert.match(entry.en[chapter],/\byou(?:r|rself)?\b/i);assert.doesNotMatch(entry.en[chapter],/this (?:fictional )?character|the character (?:in this|learned)|their disposition/i);
+ }
+ for(const lang of ["en","zh"]){const r=buildOracle(["MY25-MOUTH-OX-01","MY25-CHIN-WIDE-01","MY25-EYE-01"],lang);assert.equal(r.chapters.length,3);assert.ok(r.chapters.every(c=>lang==="en"?/\byou\b/i.test(c.text):c.text.includes("你")));assert.doesNotMatch(r.chapters.map(c=>c.text).join(" "),/MY25-|sourceContext|derivation|此人|故事中的人/);}
 });
