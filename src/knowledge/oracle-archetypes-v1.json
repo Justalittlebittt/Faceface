@@ -1,0 +1,200 @@
+{
+  "scope": "Fictional literary characters inspired by cultural motifs, not inferred human traits. Modern original writing, not ancient quotations.",
+  "profiles": [
+    {
+      "id": "MY25-EYE-01",
+      "en": {
+        "title": "The Lantern Keeper",
+        "past": "In the old tales, the keeper learned to wait while others rushed into darkness. Silence became a place to gather thoughts.",
+        "present": "The keeper's strength is patient attention; the shadow of that strength is hesitation. Even a careful mind cannot demand certainty of every road.",
+        "future": "Let the next chapter open with a single deliberate step. A lantern need not illuminate the entire road."
+      },
+      "zh": {
+        "title": "守灯人",
+        "past": "旧日的故事里，守灯人在众人匆匆走入夜色时选择等待。沉默成为整理思绪的地方。",
+        "present": "耐心与审慎是守灯人的长处，迟疑则是它的影子。再缜密的心，也无法要求每条路都毫无未知。",
+        "future": "下一卷故事，不妨始于一次从容的行动。灯火无需照亮整条道路。"
+      }
+    },
+    {
+      "id": "MY25-EYE-OX-01",
+      "en": {
+        "title": "The Seeker",
+        "past": "The seeker of the old tales followed unfamiliar paths, learning that every new horizon offered another way to see the world.",
+        "present": "Curiosity and openness are the seeker's gifts. Yet a longing for many horizons can scatter attention.",
+        "future": "Choose a horizon worth following. Let wonder guide the first step, and patience guide those that follow."
+      },
+      "zh": {
+        "title": "寻光者",
+        "past": "古老故事中的寻光者踏过陌生的道路，发现每一道新的地平线，都意味着看待世界的另一种方式。",
+        "present": "好奇与开放是寻光者的天赋，却也可能因太多向往而分散心力。",
+        "future": "择一处值得追寻的远方。让好奇引领第一步，让耐心陪伴余下的路。"
+      }
+    },
+    {
+      "id": "MY25-MOUTH-01",
+      "en": {
+        "title": "The Herald",
+        "past": "In the herald's tale, words were bridges between people, sometimes misunderstood and sometimes remembered for years.",
+        "present": "The herald prizes clarity and connection. The gift of expression is strongest when paired with the ability to listen.",
+        "future": "Speak what matters without haste. Let understanding, rather than the last word, be the aim of the next encounter."
+      },
+      "zh": {
+        "title": "传声者",
+        "past": "传声者的故事里，言语曾是人与人之间的桥梁，有时引来误解，有时被记住多年。",
+        "present": "传声者珍视清晰与联结。表达的力量，在懂得倾听时最为完整。",
+        "future": "不必急于说尽所有话。愿下一次相逢以理解为终点，而非争得最后一句。"
+      }
+    },
+    {
+      "id": "MY25-MOUTH-ARC-01",
+      "en": {
+        "title": "The Crescent",
+        "past": "In the crescent's tale, a small gesture often marked the beginning of a new acquaintance.",
+        "present": "The crescent symbolizes warmth and tact, with the challenge of staying sincere rather than pleasing everyone.",
+        "future": "Let the next encounter begin with genuine interest, not a performance."
+      },
+      "zh": {
+        "title": "弦月使者",
+        "past": "弦月的故事中，一个微小的善意，常成为新相逢的开端。",
+        "present": "弦月象征温和与分寸，而它的考验在于保持真诚，而非讨好所有人。",
+        "future": "愿下一次相逢始于真正的关心，而不是刻意的表现。"
+      }
+    },
+    {
+      "id": "MY25-MOUTH-OX-01",
+      "en": {
+        "title": "The Hearth Keeper",
+        "past": "In the hearth keeper's tale, abundance meant a place of shelter, shared food and a fire kept alive through winter.",
+        "present": "The keeper values security and generosity; the challenge is to distinguish enough from the endless pursuit of more.",
+        "future": "Tend what sustains life before seeking new treasures. A well-kept hearth is its own kind of wealth."
+      },
+      "zh": {
+        "title": "守炉人",
+        "past": "守炉人的故事里，丰足意味着遮风避雨的屋檐、分享的食物和熬过寒冬的炉火。",
+        "present": "守炉人珍视安稳与慷慨；它的考验是分清何为足够，何为无尽的追逐。",
+        "future": "先照料支撑生活的一切，再寻找新的珍宝。长明的炉火，本身便是一种丰足。"
+      }
+    },
+    {
+      "id": "MY25-FACE-ROUND-01",
+      "en": {
+        "title": "The Weaver",
+        "past": "In the weaver's tale, conflicting paths met in one cloth; not every thread could be kept.",
+        "present": "The weaver represents flexibility and harmony. A wish to preserve everything can also make choices difficult.",
+        "future": "Choose which thread deserves your care. Let the rest find its own place."
+      },
+      "zh": {
+        "title": "织衡者",
+        "past": "织衡者的故事里，不同道路汇成一匹织物，却不是每根丝线都能留下。",
+        "present": "织衡者象征圆融与变通；想保全一切的愿望，也可能令选择变得艰难。",
+        "future": "择一根值得守护的丝线，其余的，让它们各得其所。"
+      }
+    },
+    {
+      "id": "MY25-NOSE-LONG-01",
+      "en": {
+        "title": "The Far-Walker",
+        "past": "In the far-walker's tale, the meaning of earlier choices appeared only after many seasons.",
+        "present": "The far-walker represents patience and purpose; the danger is overlooking the present while looking toward a distant horizon.",
+        "future": "A distant destination is reached through ordinary steps. Let today's step serve what matters tomorrow."
+      },
+      "zh": {
+        "title": "远行者",
+        "past": "远行者的故事里，昔日选择的意义，直到许多个季节以后才逐渐显现。",
+        "present": "远行者象征耐心与目标感；它的考验，是望向远方时不要忽略脚下。",
+        "future": "遥远的终点由平凡的步伐抵达。让今日的一步，服务于真正重要的明日。"
+      }
+    },
+    {
+      "id": "MY25-CHIN-WIDE-01",
+      "en": {
+        "title": "The Earth Keeper",
+        "past": "In the earth keeper's tale, seasons changed, but a dependable foundation remained a place to return.",
+        "present": "The keeper represents steadiness and commitment. Stability can become rigidity when change is needed.",
+        "future": "Keep a firm foundation, yet leave a door open for change."
+      },
+      "zh": {
+        "title": "守土者",
+        "past": "守土者的故事里，四季流转，而可靠的根基始终是一处归途。",
+        "present": "守土者象征稳重与坚持；当改变已成必要，安稳也可能化为固执。",
+        "future": "守住根基，也为改变留下一扇门。"
+      }
+    },
+    {
+      "id": "MY25-MOUTH-CATFISH-01",
+      "en": {
+        "title": "The Veil Lifter",
+        "past": "In the veil lifter's tale, appearances often concealed a more complicated story.",
+        "present": "The archetype represents discernment: a willingness to question an impression without turning suspicion into a habit.",
+        "future": "Seek one more piece of truth before passing judgment."
+      },
+      "zh": {
+        "title": "揭幕者",
+        "past": "揭幕者的故事里，表象之后往往还有更复杂的故事。",
+        "present": "揭幕者象征辨别与审视：愿意质疑第一印象，却不让怀疑成为习惯。",
+        "future": "在作出判断之前，再寻找一片真实。"
+      }
+    },
+    {
+      "id": "MY25-MOUTH-SMALL-01",
+      "en": {
+        "title": "The Quiet Scribe",
+        "past": "The quiet scribe's tale preserves a few carefully chosen words rather than a multitude of speeches.",
+        "present": "The scribe represents restraint and precision. Its tension is between protecting silence and expressing a necessary truth.",
+        "future": "Let an important word be spoken when its moment arrives."
+      },
+      "zh": {
+        "title": "静默书吏",
+        "past": "静默书吏的故事里，留下的是几句慎重选择的话，而非无数喧嚣。",
+        "present": "书吏象征克制与专注。守护沉默与说出必要的真话，是它面对的两种力量。",
+        "future": "当重要的话语迎来它的时刻，便让它被说出。"
+      }
+    },
+    {
+      "id": "MY25-LIP-THIN-01",
+      "en": {
+        "title": "The Clear Mirror",
+        "past": "The clear mirror's tale asks which inherited standards deserve to remain.",
+        "present": "The mirror represents independence of judgment and simplicity; a clear standard need not become a harsh one.",
+        "future": "Keep the values that withstand reflection, and let outdated expectations fade."
+      },
+      "zh": {
+        "title": "明镜",
+        "past": "明镜的故事追问，那些沿袭而来的标准，究竟哪些值得留下。",
+        "present": "明镜象征独立判断与简明。清晰的标准，不必成为苛刻的标准。",
+        "future": "留下经得起反思的价值，让过时的期待渐渐消散。"
+      }
+    },
+    {
+      "id": "MY25-LIP-THICK-01",
+      "en": {
+        "title": "The Cup Bearer",
+        "past": "In the cup bearer's tale, ideas of beauty changed with the seasons.",
+        "present": "The cup represents appreciation and receptiveness; delight need not depend on the approval of others.",
+        "future": "Find a source of delight that can remain meaningful when fashions change."
+      },
+      "zh": {
+        "title": "执杯者",
+        "past": "执杯者的故事里，关于美的观念随季节不断变化。",
+        "present": "杯盏象征欣赏与接纳。愉悦不必依赖他人的认可。",
+        "future": "寻找一种即使风尚更迭、仍能令生活有意义的喜悦。"
+      }
+    },
+    {
+      "id": "general",
+      "en": {
+        "title": "The Unwritten Page",
+        "past": "Every tale begins with moments that cannot be rewritten. Their meaning remains open to reflection.",
+        "present": "The unwritten page is an invitation to choose a theme for yourself; no particular character is assigned.",
+        "future": "The next page is still yours to write."
+      },
+      "zh": {
+        "title": "未书之页",
+        "past": "每个故事都始于无法重写的时刻，它们的意义仍可重新理解。",
+        "present": "未书之页邀请读者自行选择主题，不为任何人指定一种性格。",
+        "future": "下一页，仍由你亲手写下。"
+      }
+    }
+  ]
+}

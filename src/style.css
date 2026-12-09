@@ -485,7 +485,7 @@ footer a { color: #bfe6c8; text-decoration: underline; text-underline-offset: 3p
 /* M17.4: textured grey-white fog, painted once per layer; animate transforms/opacity only. */
 .scene-veil { position:fixed; inset:0; pointer-events:none; z-index:20; overflow:hidden; isolation:isolate; visibility:hidden; }
 .scene-fog-core { position:absolute; inset:0; background:radial-gradient(ellipse at 55% 48%,#d1d2d3 0%,#bcbec1 55%,#a9adb0 100%); opacity:0; }
-.scene-fog-bank { position:absolute; width:155%; height:145%; background:url("/scene-fog.svg") center / 100% 100% no-repeat; opacity:0; }
+.scene-fog-bank { position:absolute; width:155%; height:145%; background:url("../public/scene-fog.svg") center / 100% 100% no-repeat; opacity:0; }
 .scene-fog-bank--left { left:-75%; top:-20%; }
 .scene-fog-bank--right { right:-75%; top:-25%; }
 .scene-fog-bank--near { left:-27%; top:5%; width:154%; height:160%; }
@@ -568,3 +568,16 @@ footer a { color: #bfe6c8; text-decoration: underline; text-underline-offset: 3p
 .visible-feature-group { border:1px solid #554732; border-radius:8px; padding:12px; background:#171513; min-width:0; }
 .visible-feature-group h5 { margin:0 0 8px; }
 .visible-feature-group p + p { margin-top:6px; }
+
+/* Explicit shutter -> report fog, separate from the home transition. */
+.photo-fog{position:fixed;inset:0;z-index:100;overflow:hidden;isolation:isolate;pointer-events:none;}
+.photo-fog .scene-fog-core{background:radial-gradient(ellipse at 48% 52%,#fff 0%,#eef0f1 55%,#d9dde0 100%);}
+.photo-fog--cover .scene-fog-core{animation:fog-cover .85s ease-in-out both;}
+.photo-fog--cover .scene-fog-bank--left{animation:fog-left-in .85s ease-out both;}
+.photo-fog--cover .scene-fog-bank--right{animation:fog-right-in .85s ease-out both;}
+.photo-fog--cover .scene-fog-bank--near{animation:fog-near-in .85s ease-out both;}
+.photo-fog--reveal .scene-fog-core{animation:fog-uncover .7s ease-out both;}
+.photo-fog--reveal .scene-fog-bank--left{animation:fog-left-out .7s ease-in both;}
+.photo-fog--reveal .scene-fog-bank--right{animation:fog-right-out .7s ease-in both;}
+.photo-fog--reveal .scene-fog-bank--near{animation:fog-near-out .7s ease-in both;}
+@media(prefers-reduced-motion:reduce){.photo-fog{display:none}}

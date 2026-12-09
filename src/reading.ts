@@ -1,3 +1,4 @@
+import {buildOracle,type Oracle} from "./oracle.ts";
 import {buildPublicStory, type PublicStory} from "./publicStory.ts";
 import publicObservationGroups from "./knowledge/public-observation-groups-v1.json" with { type: "json" };
 import culturalContext from "./knowledge/report-cultural-context-v1.json" with { type: "json" };
@@ -74,6 +75,7 @@ export type FaceReading = {
   overview: string;
   patternSummary: string;
   publicStory: PublicStory;
+  oracle: Oracle;
   visibleGroups: {id:string; title:string; observations:{id:string; text:string}[]}[];
   crossRegionStudy: { title: string; narrative: string } | null;
   observations: Descriptor[];
@@ -318,6 +320,7 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
         " 项可联系到已核对的古籍形态用语，但都不足以判定完整的传统相型。",
     patternSummary,
     publicStory,
+    oracle:buildOracle(publicStory.cardIds,language),
     visibleGroups,
     crossRegionStudy,
     observations: analysis.descriptors.map(d => localizeDescriptor(d, language)),
@@ -342,21 +345,8 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
 
 /** User-facing report export defaults to concise, not research details. */
 export function shortLifeReadingAsText(reading: FaceReading, language: Language = "en"): string {
-  const en = language === "en";
-  const story=reading.publicStory;
-  const parts=[
-    en?"FACEFACE | YOUR CULTURAL READING":"FACEFACE｜面相文化解读",
-    en?"A cultural interpretation, not a factual account of your past or a prediction of your future.":"传统文化意象解读，不代表已知晓你的过往，也不预测未来。",
-    "",story.title,"",
-    en?"YOUR VISIBLE FEATURES":"你的面部形态",reading.patternSummary,
-    ...(story.observed.length?[en?"OBSERVED BASIS:":"对应的形态依据：",...story.observed]:[]),
-    ...(story.uncertainty?[story.uncertainty]:[]),"",
-    en?"CULTURAL INTERPRETATION":"传统文化意象",...story.culture,"",
-    en?"OPTIONAL REFLECTION":"可选反思练习",story.recall,story.next,"",
-    en?"PHOTO DETAILS":"照片局部观察"
-  ];
-  for(const group of reading.visibleGroups)parts.push(group.title,...group.observations.map(o=>o.text),"");
-  return parts.join("\n");
+  const oracle=reading.oracle;
+  return [language==="en"?"FACEFACE | THE ORACLE":"FACEFACE｜神谕",oracle.notice,"",oracle.title,"",...oracle.chapters.flatMap((chapter,i)=>[["Ⅰ","Ⅱ","Ⅲ"][i]+" · "+chapter.heading,chapter.text,""])].join("\n");
 }
 
 export function readingAsText(reading: FaceReading, language: Language = "zh"): string {

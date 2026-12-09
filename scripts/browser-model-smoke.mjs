@@ -227,17 +227,8 @@ try {
     throw new Error("Brief traditional-life mode must be default and hide source/geometry audit");
   }
   const shortText=await page.locator(".life-reading-brief").textContent();
-  if (!shortText?.includes("传统文化意象") || !shortText.includes("可选反思练习") ||
-      !shortText.includes("对应的形态依据") ||
-      shortText.includes("PDF 零起页") || shortText.includes("原书扫描")) {
-    throw new Error("Brief life-reading story is missing or leaks technical book citation");
-  }
-  const visibleDetails=page.locator(".visible-feature-details");
-  if(await visibleDetails.count()!==1 || await visibleDetails.getAttribute("open")!==null) throw new Error("Public visible details missing or not collapsed");
-  await visibleDetails.locator("summary").click();
-  const visibleMetricIds=await visibleDetails.locator("[data-metric]").evaluateAll(nodes=>nodes.map(n=>n.getAttribute("data-metric")));
-  if(visibleMetricIds.length<1 || new Set(visibleMetricIds).size!==visibleMetricIds.length) throw new Error("Invalid public visible metric list");
-  await visibleDetails.locator("summary").click();
+  if(!shortText?.includes("虚构神谕")||await page.locator(".life-reading-brief [data-chapter]").count()!==3||/照片局部观察|对应的形态依据|PDF 零起页/.test(shortText)) throw new Error("Oracle must be three fictional chapters without technical content");
+  if(await page.locator(".visible-feature-details").count())throw new Error("Technical detail leaked into public oracle");
   // Save the *brief* version and assert no ancient source text is exposed.
   const [briefDownload]=await Promise.all([
     page.waitForEvent("download",{timeout:15000}),
@@ -246,7 +237,7 @@ try {
   const briefPath=await briefDownload.path();
   if (!briefPath) throw new Error("Brief report download missing");
   const briefFile=await readFile(briefPath,"utf8");
-  if (!briefFile.includes("传统文化意象") || !briefFile.includes("可选反思练习") || !briefFile.includes("照片局部观察") ||
+  if (!briefFile.includes("虚构神谕") || !briefFile.includes("岁月的余烬") || !briefFile.includes("雾中未启之门") ||
       briefFile.includes("PDF 零起页") || briefFile.includes("古籍文化解读")) {
     throw new Error("Brief file contains detailed original sources or is missing life-reading sections");
   }
@@ -286,7 +277,7 @@ try {
     briefInsightCount: document.querySelectorAll(".reading-insights p").length,
     detailedCollapsed: !document.querySelector("details.source-details")?.open,
     historicalCards: document.querySelectorAll(".source-detail").length,
-    optionalReflection: document.querySelector(".life-reading-brief [aria-label=\"可选反思练习\"]")?.textContent || null,
+    optionalReflection: document.querySelector(".life-reading-brief [data-chapter=\"future\"]")?.textContent || null,
     historicalFrameworks: document.querySelectorAll(".framework-note").length,
     threeSectionsVisible: document.querySelectorAll(".three-sections-reading").length,
     threeSectionsParts: document.querySelectorAll(".three-sections-part").length,
@@ -364,7 +355,7 @@ try {
   }
   await page.getByRole("button", { name: "Switch language / 切换语言" }).click();
   const englishBriefText = await page.locator(".life-reading-brief").textContent();
-  if (!englishBriefText?.includes("Observed basis") || !englishBriefText?.includes("Optional reflection")) {
+  if (!englishBriefText?.includes("fictional oracle") || !englishBriefText?.includes("Beyond the mist")) {
     throw new Error("English brief report is missing the measured basis for its themes");
   }
   const englishObservations = await page.locator(".observation strong").allTextContents();

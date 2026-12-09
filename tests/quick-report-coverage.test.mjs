@@ -20,7 +20,7 @@ for(const [name,patch,expected] of scenarios) test("quick report: "+name,()=>{
  assert.ok(reading);
  assert.deepEqual(reading.featuredLinks.map(x=>x.cardId).sort(),[...expected].sort());
  assert.ok(reading.patternSummary.length>0);
- assert.ok(shortLifeReadingAsText(reading,language).includes(reading.patternSummary));
+ assert.ok(!shortLifeReadingAsText(reading,language).includes(reading.patternSummary));
  assert.equal(reading.lifeNarratives.length,expected.length);
  }
 });
@@ -32,8 +32,8 @@ test("public export uses a coherent cultural reading with a single optional refl
   const output=shortLifeReadingAsText(reading,language);
   const story=reading.publicStory;
   assert.deepEqual(story.cardIds,["MY25-NOSE-LONG-01","MY25-CHIN-WIDE-01"]);
-  for(const part of [...story.culture,story.recall,story.next])assert.equal(output.split(part).length-1,1);
-  assert.ok(output.indexOf(story.culture[0])<output.indexOf(story.recall));
+  for(const chapter of reading.oracle.chapters)assert.equal(output.split(chapter.text).length-1,1);
+  assert.deepEqual(reading.oracle.cardIds,story.cardIds);
  }
 });
 
@@ -47,7 +47,7 @@ test("public narrative includes third independent region, with exact matched sou
   for(const item of reading.lifeNarratives){
    const source=reading.sourceLinks.find(x=>x.cardId===item.sourceCardId);
    assert.equal(source.status,"related-observation");
-   assert.ok(output.includes(source.observation));
+   assert.ok(!output.includes(source.observation));
    assert.ok(reading.publicStory.cardIds.includes(item.sourceCardId));
   }
  }
@@ -76,7 +76,7 @@ test("public observation groups cover all implemented metrics exactly once",()=>
   assert.equal(reading.visibleGroups.flatMap(g=>g.observations).length,10);
   assert.equal(reading.lifeNarratives.length,0);
   const output=shortLifeReadingAsText(reading,language);
-  assert.ok(output.includes(language==="en"?"PHOTO DETAILS":"照片局部观察"));
+  assert.ok(!output.includes(language==="en"?"PHOTO DETAILS":"照片局部观察"));
   const uncertain=makeReading({status:"ok",message:"synthetic",descriptors:descriptors.map(d=>({...d,certainty:d.id==="eyes.spacing"?"borderline":d.id==="mouth.lip"?"unavailable":"clear",usable:d.id!=="nose.width"}))},language);
   const actual=uncertain.visibleGroups.flatMap(g=>g.observations.map(o=>o.id));
   assert.equal(actual.length,7);
@@ -112,4 +112,11 @@ test("MVP reflection bridges relate the selected symbols and uncertainty uses lo
  const d=Object.entries({...acceptance.baseline,...three.patch}).map(([id,[ratio,text]])=>({id,ratio,text,region:id,measurement:id,caveat:"synthetic",certainty:"clear"}));
  const story=makeReading({status:"ok",message:"synthetic",descriptors:d},"en").publicStory;
  assert.match(story.next,/long-term goal.*daily routine/);
+});
+
+test("oracle is clearly fictional, bilingual and excludes technical report content",()=>{
+ for(const f of acceptance.cases){
+ const descriptors=Object.entries({...acceptance.baseline,...f.patch}).map(([id,[ratio,text,certainty="clear"]])=>({id,ratio,text,certainty,usable:certainty!=="unavailable",region:id,measurement:id,caveat:"synthetic"}));
+ for(const lang of ["en","zh"]){const r=makeReading({status:"ok",message:"synthetic",descriptors},lang);const out=shortLifeReadingAsText(r,lang);assert.deepEqual(r.oracle.chapters.map(c=>c.id),["past","present","future"]);assert.deepEqual(r.oracle.cardIds,r.publicStory.cardIds);assert.match(out,lang==="en"?/fictional oracle/:/虚构神谕/);assert.doesNotMatch(out,/OBSERVED BASIS|PHOTO DETAILS|实验分类|形态依据|照片局部观察|PDF/);}
+ }
 });

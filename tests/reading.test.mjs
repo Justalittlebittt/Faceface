@@ -508,14 +508,14 @@ test("concise life reading is separated from detailed book citations and source 
     const reading=makeReading(ok,lang);
     const brief=shortLifeReadingAsText(reading,lang);
     assert.equal(reading.lifeNarratives.length, reading.featuredLinks.length);
-    assert.ok(brief.includes(lang==="en" ? "CULTURAL INTERPRETATION" : "传统文化意象"));
-    assert.ok(brief.includes(lang==="en" ? "OPTIONAL REFLECTION" : "可选反思练习"));
-    assert.ok(brief.includes(reading.publicStory.title));
-    assert.ok(brief.includes(lang==="en" ? "OBSERVED BASIS:" : "对应的形态依据："));
+    assert.equal(reading.oracle.chapters.length,3);
+    assert.ok(reading.oracle.chapters.every(c=>brief.includes(c.text)));
+    assert.ok(brief.includes(reading.oracle.title));
+    assert.doesNotMatch(brief,/OBSERVED BASIS|对应的形态依据|PHOTO DETAILS|照片局部观察/);
     for (const item of reading.lifeNarratives) {
       const evidence = reading.featuredLinks.find(link => link.cardId === item.sourceCardId);
       assert.ok(evidence);
-      assert.ok(brief.includes(evidence.observation));
+      assert.ok(reading.oracle.cardIds.includes(evidence.cardId));
     }
     assert.doesNotMatch(brief, /source_url|Wenming Press|PDF zero-based page|扫描 PDF 零起页|原书位置|出典|《麻衣相法》/);
     const detailed=readingAsText(reading,lang);
@@ -535,7 +535,7 @@ test("past and future interpretations are explicitly uncertain and never claim v
     }
     const text=shortLifeReadingAsText(reading,lang);
     assert.doesNotMatch(text,/We know you|It is proven|You definitely experienced|我们证明了|你一定经历过/);
-    assert.match(text,lang==="en" ? /not a factual account/i : /不代表已知晓你的过往/);
+    assert.match(text,lang==="en" ? /not a reading of your actual personality/i : /并非对你真实性格/);
   }
 });
 
@@ -546,7 +546,7 @@ test("no matching photographed shape produces no fabricated historical personal 
   assert.equal(reading.featuredLinks.length,0);
   assert.equal(reading.lifeNarratives.length,0);
   const short=shortLifeReadingAsText(reading,"en");
-  assert.match(short,/will not invent one/i);
+  assert.match(short,/no particular character is assigned/i);
   assert.doesNotMatch(short,/LOOKING BACK \(POSSIBILITY\)/);
 });
 
@@ -586,7 +586,7 @@ test("historical outcomes remain archived even when photo does not match their s
 
 test("public optional reflection has a general fallback without inventing a match",()=>{
  const neutral={...ok,descriptors:descriptors.map(d=>({...d,usable:false}))};
- for(const lang of ["zh","en"]){const r=makeReading(neutral,lang);assert.equal(r.lifeNarratives.length,0);assert.equal(r.culturalPrompts.length,1);assert.equal(r.culturalPrompts[0].kind,"general-reflection");assert.ok(shortLifeReadingAsText(r,lang).includes(r.publicStory.recall));}
+ for(const lang of ["zh","en"]){const r=makeReading(neutral,lang);assert.equal(r.lifeNarratives.length,0);assert.equal(r.culturalPrompts.length,1);assert.equal(r.culturalPrompts[0].kind,"general-reflection");assert.ok(shortLifeReadingAsText(r,lang).includes(r.oracle.chapters[0].text));}
 });
 test("matched optional reflection remains cultural rather than a personal claim",()=>{
  const r=makeReading(ok,"en");assert.ok(r.culturalPrompts.length);assert.ok(r.culturalPrompts.every(p=>p.kind==="matched-symbolism"));assert.equal(new Set(r.culturalPrompts.map(p=>p.topicId)).size,r.culturalPrompts.length);

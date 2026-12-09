@@ -54,6 +54,7 @@ export default function App() {
   const [phase, setPhase] = useState<Phase>("idle");
   const [entered, setEntered] = useState(false);
   const [transitioning, setTransitioning] = useState(false);
+  const [photoFog, setPhotoFog] = useState<"idle"|"cover"|"reveal">("idle");
   const sceneTimer = useRef<number | null>(null);
   const sceneHeading = useRef<HTMLHeadingElement>(null);
   const reportHeading = useRef<HTMLHeadingElement>(null);
@@ -90,6 +91,7 @@ export default function App() {
       reportHeading.current?.scrollIntoView({ block: "start", behavior: "instant" });
     }
   }, [phase, analysis]);
+  useEffect(()=>{if(photoFog!=="reveal")return; const timer=window.setTimeout(()=>setPhotoFog("idle"),700);return()=>window.clearTimeout(timer);},[photoFog]);
   const reading = analysis ? makeReading(analysis, language) : null;
   const observations = analysis?.descriptors.map(d => localizeDescriptor(d, language)) ?? [];
   const comparison = comparisonBaseline && analysis
@@ -113,6 +115,7 @@ export default function App() {
   }, []);
 
   const reset = () => {
+    setPhotoFog("idle");
     requestRef.current += 1;
     stopCamera();
     setPhase("idle");
@@ -153,6 +156,7 @@ export default function App() {
   // Mobile browsers can otherwise leave the camera active while switching apps.
   useEffect(() => {
     const discardOnLeave = () => {
+      setPhotoFog("idle");
       requestRef.current += 1;
       stopCamera();
       const canvas = canvasRef.current;
@@ -356,10 +360,13 @@ export default function App() {
   // same browser-only landmark inference and descriptive report path.
   const analyzeCanvas = async (canvas: HTMLCanvasElement) => {
     stopCamera();
+    const animateFog = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if(animateFog) setPhotoFog("cover");
     setPhase("analyzing");
     setError("");
     const request = ++requestRef.current;
     const modelStart = performance.now();
+    const fogReady = animateFog ? new Promise<void>(resolve=>window.setTimeout(resolve,850)) : Promise.resolve();
     try {
       const model = await loadLandmarker();
       const modelMs = performance.now() - modelStart;
@@ -374,12 +381,16 @@ export default function App() {
       const result = model.detect(canvas);
       const inferenceMs = performance.now() - inferenceStart;
       if (request !== requestRef.current) return;
+      await fogReady;
+      if(request!==requestRef.current)return;
+      if(animateFog)setPhotoFog("reveal");
       setTiming({ modelMs: Math.round(modelMs), inferenceMs: Math.round(inferenceMs) });
       setReportMode("brief");
       setAnalysis(describeLandmarks(result.faceLandmarks, { width: canvas.width, height: canvas.height }));
       setPhase("result");
     } catch (cause) {
       if (request !== requestRef.current) return;
+      setPhotoFog("idle");
       setError(cause instanceof Error ? t(language, "modelFailure") + ": " + cause.message : t(language, "modelUnknown"));
       setPhase("result");
     }
@@ -618,36 +629,17 @@ export default function App() {
                 {reading && (
                   <div className="life-reading-brief" aria-label={language === "en" ? "Short life reading" : "简要面相解读"}>
                     <div className="life-reading-intro">
-                      <span>{language==="en"?"A CULTURAL READING":"传统文化意象解读"}</span>
-                      <h3>{reading.publicStory.title}</h3>
-                      <p>{language==="en"?"A cultural interpretation, not a factual account of your past or a prediction of your future.":"传统文化意象解读，不代表已知晓你的过往，也不预测未来。"}</p>
+                      <span>{language==="en"?"THE ORACLE":"神谕"}</span>
+                      <h3>{reading.oracle.title}</h3>
+                      <p>{reading.oracle.notice}</p>
                     </div>
-                    <section className="life-reading-segment life-reading-basis" aria-label={language==="en"?"Your visible features":"你的面部形态"}>
-                      <h4>{language==="en"?"Your visible features":"你的面部形态"}</h4>
-                      <p>{reading.patternSummary}</p>
-                      {reading.publicStory.observed.length>0&&<div className="life-reading-segment">
-                        <h5>{language==="en"?"Observed basis":"对应的形态依据"}</h5>
-                        {reading.publicStory.observed.map((item,i)=><p key={i}>{item}</p>)}
-                      </div>}
-                      {reading.publicStory.uncertainty&&<p>{reading.publicStory.uncertainty}</p>}
-                    </section>
-                    <section className="life-chapter cultural-story">
-                      <h4>{language==="en"?"Cultural interpretation":"传统文化意象"}</h4>
-                      {reading.publicStory.culture.map((item,i)=><div className="life-chapter-theme" key={i}><p>{item}</p></div>)}
-                    </section>
-                    <section className="life-reading-segment" aria-label={language==="en"?"Optional reflection":"可选反思练习"}>
-                      <h4>{language==="en"?"Optional reflection":"可选反思练习"}</h4>
-                      <p>{reading.publicStory.recall}</p><p>{reading.publicStory.next}</p>
-                    </section>
-                    {reading.visibleGroups.length > 0 && <details className="life-reading-segment visible-feature-details">
-                      <summary>{language === "en" ? "Explore your visible features" : "展开全部可见形态"}</summary>
-                      <div className="visible-feature-grid">
-                        {reading.visibleGroups.map(group => <section key={group.id} className="visible-feature-group">
-                          <h5>{group.title}</h5>
-                          {group.observations.map(item => <p key={item.id} data-metric={item.id}>{item.text}</p>)}
-                        </section>)}
-                      </div>
-                    </details>}
+                    <div className="life-reading-chapters">
+                      {reading.oracle.chapters.map((chapter,i)=><section className="life-chapter" data-chapter={chapter.id} key={chapter.id}>
+                        <span className="life-reading-number">{["Ⅰ","Ⅱ","Ⅲ"][i]}</span>
+                        <h4>{chapter.heading}</h4>
+                        <div className="life-chapter-theme"><p>{chapter.text}</p></div>
+                      </section>)}
+                    </div>
                   </div>
                 )}
                 {reportMode === "detailed" && (<>
@@ -914,6 +906,7 @@ export default function App() {
         </div>
       </main>
       <div className="scene-veil" aria-hidden="true"><div className="scene-fog-core" /><div className="scene-fog-bank scene-fog-bank--left" /><div className="scene-fog-bank scene-fog-bank--right" /><div className="scene-fog-bank scene-fog-bank--near" /></div>
+      {photoFog!=="idle"&&<div className={"photo-fog photo-fog--"+photoFog} aria-hidden="true"><div className="scene-fog-core"/><div className="scene-fog-bank scene-fog-bank--left"/><div className="scene-fog-bank scene-fog-bank--right"/><div className="scene-fog-bank scene-fog-bank--near"/></div>}
       <footer><span>{t(language, "footer")}</span><a href="./privacy.html">{t(language, "privacyLink")}</a></footer>
     </div>
   );
