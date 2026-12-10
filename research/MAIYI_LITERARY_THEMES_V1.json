@@ -1,0 +1,921 @@
+{
+  "schema": "maiyi-literary-theme-research-v1",
+  "date": "2026-12-10",
+  "stage": "phase2_editorial_grouping_complete_for_phase3",
+  "input": {
+    "ledger_path": "research/MAIYI_TEMPERAMENT_EXCERPTS_V1.json",
+    "ledger_commit": "035a69be349c53dc33caa4827867bd008c69b33f",
+    "ledger_blob_sha": "caf37ed12dbeeb81a72a286b88f85bcd117be65e",
+    "record_ids": [
+      "MY1925-T-024",
+      "MY1925-T-084",
+      "MY1925-T-085",
+      "MY1925-T-086",
+      "MY1925-T-087",
+      "MY1925-T-088",
+      "MY1925-T-089",
+      "MY1925-T-090",
+      "MY1925-T-091",
+      "MY1925-T-092",
+      "MY1925-T-093",
+      "MY1925-T-095",
+      "MY1925-T-096",
+      "MY1925-T-117",
+      "MY1925-T-118",
+      "MY1925-T-119",
+      "MY1925-T-121",
+      "MY1925-T-122",
+      "MY1925-T-123",
+      "MY1925-T-125",
+      "MY1925-T-138",
+      "MY1925-T-171",
+      "MY1925-T-172",
+      "MY1925-T-173",
+      "MY1925-T-175",
+      "MY1925-T-189"
+    ],
+    "source_edition": "项目登记1925年文明书局秦慎安校勘本",
+    "excluded": "all other records and isolated readings; no new source verification in this batch"
+  },
+  "method": "Use literal semantic clauses from selected evidence; group by the object of discussion (inner state, capacity, encounter, action, principle, speech, expression); keep parallel clauses distinct; retain imagery, context and limits; commentary sharing a passage does not count as independent corroboration. Names are modern editorial labels, not a classification claimed by the historical book.",
+  "themes": [
+    {
+      "id": "T01",
+      "name": "安定自持",
+      "name_en": "Inner steadiness",
+      "status": "working_theme",
+      "definition": "原文以安神、自安及面对得失喜怒时心气不乱为共同主题。",
+      "distinction": "重心是内在稳定，不等于压抑情绪、对现实逆境毫无忧虑或固执；原文安不愚明确保留变通边界。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-085",
+          "context_packet_id": "MY1925-CONTEXT-14",
+          "quote": "能安其神",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 39,
+          "volume": "卷一",
+          "section": "論神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-088",
+          "context_packet_id": "MY1925-CONTEXT-02",
+          "quote": "喜怒不動其心",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 42,
+          "volume": "卷一",
+          "section": "論神有餘（續）",
+          "printed_page": 29,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-088",
+          "context_packet_id": "MY1925-CONTEXT-02",
+          "quote": "萬態紛錯於前而心常一",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 42,
+          "volume": "卷一",
+          "section": "論神有餘（續）",
+          "printed_page": 29,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-090",
+          "context_packet_id": "MY1925-CONTEXT-03",
+          "quote": "得失不足以暴其氣。喜怒不足以驚其神",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 45,
+          "volume": "卷一",
+          "section": "論氣",
+          "printed_page": 32,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-138",
+          "context_packet_id": "MY1925-CONTEXT-08",
+          "quote": "吾能自安物不能擾",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 143,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·總訣第五（續）",
+          "printed_page": 44,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-089",
+          "context_packet_id": "MY1925-CONTEXT-15",
+          "quote": "神定於內",
+          "role": "support",
+          "scan_file": 1,
+          "pdf_index": 44,
+          "volume": "卷一",
+          "section": "論聲（續）",
+          "printed_page": 31,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-084",
+          "context_packet_id": "MY1925-CONTEXT-13",
+          "quote": "安詳若太山",
+          "role": "imagery",
+          "scan_file": 1,
+          "pdf_index": 39,
+          "volume": "卷一",
+          "section": "五形象說（土，續）",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-118",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "安不愚",
+          "role": "boundary",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-175",
+          "context_packet_id": "MY1925-CONTEXT-09",
+          "quote": "若處困窮之間不憂愁而反溫和者",
+          "role": "historical_context_only",
+          "scan_file": 2,
+          "pdf_index": 61,
+          "pdf_index_end": 61,
+          "volume": "卷五",
+          "section": "卷五正文及注文（未见另题）",
+          "printed_page": 5,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ],
+      "context_count": 7,
+      "evidence_record_count": 8
+    },
+    {
+      "id": "T02",
+      "name": "寬容有度",
+      "name_en": "Breadth and measure",
+      "status": "working_theme",
+      "definition": "能容、量宽、器宏和气宽共同构成容纳与度量主题，湖海大舟为文学比喻。",
+      "distinction": "容纳的范围与待人温和的方式不同；不把宽等同于软弱、纵容或没有原则。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-086",
+          "context_packet_id": "MY1925-CONTEXT-01",
+          "quote": "器宏則能容",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 41,
+          "volume": "卷一",
+          "section": "論神（續）",
+          "printed_page": 28,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-090",
+          "context_packet_id": "MY1925-CONTEXT-03",
+          "quote": "於德為有容於量為有度",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 45,
+          "volume": "卷一",
+          "section": "論氣",
+          "printed_page": 32,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-092",
+          "context_packet_id": "MY1925-CONTEXT-04",
+          "quote": "其氣寬可以容物",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 46,
+          "volume": "卷一",
+          "section": "論氣（續）",
+          "printed_page": 33,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-095",
+          "context_packet_id": "MY1925-CONTEXT-23",
+          "quote": "虛受若重湖",
+          "role": "imagery",
+          "scan_file": 1,
+          "pdf_index": 47,
+          "volume": "卷一",
+          "section": "論氣（詩）",
+          "printed_page": 34,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-096",
+          "context_packet_id": "MY1925-CONTEXT-24",
+          "quote": "其量如滄海。其器如萬斛之舟",
+          "role": "imagery",
+          "scan_file": 1,
+          "pdf_index": 10,
+          "volume": "卷首圖說",
+          "section": "觀人八法·二曰厚",
+          "printed_page": 9,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=11",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-175",
+          "context_packet_id": "MY1925-CONTEXT-09",
+          "quote": "必量寬",
+          "role": "historical_context_only",
+          "scan_file": 2,
+          "pdf_index": 61,
+          "pdf_index_end": 61,
+          "volume": "卷五",
+          "section": "卷五正文及注文（未见另题）",
+          "printed_page": 5,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ],
+      "context_count": 5,
+      "evidence_record_count": 6
+    },
+    {
+      "id": "T03",
+      "name": "溫和通達",
+      "name_en": "Gentleness in encounter",
+      "status": "working_theme",
+      "definition": "气和接物、和而不暴及襟怀洒落所表达的平和待物与开阔处世意象。",
+      "distinction": "此处通达指接物和襟怀，不主张认知能力、圆滑社交或回避冲突；和不弱划定刚柔边界。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-089",
+          "context_packet_id": "MY1925-CONTEXT-15",
+          "quote": "氣和於外。然後可以接物",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 44,
+          "volume": "卷一",
+          "section": "論聲（續）",
+          "printed_page": 31,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-092",
+          "context_packet_id": "MY1925-CONTEXT-04",
+          "quote": "和可以接物",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 46,
+          "volume": "卷一",
+          "section": "論氣（續）",
+          "printed_page": 33,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-093",
+          "context_packet_id": "MY1925-CONTEXT-04",
+          "quote": "和而不暴",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 46,
+          "volume": "卷一",
+          "section": "論氣（續）",
+          "printed_page": 33,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-121",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "和不弱",
+          "role": "boundary",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-172",
+          "context_packet_id": "MY1925-CONTEXT-22",
+          "quote": "作事襟懷灑落",
+          "role": "support",
+          "scan_file": 2,
+          "pdf_index": 58,
+          "pdf_index_end": 58,
+          "volume": "卷五",
+          "section": "卷五正文及注文（未见另题）",
+          "printed_page": 2,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-173",
+          "context_packet_id": "MY1925-CONTEXT-22",
+          "quote": "乃襟懷灑落",
+          "role": "commentary_same_passage",
+          "scan_file": 2,
+          "pdf_index": 58,
+          "pdf_index_end": 58,
+          "volume": "卷五",
+          "section": "卷五正文及注文（未见另题）",
+          "printed_page": 2,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ],
+      "context_count": 4,
+      "evidence_record_count": 6
+    },
+    {
+      "id": "T04",
+      "name": "剛毅有節",
+      "name_en": "Firmness with restraint",
+      "status": "working_theme",
+      "definition": "临事刚毅、刚可制物以及刚不孤、怒不争的相互制约，表现文学中的刚强而有节。",
+      "distinction": "刚毅是临事的坚定而非内心平静，也不等同于强势、孤僻或好争。原书古代褒贬不作现实评价。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-087",
+          "context_packet_id": "MY1925-CONTEXT-02",
+          "quote": "臨事剛毅",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 42,
+          "volume": "卷一",
+          "section": "論神有餘（續）",
+          "printed_page": 29,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-092",
+          "context_packet_id": "MY1925-CONTEXT-04",
+          "quote": "剛可以制物",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 46,
+          "volume": "卷一",
+          "section": "論氣（續）",
+          "printed_page": 33,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-123",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "剛不孤",
+          "role": "boundary",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-122",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "怒不爭",
+          "role": "boundary",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-121",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "和不弱",
+          "role": "boundary",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ],
+      "context_count": 3,
+      "evidence_record_count": 5
+    },
+    {
+      "id": "T05",
+      "name": "守正重義",
+      "name_en": "Integrity and principle",
+      "status": "working_theme",
+      "definition": "信义、荣辱不易其操及正可理物形成操守与原则的文学主题。",
+      "distinction": "不把守正等同于情绪稳定、刚强或某种政治伦理；不推断任何读者的真实诚信。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-084",
+          "context_packet_id": "MY1925-CONTEXT-13",
+          "quote": "信義重人間",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 39,
+          "volume": "卷一",
+          "section": "五形象說（土，續）",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-088",
+          "context_packet_id": "MY1925-CONTEXT-02",
+          "quote": "榮辱不易其操",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 42,
+          "volume": "卷一",
+          "section": "論神有餘（續）",
+          "printed_page": 29,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-092",
+          "context_packet_id": "MY1925-CONTEXT-04",
+          "quote": "正可以理物",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 46,
+          "volume": "卷一",
+          "section": "論氣（續）",
+          "printed_page": 33,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-189",
+          "context_packet_id": "MY1925-CONTEXT-30",
+          "quote": "所養之氣。是集義而生之氣也",
+          "role": "cultivation_context",
+          "scan_file": 1,
+          "pdf_index": 142,
+          "pdf_index_end": 143,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·總訣第五（續）",
+          "printed_page": 43,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=143",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ],
+      "context_count": 4,
+      "evidence_record_count": 4
+    },
+    {
+      "id": "T06",
+      "name": "慎言有序",
+      "name_en": "Measured and ordered speech",
+      "status": "working_theme",
+      "definition": "口德、不妄发与语言有伦序共同指向言语的分寸及条理。",
+      "distinction": "慎言不是少言、沉默、内向，也不是评价智力或道德等级；表达的条理与显隐程度分别整理。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-024",
+          "context_packet_id": "MY1925-CONTEXT-16",
+          "quote": "端厚不妄誕謂之口德",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 84,
+          "volume": "卷二",
+          "section": "相口",
+          "printed_page": 37,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-088",
+          "context_packet_id": "MY1925-CONTEXT-02",
+          "quote": "言不妄發",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 42,
+          "volume": "卷一",
+          "section": "論神有餘（續）",
+          "printed_page": 29,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-171",
+          "context_packet_id": "MY1925-CONTEXT-21",
+          "quote": "語言貴乎有倫序",
+          "role": "core",
+          "scan_file": 2,
+          "pdf_index": 57,
+          "pdf_index_end": 57,
+          "volume": "卷五",
+          "section": "卷五正文及注文（未见另题）",
+          "printed_page": 1,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ],
+      "context_count": 3,
+      "evidence_record_count": 3
+    },
+    {
+      "id": "T07",
+      "name": "藏發有度",
+      "name_en": "Balance of concealment and expression",
+      "status": "provisional_single_context",
+      "definition": "藏不晦与发不露是同一篇章对显隐的两项互补界定。",
+      "distinction": "不把藏解释为心机、秘密或内向，不把发解释为外向或领导欲；只有单一上下文包，不将其证据强度与前六组等同。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-117",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "藏不晦。藏者不露也。晦者無神也",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-119",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "發不露。發者發揚也。露者輕佻也",
+          "role": "core",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ],
+      "context_count": 1,
+      "evidence_record_count": 2
+    }
+  ],
+  "cross_cutting": [
+    {
+      "id": "C01",
+      "name": "修養而非天定",
+      "meaning": "善养、善御、心好与集义属于修养思想层面的共同背景，不单列为性格底色，不作预测。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-091",
+          "context_packet_id": "MY1925-CONTEXT-04",
+          "quote": "君子則善養其材。善御其德",
+          "role": "cross_cutting",
+          "scan_file": 1,
+          "pdf_index": 46,
+          "volume": "卷一",
+          "section": "論氣（續）",
+          "printed_page": 33,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-125",
+          "context_packet_id": "MY1925-CONTEXT-07",
+          "quote": "俱好不如心好",
+          "role": "cross_cutting",
+          "scan_file": 1,
+          "pdf_index": 129,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·總訣第一（續）",
+          "printed_page": 30,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=130",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-189",
+          "context_packet_id": "MY1925-CONTEXT-30",
+          "quote": "所養之氣。是集義而生之氣也",
+          "role": "cross_cutting",
+          "scan_file": 1,
+          "pdf_index": 142,
+          "pdf_index_end": 143,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·總訣第五（續）",
+          "printed_page": 43,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=143",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "識與清",
+      "meaning": "识高能晓、清可表物具有与气量不同的原义；保留独立语义节点，当前不扩张为洞察力、聪明或判断力型人物。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-086",
+          "context_packet_id": "MY1925-CONTEXT-01",
+          "quote": "識高則能曉而心乃靈",
+          "role": "unexpanded",
+          "scan_file": 1,
+          "pdf_index": 41,
+          "volume": "卷一",
+          "section": "論神（續）",
+          "printed_page": 28,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-092",
+          "context_packet_id": "MY1925-CONTEXT-04",
+          "quote": "清可以表物",
+          "role": "unexpanded",
+          "scan_file": 1,
+          "pdf_index": 46,
+          "volume": "卷一",
+          "section": "論氣（續）",
+          "printed_page": 33,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "name": "安與變通",
+      "meaning": "安不愚的原文同时约束安定与不变通；有明确边界而缺少独立的通变主题上下文，暂不单列底色。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-118",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "愚者不變通也",
+          "role": "unexpanded",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "themes": [
+        "T01",
+        "T05"
+      ],
+      "kind": "distinguish",
+      "note": "同段的喜怒不动与荣辱不易其操分别指向内在稳定、操守，不能并为同一概念。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-088",
+          "context_packet_id": "MY1925-CONTEXT-02",
+          "quote": "喜怒不動其心榮辱不易其操",
+          "role": "contrast",
+          "scan_file": 1,
+          "pdf_index": 42,
+          "volume": "卷一",
+          "section": "論神有餘（續）",
+          "printed_page": 29,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ]
+    },
+    {
+      "themes": [
+        "T02",
+        "T03"
+      ],
+      "kind": "distinguish",
+      "note": "容物与接物在论气中并列，前者指容量，后者指相接方式；不是同义重复。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-092",
+          "context_packet_id": "MY1925-CONTEXT-04",
+          "quote": "其氣寬可以容物。和可以接物",
+          "role": "contrast",
+          "scan_file": 1,
+          "pdf_index": 46,
+          "volume": "卷一",
+          "section": "論氣（續）",
+          "printed_page": 33,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ]
+    },
+    {
+      "themes": [
+        "T03",
+        "T04"
+      ],
+      "kind": "complement_with_boundary",
+      "note": "和不弱、刚不孤、怒不争保留温和与坚定的互相制约；不设数值轴、不认为二者互斥。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-121",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "和不弱",
+          "role": "contrast",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-123",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "剛不孤",
+          "role": "contrast",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-122",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "怒不爭",
+          "role": "contrast",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ]
+    },
+    {
+      "themes": [
+        "T01",
+        "T04"
+      ],
+      "kind": "distinguish",
+      "note": "临事刚毅与心常一同属论神有余的不同语义，不因并列即推出固定共现关系。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-087",
+          "context_packet_id": "MY1925-CONTEXT-02",
+          "quote": "臨事剛毅",
+          "role": "contrast",
+          "scan_file": 1,
+          "pdf_index": 42,
+          "volume": "卷一",
+          "section": "論神有餘（續）",
+          "printed_page": 29,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-088",
+          "context_packet_id": "MY1925-CONTEXT-02",
+          "quote": "萬態紛錯於前而心常一",
+          "role": "contrast",
+          "scan_file": 1,
+          "pdf_index": 42,
+          "volume": "卷一",
+          "section": "論神有餘（續）",
+          "printed_page": 29,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ]
+    },
+    {
+      "themes": [
+        "T06",
+        "T07"
+      ],
+      "kind": "distinguish",
+      "note": "慎言与言语条理不是藏发；后者指显隐适度。两组可并存，不推导沉默或多言。",
+      "evidence": [
+        {
+          "record_id": "MY1925-T-024",
+          "context_packet_id": "MY1925-CONTEXT-16",
+          "quote": "端厚不妄誕謂之口德",
+          "role": "contrast",
+          "scan_file": 1,
+          "pdf_index": 84,
+          "volume": "卷二",
+          "section": "相口",
+          "printed_page": 37,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-171",
+          "context_packet_id": "MY1925-CONTEXT-21",
+          "quote": "語言貴乎有倫序",
+          "role": "contrast",
+          "scan_file": 2,
+          "pdf_index": 57,
+          "pdf_index_end": 57,
+          "volume": "卷五",
+          "section": "卷五正文及注文（未见另题）",
+          "printed_page": 1,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-117",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "藏不晦",
+          "role": "contrast",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        },
+        {
+          "record_id": "MY1925-T-119",
+          "context_packet_id": "MY1925-CONTEXT-05",
+          "quote": "發不露",
+          "role": "contrast",
+          "scan_file": 1,
+          "pdf_index": 125,
+          "volume": "卷三",
+          "section": "達磨祖師相訣秘傳·第一法相主神",
+          "printed_page": 26,
+          "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+        }
+      ]
+    }
+  ],
+  "held_semantics": [
+    {
+      "record_id": "MY1925-T-084",
+      "quote": "心謀難測度",
+      "reason": "原诗中的另一语义，语义未充分展开，不据此推导深谋、善隐藏、心机。"
+    },
+    {
+      "record_id": "MY1925-T-084",
+      "quote": "端厚仍深重",
+      "reason": "保留敦厚意象；与安详、信义同诗，但不新增缺乏独立结构的底色。"
+    },
+    {
+      "record_id": "MY1925-T-175",
+      "quote": "不憂愁而反溫和者",
+      "reason": "困穷注文含旧式命运判断，不能要求读者不忧愁或保证走出困境；仅历史上下文。"
+    }
+  ],
+  "coverage": {
+    "selected_records": 26,
+    "accounted_records": 26,
+    "working_themes": 6,
+    "provisional_themes": 1
+  },
+  "scope_limits": {
+    "same_editor_only": true,
+    "independent_source_review": false,
+    "user_report_approval": false,
+    "report_gate_passed": false,
+    "exhaustive_personality_taxonomy": false,
+    "photo_mapping": false,
+    "behavior_expansion": false,
+    "runtime_implementation": false,
+    "note": "Internal study of fictional literary motifs only. No person is assessed from appearance; no personal traits, history or future inferred. No behavioral fields, advantages/weaknesses, scoring or report content constructed here."
+  },
+  "next": "Phase 3: per theme inspect source passages and search the existing historical ledger for specific missing fields before any explicitly labeled modern literary supplementation; do not revive unverified or historical disparaging passages as personal judgments."
+}
