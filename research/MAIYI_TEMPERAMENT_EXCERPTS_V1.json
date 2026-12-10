@@ -176,7 +176,8 @@
     "第七批（2026-12-10）核实第二册馆藏元数据与原始PDF（115页），实际视觉查看0–23号扫描页，0为下册封面，1–23为卷四《麻衣先生石室神異賦》及注文。新增10条历史语汇摘录，其中第五、六页心量必重而不輕也跨页，单独标明终止页。未摘录页面仍不可判为没有材料；多为传统吉凶、形貌、寿夭、气色等论述，未将它们转换为人格判断。区分赋文与注文；原文圈点未全量录入，非独立校勘。新增scan_file以明确两册来源；原source_pdf及pages_read_zero_based仍只指第一册，第二册独立使用second_scan。counts.pages_read自此为两册合计，remaining_in_this_pdf仍指第一册。",
     "第八批2026-12-10实际成功打开第二册24、26、28–32、35–42、44号扫描页共16页（从0编号）。25、27、33、34、43、45截图报错，前两页重复尝试仍失败；不计入阅读。卷四神異賦及注文，多数为传统气色、疾病、寿夭、吉凶叙述；仅新增10条可辨的品性/处世历史摘录。其余页未新增不等于无相关信息。41号注文中性情与诚信并列处需复读，不扩大摘录。原文完整条件及独立校勘仍未完成。",
     "第九批2026-12-10实际视觉查看下册33、43、45、46–68号共26个新增扫描页。补回上批3个失败页；25、27、34仍失败，69新失败。卷四56号结束，卷五57号首页，印刷页重置。新增17条历史短摘录，优先记录57–58、61号言语条理、襟怀与困穷时态度的论述；部分历史贬抑与性别化伦理仅保留内部史料。未摘录的页多为传统吉凶、五行形局、僧道相等，不等于无信息。未独立校勘及完整条件转录，未归并底色。",
-    "第十批2026-12-10实际通过PDF截图视觉查看下册69–114号全部46个新页，89号初次截图失败后成功重试，69号旧失败页亦恢复。25、27、34两次截图尝试均报错，馆藏原文件链接重新打开仍失败；容器下载因域名解析失败未能取得PDF，三页不计阅读。卷五72号起金鎖賦、73号起銀匙歌、76号起相形氣色賦（新增）；79号至111号主体为传统气色与吉凶、疾病等论述，不硬凑品性条目。新增9条历史摘录，保留70、71号心相与利人论述的传统善恶报应语境，以及111号作者论通变的语境；不将形貌当作人格、能力、健康、命运证据。原书圈点转为句号；非独立校勘。"
+    "第十批2026-12-10实际通过PDF截图视觉查看下册69–114号全部46个新页，89号初次截图失败后成功重试，69号旧失败页亦恢复。25、27、34两次截图尝试均报错，馆藏原文件链接重新打开仍失败；容器下载因域名解析失败未能取得PDF，三页不计阅读。卷五72号起金鎖賦、73号起銀匙歌、76号起相形氣色賦（新增）；79号至111号主体为传统气色与吉凶、疾病等论述，不硬凑品性条目。新增9条历史摘录，保留70、71号心相与利人论述的传统善恶报应语境，以及111号作者论通变的语境；不将形貌当作人格、能力、健康、命运证据。原书圈点转为句号；非独立校勘。",
+    "第十一批同一编辑视觉复读第一册14个既有扫描页（42、45、46、53、54、62、63、73、79、90、91、95、100、125），纠正两条上下文待核记录，七候选中三条确认字面并新增摘录、一条因古义不明排除、三条仍待核；复读关键篇章13条。保留修订前字段及候选处置记录，非独立校勘。下册25、27、34号PDF截图和500px逐页缩略图均失败，未增加阅读覆盖。"
   ],
   "records": [
     {
@@ -187,11 +188,12 @@
       "section": "相目（诗前正文）",
       "excerpt": "所作甚分明",
       "literal_topic": "处事分明",
-      "context_note": "正文承前，局部段落界限待继续读前页；不独立确认完整条件。",
-      "status": "context_pending",
+      "context_note": "63号扫描页正文原句明确，前一句为传统眼部条件，后接另一条件与子孙断语。原书仅文化史，不可据该条件判断现实处事能力。",
+      "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=64",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-002",
@@ -493,13 +495,14 @@
       "printed_page": 26,
       "volume": "卷二",
       "section": "相目·燕目",
-      "excerpt": "而有信機巧",
-      "literal_topic": "信、机巧",
-      "context_note": "原句前后还有口部及眼部多项叙述；不是眼形单条件，短语断句待复核。",
-      "status": "context_pending",
+      "excerpt": "而有信",
+      "literal_topic": "信",
+      "context_note": "73号燕目图下末段，“而有信”后有圈点，下一句以“機巧”开头并述徒劳衣食。不得合并为一个品性断语；历史图说条件不用于现实人格推断。",
+      "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=74",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-024",
@@ -1391,11 +1394,12 @@
       "section": "論神有餘（續）",
       "excerpt": "臨事剛毅",
       "literal_topic": "临事刚毅",
-      "context_note": "承41页论神有余，原段还比喻立、坐、行止；不把外貌当性格证据。",
+      "context_note": "承41页论神有余，原段还比喻立、坐、行止；不把外貌当性格证据。 复读42号，原段有姿态比喻及神有餘、传统吉凶总结；不得脱离语境把品性当个体判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-088",
@@ -1405,11 +1409,12 @@
       "section": "論神有餘（續）",
       "excerpt": "言不妄發性不妄躁。喜怒不動其心榮辱不易其操。萬態紛錯於前而心常一。",
       "literal_topic": "慎言、不妄躁、喜怒与荣辱、持守",
-      "context_note": "连续句保留原书语序及圈点，前文含姿态比喻，后文总结神有余并混有传统吉凶；不可用于个人推断。",
+      "context_note": "连续句保留原书语序及圈点，前文含姿态比喻，后文总结神有余并混有传统吉凶；不可用于个人推断。 复读42号，原段有姿态比喻及神有餘、传统吉凶总结；不得脱离语境把品性当个体判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-089",
@@ -1433,11 +1438,12 @@
       "section": "論氣",
       "excerpt": "得失不足以暴其氣。喜怒不足以驚其神。則於德為有容於量為有度。",
       "literal_topic": "得失、喜怒、有容、有度",
-      "context_note": "正文由神安气静转入得失喜怒与德量，末句有传统福寿判断；此处仅研究修养语境。",
+      "context_note": "正文由神安气静转入得失喜怒与德量，末句有传统福寿判断；此处仅研究修养语境。 复读45–46号，原段为论气，连接传统形神气论及君子小人、福寿叙述；非现代心理证据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-091",
@@ -1447,11 +1453,12 @@
       "section": "論氣（續）",
       "excerpt": "君子則善養其材。善御其德。又善治其器。善御其馬。",
       "literal_topic": "养材、御德",
-      "context_note": "前文形犹林、神犹工、声犹器、气犹马的比喻，保留修养语境；不是现代人格测量。",
+      "context_note": "前文形犹林、神犹工、声犹器、气犹马的比喻，保留修养语境；不是现代人格测量。 复读45–46号，原段为论气，连接传统形神气论及君子小人、福寿叙述；非现代心理证据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-092",
@@ -1461,11 +1468,12 @@
       "section": "論氣（續）",
       "excerpt": "其氣寬可以容物。和可以接物。剛可以制物。清可以表物。正可以理物。",
       "literal_topic": "宽、和、刚、清、正",
-      "context_note": "连续正文保留五项并列，后文以不宽不和不刚不清不正作对照；不提前归并主题。",
+      "context_note": "连续正文保留五项并列，后文以不宽不和不刚不清不正作对照；不提前归并主题。 复读45–46号，原段为论气，连接传统形神气论及君子小人、福寿叙述；非现代心理证据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-093",
@@ -1475,11 +1483,12 @@
       "section": "論氣（續）",
       "excerpt": "氣長而舒。和而不暴。",
       "literal_topic": "舒、和、不暴",
-      "context_note": "承前文对照，原书连接君子小人及福寿等级；仅保留历史修养语汇。",
+      "context_note": "承前文对照，原书连接君子小人及福寿等级；仅保留历史修养语汇。 复读45–46号，原段为论气，连接传统形神气论及君子小人、福寿叙述；非现代心理证据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-094",
@@ -1811,11 +1820,12 @@
       "section": "達磨祖師相訣秘傳·第一法相主神",
       "excerpt": "藏不晦。藏者不露也。晦者無神也。",
       "literal_topic": "藏与晦",
-      "context_note": "原文以藏晦作对照，圈点用句号表示；相神术语不能直接等同现代人格。",
+      "context_note": "原文以藏晦作对照，圈点用句号表示；相神术语不能直接等同现代人格。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-118",
@@ -1825,11 +1835,12 @@
       "section": "達磨祖師相訣秘傳·第一法相主神",
       "excerpt": "安不愚。安者不搖動也。愚者不變通也。",
       "literal_topic": "安与不变通",
-      "context_note": "保留成组解释，原书安/愚对照，不为现代主题提前分类。",
+      "context_note": "保留成组解释，原书安/愚对照，不为现代主题提前分类。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-119",
@@ -1839,11 +1850,12 @@
       "section": "達磨祖師相訣秘傳·第一法相主神",
       "excerpt": "發不露。發者發揚也。露者輕佻也。",
       "literal_topic": "发与露",
-      "context_note": "保留成组解释，原书所言发扬和轻佻为历史术语。",
+      "context_note": "保留成组解释，原书所言发扬和轻佻为历史术语。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-120",
@@ -1853,11 +1865,12 @@
       "section": "達磨祖師相訣秘傳·第一法相主神",
       "excerpt": "清不枯",
       "literal_topic": "清与枯",
-      "context_note": "后文释神足与枯，混有传统生死断语；不转化为人格或健康判断。",
+      "context_note": "后文释神足与枯，混有传统生死断语；不转化为人格或健康判断。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-121",
@@ -1867,11 +1880,12 @@
       "section": "達磨祖師相訣秘傳·第一法相主神",
       "excerpt": "和不弱。和者可親。弱者可狎。",
       "literal_topic": "和与弱",
-      "context_note": "成组解释保留可亲、可狎，不把和弱等同。",
+      "context_note": "成组解释保留可亲、可狎，不把和弱等同。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-122",
@@ -1881,11 +1895,12 @@
       "section": "達磨祖師相訣秘傳·第一法相主神",
       "excerpt": "怒不爭。怒者正氣也。爭者戾氣也。",
       "literal_topic": "怒与争",
-      "context_note": "原书区分正气与戾气，属于古代伦理语境。",
+      "context_note": "原书区分正气与戾气，属于古代伦理语境。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-123",
@@ -1895,11 +1910,12 @@
       "section": "達磨祖師相訣秘傳·第一法相主神",
       "excerpt": "剛不孤。剛者可敬。孤者可惡。",
       "literal_topic": "刚与孤",
-      "context_note": "原文含古代伦理评价，仅作文学材料，不评价真实个人。",
+      "context_note": "原文含古代伦理评价，仅作文学材料，不评价真实个人。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-124",
@@ -2906,14 +2922,59 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=112",
       "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-186",
+      "scan_file": 1,
+      "pdf_index": 54,
+      "printed_page": 7,
+      "volume": "卷二",
+      "section": "論眉",
+      "excerpt": "氣剛",
+      "literal_topic": "刚",
+      "context_note": "54号复读：气刚与性豪属于相邻不同断句，不连成一句。仅记录古代气神词语。 原文与旧式身体相法同现，仅内部历史资料，不评价照片持有者。",
+      "status": "historical_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-187",
+      "scan_file": 1,
+      "pdf_index": 91,
+      "printed_page": 44,
+      "volume": "卷二",
+      "section": "相舌",
+      "excerpt": "言談虛偽",
+      "literal_topic": "历史贬抑语汇",
+      "context_note": "90号末明确题为相舌；91号正文可辨该短语。 原文与旧式身体相法同现，仅内部历史资料，不评价照片持有者。",
+      "status": "historical_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=92",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-188",
+      "scan_file": 1,
+      "pdf_index": 91,
+      "printed_page": 44,
+      "volume": "卷二",
+      "section": "相舌",
+      "excerpt": "好妄談",
+      "literal_topic": "历史言语伦理",
+      "context_note": "91号正文左侧跨行句读可辨。 原文与旧式身体相法同现，仅内部历史资料，不评价照片持有者。",
+      "status": "historical_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=92",
+      "use": "internal historical research only; no personal inference, no executable mapping"
     }
   ],
   "counts": {
     "pages_read": 265,
-    "excerpt_records": 185,
-    "context_pending": 2,
+    "excerpt_records": 188,
+    "context_pending": 0,
     "remaining_in_this_pdf": 0,
-    "pending_new_candidates": 7,
+    "pending_new_candidates": 3,
     "total_scanned_pages": 268,
     "remaining_across_both_files": 3,
     "first_scan_pages_read": 153,
@@ -2923,40 +2984,17 @@
   "phase1_complete": false,
   "pending_transcription_candidates": [
     {
-      "pdf_index": 54,
-      "printed_page": 7,
-      "section": "論眉",
-      "candidate_reading": "氣剛",
-      "reason": "与随后性豪相邻，原行断句待复核。",
-      "status": "needs_reread",
-      "scan_file": 1
-    },
-    {
       "pdf_index": 79,
       "printed_page": 32,
       "section": "相鼻·猴鼻",
       "candidate_reading": "疑慮否吝",
       "reason": "图题下小字，末字辨认不稳；不据此构建任何主题。",
       "status": "needs_reread",
-      "scan_file": 1
-    },
-    {
-      "pdf_index": 91,
-      "printed_page": 44,
-      "section": "論舌（題名見前頁，待核）",
-      "candidate_reading": "言談虛偽",
-      "reason": "本页承上论舌文字，未复读前页标题，卷内标题暂记。",
-      "status": "needs_reread",
-      "scan_file": 1
-    },
-    {
-      "pdf_index": 91,
-      "printed_page": 44,
-      "section": "論舌（題名見前頁，待核）",
-      "candidate_reading": "好妄談",
-      "reason": "同页相邻语句；不是用户诚信判定。",
-      "status": "needs_reread",
-      "scan_file": 1
+      "scan_file": 1,
+      "previous_status": "needs_reread",
+      "review_note": "79号图题下字形仍有疑义，未录入。",
+      "review_date": "2026-12-10",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=80"
     },
     {
       "pdf_index": 95,
@@ -2965,7 +3003,11 @@
       "candidate_reading": "好碌碌度",
       "reason": "图下句有好碌碌度，语义及字形未稳；暂不归类。",
       "status": "needs_reread",
-      "scan_file": 1
+      "scan_file": 1,
+      "previous_status": "needs_reread",
+      "review_note": "95号木耳正文复读后字面可辨部分，但断句、含义仍不明确。",
+      "review_date": "2026-12-10",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=96"
     },
     {
       "pdf_index": 100,
@@ -2974,16 +3016,11 @@
       "candidate_reading": "性鄙而〔待核〕取",
       "reason": "性鄙可辨，取字前一字待复核；不扩大摘录。",
       "status": "needs_reread",
-      "scan_file": 1
-    },
-    {
-      "pdf_index": 53,
-      "printed_page": 6,
-      "section": "論面（續）",
-      "candidate_reading": "性易／性難",
-      "reason": "字形初读可辨，但易難古义和断句需要复核；不作现代性格引申。",
-      "status": "needs_reread",
-      "scan_file": 1
+      "scan_file": 1,
+      "previous_status": "needs_reread",
+      "review_note": "100号页末跨行文字，性鄙后字仍不确定，不扩大旧摘录。",
+      "review_date": "2026-12-10",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=101"
     }
   ],
   "source_inventory": {
@@ -3133,5 +3170,325 @@
       27,
       34
     ]
+  },
+  "calibration_review": {
+    "date": "2026-12-10",
+    "method": "same editor visual reread, not independent",
+    "first_scan_reread_pages": [
+      42,
+      45,
+      46,
+      53,
+      54,
+      62,
+      63,
+      73,
+      79,
+      90,
+      91,
+      95,
+      100,
+      125
+    ],
+    "second_scan_access_attempts": {
+      "pages": [
+        25,
+        27,
+        34
+      ],
+      "methods": [
+        "PDF screenshot",
+        "Commons file page page parameter (25)",
+        "Commons 500px page thumbnail (all three)"
+      ],
+      "result": "all three remain inaccessible; not counted"
+    },
+    "candidate_dispositions": [
+      {
+        "pdf_index": 54,
+        "printed_page": 7,
+        "section": "論眉",
+        "candidate_reading": "氣剛",
+        "reason": "与随后性豪相邻，原行断句待复核。",
+        "status": "verified_text",
+        "scan_file": 1,
+        "previous_status": "needs_reread",
+        "review_note": "54号复读：气刚与性豪属于相邻不同断句，不连成一句。仅记录古代气神词语。",
+        "review_date": "2026-12-10",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
+        "record_id": "MY1925-T-186"
+      },
+      {
+        "pdf_index": 79,
+        "printed_page": 32,
+        "section": "相鼻·猴鼻",
+        "candidate_reading": "疑慮否吝",
+        "reason": "图题下小字，末字辨认不稳；不据此构建任何主题。",
+        "status": "needs_reread",
+        "scan_file": 1,
+        "previous_status": "needs_reread",
+        "review_note": "79号图题下字形仍有疑义，未录入。",
+        "review_date": "2026-12-10",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=80"
+      },
+      {
+        "pdf_index": 91,
+        "printed_page": 44,
+        "section": "論舌（題名見前頁，待核）",
+        "candidate_reading": "言談虛偽",
+        "reason": "本页承上论舌文字，未复读前页标题，卷内标题暂记。",
+        "status": "verified_text",
+        "scan_file": 1,
+        "previous_status": "needs_reread",
+        "review_note": "90号末明确题为相舌；91号正文可辨该短语。",
+        "review_date": "2026-12-10",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=92",
+        "record_id": "MY1925-T-187"
+      },
+      {
+        "pdf_index": 91,
+        "printed_page": 44,
+        "section": "論舌（題名見前頁，待核）",
+        "candidate_reading": "好妄談",
+        "reason": "同页相邻语句；不是用户诚信判定。",
+        "status": "verified_text",
+        "scan_file": 1,
+        "previous_status": "needs_reread",
+        "review_note": "91号正文左侧跨行句读可辨。",
+        "review_date": "2026-12-10",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=92",
+        "record_id": "MY1925-T-188"
+      },
+      {
+        "pdf_index": 95,
+        "printed_page": 48,
+        "section": "相耳·木耳",
+        "candidate_reading": "好碌碌度",
+        "reason": "图下句有好碌碌度，语义及字形未稳；暂不归类。",
+        "status": "needs_reread",
+        "scan_file": 1,
+        "previous_status": "needs_reread",
+        "review_note": "95号木耳正文复读后字面可辨部分，但断句、含义仍不明确。",
+        "review_date": "2026-12-10",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=96"
+      },
+      {
+        "pdf_index": 100,
+        "printed_page": 1,
+        "section": "論手",
+        "candidate_reading": "性鄙而〔待核〕取",
+        "reason": "性鄙可辨，取字前一字待复核；不扩大摘录。",
+        "status": "needs_reread",
+        "scan_file": 1,
+        "previous_status": "needs_reread",
+        "review_note": "100号页末跨行文字，性鄙后字仍不确定，不扩大旧摘录。",
+        "review_date": "2026-12-10",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=101"
+      },
+      {
+        "pdf_index": 53,
+        "printed_page": 6,
+        "section": "論面（續）",
+        "candidate_reading": "性易／性難",
+        "reason": "字形初读可辨，但易難古义和断句需要复核；不作现代性格引申。",
+        "status": "excluded_semantic_gap",
+        "scan_file": 1,
+        "previous_status": "needs_reread",
+        "review_note": "53号原书性易、性難与旧式贫富断语相连，字形确认但具体古义不足以支持文学主题；保留候选档案，不录入。",
+        "review_date": "2026-12-10",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=54"
+      }
+    ],
+    "record_revisions": [
+      {
+        "id": "MY1925-T-001",
+        "scan_file": 1,
+        "pdf_index": 63,
+        "before": {
+          "status": "context_pending",
+          "context_note": "正文承前，局部段落界限待继续读前页；不独立确认完整条件。"
+        },
+        "after": {
+          "status": "historical_only",
+          "context_note": "63号扫描页正文原句明确，前一句为传统眼部条件，后接另一条件与子孙断语。原书仅文化史，不可据该条件判断现实处事能力。"
+        },
+        "note": "重读62–63号页，定位独立句及前后边界。"
+      },
+      {
+        "id": "MY1925-T-023",
+        "scan_file": 1,
+        "pdf_index": 73,
+        "before": {
+          "excerpt": "而有信機巧",
+          "literal_topic": "信、机巧",
+          "status": "context_pending",
+          "context_note": "原句前后还有口部及眼部多项叙述；不是眼形单条件，短语断句待复核。"
+        },
+        "after": {
+          "excerpt": "而有信",
+          "literal_topic": "信",
+          "status": "historical_only",
+          "context_note": "73号燕目图下末段，“而有信”后有圈点，下一句以“機巧”开头并述徒劳衣食。不得合并为一个品性断语；历史图说条件不用于现实人格推断。"
+        },
+        "note": "原摘录跨句，纠正并保留旧值于校勘记录。"
+      },
+      {
+        "id": "MY1925-T-087",
+        "scan_file": 1,
+        "pdf_index": 42,
+        "before": {
+          "context_note": "承41页论神有余，原段还比喻立、坐、行止；不把外貌当性格证据。"
+        },
+        "after": {
+          "context_note": "承41页论神有余，原段还比喻立、坐、行止；不把外貌当性格证据。 复读42号，原段有姿态比喻及神有餘、传统吉凶总结；不得脱离语境把品性当个体判断。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      },
+      {
+        "id": "MY1925-T-088",
+        "scan_file": 1,
+        "pdf_index": 42,
+        "before": {
+          "context_note": "连续句保留原书语序及圈点，前文含姿态比喻，后文总结神有余并混有传统吉凶；不可用于个人推断。"
+        },
+        "after": {
+          "context_note": "连续句保留原书语序及圈点，前文含姿态比喻，后文总结神有余并混有传统吉凶；不可用于个人推断。 复读42号，原段有姿态比喻及神有餘、传统吉凶总结；不得脱离语境把品性当个体判断。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      },
+      {
+        "id": "MY1925-T-090",
+        "scan_file": 1,
+        "pdf_index": 45,
+        "before": {
+          "context_note": "正文由神安气静转入得失喜怒与德量，末句有传统福寿判断；此处仅研究修养语境。"
+        },
+        "after": {
+          "context_note": "正文由神安气静转入得失喜怒与德量，末句有传统福寿判断；此处仅研究修养语境。 复读45–46号，原段为论气，连接传统形神气论及君子小人、福寿叙述；非现代心理证据。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      },
+      {
+        "id": "MY1925-T-091",
+        "scan_file": 1,
+        "pdf_index": 46,
+        "before": {
+          "context_note": "前文形犹林、神犹工、声犹器、气犹马的比喻，保留修养语境；不是现代人格测量。"
+        },
+        "after": {
+          "context_note": "前文形犹林、神犹工、声犹器、气犹马的比喻，保留修养语境；不是现代人格测量。 复读45–46号，原段为论气，连接传统形神气论及君子小人、福寿叙述；非现代心理证据。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      },
+      {
+        "id": "MY1925-T-092",
+        "scan_file": 1,
+        "pdf_index": 46,
+        "before": {
+          "context_note": "连续正文保留五项并列，后文以不宽不和不刚不清不正作对照；不提前归并主题。"
+        },
+        "after": {
+          "context_note": "连续正文保留五项并列，后文以不宽不和不刚不清不正作对照；不提前归并主题。 复读45–46号，原段为论气，连接传统形神气论及君子小人、福寿叙述；非现代心理证据。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      },
+      {
+        "id": "MY1925-T-093",
+        "scan_file": 1,
+        "pdf_index": 46,
+        "before": {
+          "context_note": "承前文对照，原书连接君子小人及福寿等级；仅保留历史修养语汇。"
+        },
+        "after": {
+          "context_note": "承前文对照，原书连接君子小人及福寿等级；仅保留历史修养语汇。 复读45–46号，原段为论气，连接传统形神气论及君子小人、福寿叙述；非现代心理证据。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      },
+      {
+        "id": "MY1925-T-117",
+        "scan_file": 1,
+        "pdf_index": 125,
+        "before": {
+          "context_note": "原文以藏晦作对照，圈点用句号表示；相神术语不能直接等同现代人格。"
+        },
+        "after": {
+          "context_note": "原文以藏晦作对照，圈点用句号表示；相神术语不能直接等同现代人格。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      },
+      {
+        "id": "MY1925-T-118",
+        "scan_file": 1,
+        "pdf_index": 125,
+        "before": {
+          "context_note": "保留成组解释，原书安/愚对照，不为现代主题提前分类。"
+        },
+        "after": {
+          "context_note": "保留成组解释，原书安/愚对照，不为现代主题提前分类。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      },
+      {
+        "id": "MY1925-T-119",
+        "scan_file": 1,
+        "pdf_index": 125,
+        "before": {
+          "context_note": "保留成组解释，原书所言发扬和轻佻为历史术语。"
+        },
+        "after": {
+          "context_note": "保留成组解释，原书所言发扬和轻佻为历史术语。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      },
+      {
+        "id": "MY1925-T-120",
+        "scan_file": 1,
+        "pdf_index": 125,
+        "before": {
+          "context_note": "后文释神足与枯，混有传统生死断语；不转化为人格或健康判断。"
+        },
+        "after": {
+          "context_note": "后文释神足与枯，混有传统生死断语；不转化为人格或健康判断。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      },
+      {
+        "id": "MY1925-T-121",
+        "scan_file": 1,
+        "pdf_index": 125,
+        "before": {
+          "context_note": "成组解释保留可亲、可狎，不把和弱等同。"
+        },
+        "after": {
+          "context_note": "成组解释保留可亲、可狎，不把和弱等同。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      },
+      {
+        "id": "MY1925-T-122",
+        "scan_file": 1,
+        "pdf_index": 125,
+        "before": {
+          "context_note": "原书区分正气与戾气，属于古代伦理语境。"
+        },
+        "after": {
+          "context_note": "原书区分正气与戾气，属于古代伦理语境。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      },
+      {
+        "id": "MY1925-T-123",
+        "scan_file": 1,
+        "pdf_index": 125,
+        "before": {
+          "context_note": "原文含古代伦理评价，仅作文学材料，不评价真实个人。"
+        },
+        "after": {
+          "context_note": "原文含古代伦理评价，仅作文学材料，不评价真实个人。 复读125号整页，七项属第一法相主神，原书各自带解释，古代相神修辞及生死/伦理语境保留，非现代人格测量。"
+        },
+        "note": "同一编辑复读原扫描页；非独立校勘。"
+      }
+    ],
+    "limits": "Original ledger retained; review is not independent. Key passages above rechecked in context but not full diplomatic transcription. Remaining candidates and second scan gaps explicitly excluded from any theme construction until resolved or recorded as inaccessible."
   }
 }
