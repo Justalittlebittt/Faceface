@@ -139,8 +139,8 @@ test("fused oracle hides internal names and reconciles distinct narrative themes
   const r=buildOracle(ids,lang);
   assert.deepEqual(r.cardIds,ids);
   assert.equal(r.title,lang==="en"?"The Fool's Oracle":"愚者的神谕");
-  assert.match(r.chapters[1].text,lang==="en"?/resourcefulness and steadiness.*steady direction/:/心思灵巧.*稳定的方向/);
-  assert.match(r.chapters[2].text,lang==="en"?/changing the method without abandoning the aim/:/调整方法却保持方向/);
+  assert.match(r.chapters[1].text,lang==="en"?/Steadiness leaves room for judgment.*firmness gives/:/安定的力量.*刚毅的力量/);
+  assert.match(r.chapters[2].text,lang==="en"?/steadiness and firmness/:/安定与刚毅/);
   assert.doesNotMatch(r.chapters.map(c=>c.text).join(" "),/MY25-|pdfPage|sourceContext|derivation|守土者|守炉人/);
  }
 });
@@ -149,8 +149,8 @@ test("explicit three-region combinations produce the same coherent story regardl
  for(const lang of ["en","zh"]){
  const a=buildOracle(ids,lang),b=buildOracle([...ids].reverse(),lang);
  assert.deepEqual(a.chapters,b.chapters);
- assert.match(a.chapters[1].text,lang==="en"?/steadiness.*responsibility.*long view/:/沉稳.*担当与长远思考/);
- assert.match(a.chapters[2].text,lang==="en"?/Responsibility, patience and steadiness/:/担当、耐心与稳定/);
+ assert.match(a.chapters[1].text,lang==="en"?/a full moon.*a road stretching into the distance.*a wide expanse of earth/:/一轮圆月.*一条延向远处的长路.*一片广阔的大地/);
+ assert.match(a.chapters[2].text,lang==="en"?/steadiness and firmness/:/安定与刚毅/);
  }
 });
 

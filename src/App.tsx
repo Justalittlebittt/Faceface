@@ -8,6 +8,7 @@ import { advanceStationaryHold, clockwiseFacePath, projectFaceGuide,
   smoothFacePoints, EMPTY_HOLD, READY_HOLD_MS,
   type GuideMode, type GuideState, type FaceAnchor, type XY } from "./faceGuide";
 import { makeReading, readingAsText, shortLifeReadingAsText } from "./reading";
+import { literaryRouteCount } from "./oracle";
 import { localizeAnalysisMessage, localizeDescriptor, t, type Language } from "./i18n";
 
 type Phase = "idle" | "camera" | "analyzing" | "result";
@@ -51,6 +52,8 @@ export default function App() {
   const mountedRef = useRef(false);
   const requestRef = useRef(0);
   const [language, setLanguage] = useState<Language>("en");
+  // Independent of photo measurements; stable across language changes and retakes.
+  const [literaryRoute] = useState(() => Math.floor(Math.random() * literaryRouteCount));
   const [phase, setPhase] = useState<Phase>("idle");
   const [entered, setEntered] = useState(false);
   const [transitioning, setTransitioning] = useState(false);
@@ -92,7 +95,7 @@ export default function App() {
     }
   }, [phase, analysis]);
   useEffect(()=>{if(photoFog!=="reveal")return; const timer=window.setTimeout(()=>setPhotoFog("idle"),700);return()=>window.clearTimeout(timer);},[photoFog]);
-  const reading = analysis ? makeReading(analysis, language) : null;
+  const reading = analysis ? makeReading(analysis, language, literaryRoute) : null;
   const observations = analysis?.descriptors.map(d => localizeDescriptor(d, language)) ?? [];
   const comparison = comparisonBaseline && analysis
     ? comparePhotoAnalyses(comparisonBaseline, analysis) : null;

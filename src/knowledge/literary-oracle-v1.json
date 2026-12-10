@@ -1,0 +1,397 @@
+{
+  "schema": "faceface-fictional-oracle-composition-v1",
+  "research_commit": "727988bf5e7aa3fc2e7447fcf020ac561e9da6b6",
+  "research_path": "research/MAIYI_LITERARY_CONTENT_V1.json",
+  "selection": "independent editorial story route; cultural card IDs select visual scene motifs only, never personal traits; no T07",
+  "routes": [
+    {
+      "id": "steadiness-action",
+      "primary": "T01",
+      "support": "T04",
+      "past": {
+        "zh": "若往日有过喧嚣与必须作出抉择的时刻，你不妨回望那一刻真正发生的事。曾有哪些选择值得等待，又有哪些需要当即行动？答案在你的记忆中，不在这页神谕里。",
+        "en": "If the past holds a noisy crossroads, return to what actually happened. Which choices deserved time, and which called for action? The answer lies in your memory, not in this oracle."
+      },
+      "present": {
+        "zh": "在这则虚构神谕中，你眼前浮现{scene}。安定的力量，在于纷扰中仍有判断的余地；刚毅的力量，则在于作出选择后能够迈出一步。如果你愿意认同这样的心性，也可留意它的边界：守住原有节奏有时会延误改变，坚定也不必拒绝他人的修正。",
+        "en": "In this fictional oracle, before you appear {scene}. Steadiness leaves room for judgment when things grow unsettled; firmness gives a choice its next step. If these qualities resonate with you, consider their limits as well: holding to a rhythm can delay change, and resolve need not shut out another person's correction."
+      },
+      "future": {
+        "zh": "前路尚未写定。若你在新的岔路上既愿意审视方向，也愿意及时行动，安定与刚毅便可以成为同一段故事中的两股力量。至于道路如何展开，仍取决于你真实的选择与处境。",
+        "en": "The road ahead is unwritten. If at a new crossroads you choose both to reconsider the direction and to take a timely step, steadiness and firmness can become two forces in the same story. What unfolds depends on your actual circumstances and choices."
+      },
+      "kind": "modern_fictional_composition",
+      "trace": {
+        "past": [
+          {
+            "theme": "T01",
+            "field": "behavior",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "recordIds": [
+              "MY1925-T-088"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "behavior",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "recordIds": [
+              "MY1925-T-087",
+              "MY1925-T-122"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T01",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "recordIds": [
+              "MY1925-T-085",
+              "MY1925-T-090",
+              "MY1925-T-138"
+            ]
+          },
+          {
+            "theme": "T01",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-118"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "recordIds": [
+              "MY1925-T-087",
+              "MY1925-T-092",
+              "MY1925-T-123",
+              "MY1925-T-122"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-123",
+              "MY1925-T-122"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T01",
+            "field": "conflict",
+            "index": 0,
+            "kind": "editorial_semantic_relation",
+            "recordIds": [
+              "MY1925-T-088",
+              "MY1925-T-087"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-087"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "breadth-encounter",
+      "primary": "T02",
+      "support": "T03",
+      "past": {
+        "zh": "回望你确实经历过的相遇。若曾有意见不合，哪一次你为不同声音留出了空间，哪一次又需要说明自己的界限？那些真实的片段，才是回望的依据。",
+        "en": "Look back at encounters you actually remember. If views once differed, when did you make room for another voice, and when did you need to state a boundary? Those real moments are the ground of your reflection."
+      },
+      "present": {
+        "zh": "在这则虚构神谕中，你眼前浮现{scene}。如湖海容纳百川，宽容意味着给差异留有余地；温和则是与人相接的方式。若这样的意象与你相合，你可以体会开放的长处，也看见它的尺度：容纳不等于承担所有事情，平和亦不必以迟来的拒绝为代价。",
+        "en": "In this fictional oracle, before you appear {scene}. Like a lake receiving many streams, breadth makes room for difference; gentleness shapes how you meet what comes. If this imagery speaks to you, consider openness and its limits: making room need not mean carrying everything, and keeping the peace need not cost you a timely refusal."
+      },
+      "future": {
+        "zh": "下一次相遇没有预定的结局。若你愿意同时保留别人的声音与自己的位置，宽容和温和便可能在一次真实的交流中找到新的尺度。你仍可以决定何时倾听，何时作出明确选择。",
+        "en": "No outcome is written for your next encounter. If you choose to leave room for other voices as well as your own place, breadth and gentleness may find a new measure in an actual conversation. You remain free to decide when to listen and when to choose clearly."
+      },
+      "kind": "modern_fictional_composition",
+      "trace": {
+        "past": [
+          {
+            "theme": "T02",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-092"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-121",
+              "MY1925-T-093"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T02",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "recordIds": [
+              "MY1925-T-086",
+              "MY1925-T-092",
+              "MY1925-T-090"
+            ]
+          },
+          {
+            "theme": "T02",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-090"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "recordIds": [
+              "MY1925-T-089",
+              "MY1925-T-172",
+              "MY1925-T-121"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-121"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T02",
+            "field": "conflict",
+            "index": 0,
+            "kind": "editorial_semantic_relation",
+            "recordIds": [
+              "MY1925-T-092"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-089"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "principle-speech",
+      "primary": "T05",
+      "support": "T06",
+      "past": {
+        "zh": "回望你真正经历过的约定与交谈。若有一句话改变了事情的走向，或一种承诺需要重新商量，你可以想一想当时的原则与表达怎样相遇。没有发生过的事，不必写入你的过去。",
+        "en": "Recall agreements and conversations you actually experienced. If words changed a situation, or a commitment needed reconsidering, reflect on how principle and expression met at that moment. What did not happen need not be written into your past."
+      },
+      "present": {
+        "zh": "在这则虚构神谕中，你眼前浮现{scene}。守正是让选择有所依据，慎言则使表达具有分寸与次序。若你愿意在这两个主题中寻找共鸣，可以看见清晰的承诺与有条理的言语如何相辅相成，也不必把某种手段当作永远不变的原则，或等到措辞完美才开口。",
+        "en": "In this fictional oracle, before you appear {scene}. Principle gives a choice its foundation; measured speech gives expression its care and order. If these themes resonate with you, consider how clear commitments and orderly words can work together, without mistaking a particular method for an unchanging principle or waiting for perfect wording before speaking."
+      },
+      "future": {
+        "zh": "将来的约定仍由你作出，话语亦由你选择。若你能在情势变化时重审做法，并在需要沟通的时刻清楚表达，原则与言语或可在新的经历里相互照应。没有哪一页预先决定结果。",
+        "en": "Future agreements and words remain yours to choose. If you reconsider methods when circumstances change and express yourself clearly when communication matters, principle and speech may reinforce one another in a new experience. No page determines the outcome in advance."
+      },
+      "kind": "modern_fictional_composition",
+      "trace": {
+        "past": [
+          {
+            "theme": "T05",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-084",
+              "MY1925-T-088"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-171",
+              "MY1925-T-024"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T05",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "recordIds": [
+              "MY1925-T-084",
+              "MY1925-T-088",
+              "MY1925-T-092"
+            ]
+          },
+          {
+            "theme": "T05",
+            "field": "weakness",
+            "index": 0,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-088",
+              "MY1925-T-118"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "recordIds": [
+              "MY1925-T-024",
+              "MY1925-T-088",
+              "MY1925-T-171"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "weakness",
+            "index": 0,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-088",
+              "MY1925-T-171"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T05",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-088"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "recordIds": [
+              "MY1925-T-171"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "motifs": [
+    {
+      "id": "MY25-EYE-01",
+      "zh": "一扇细长的窗",
+      "en": "a slender window",
+      "kind": "modern_scene_imagery_only"
+    },
+    {
+      "id": "MY25-EYE-OX-01",
+      "zh": "一盏牛形圆灯",
+      "en": "a round ox-shaped lantern",
+      "kind": "modern_scene_imagery_only"
+    },
+    {
+      "id": "MY25-MOUTH-01",
+      "zh": "一方宽阔的石门",
+      "en": "a broad stone doorway",
+      "kind": "modern_scene_imagery_only"
+    },
+    {
+      "id": "MY25-MOUTH-ARC-01",
+      "zh": "一弯新月",
+      "en": "a crescent moon",
+      "kind": "modern_scene_imagery_only"
+    },
+    {
+      "id": "MY25-MOUTH-OX-01",
+      "zh": "一尊丰圆的牛形陶器",
+      "en": "a rounded ox-shaped vessel",
+      "kind": "modern_scene_imagery_only"
+    },
+    {
+      "id": "MY25-MOUTH-CATFISH-01",
+      "zh": "一尾游于深水的鱼",
+      "en": "a fish moving through deep water",
+      "kind": "modern_scene_imagery_only"
+    },
+    {
+      "id": "MY25-MOUTH-SMALL-01",
+      "zh": "一尾小鲫鱼",
+      "en": "a small crucian carp",
+      "kind": "modern_scene_imagery_only"
+    },
+    {
+      "id": "MY25-LIP-THIN-01",
+      "zh": "一缕纤细的丝带",
+      "en": "a slender ribbon",
+      "kind": "modern_scene_imagery_only"
+    },
+    {
+      "id": "MY25-LIP-THICK-01",
+      "zh": "一重厚实的帷幕",
+      "en": "a heavy curtain",
+      "kind": "modern_scene_imagery_only"
+    },
+    {
+      "id": "MY25-FACE-ROUND-01",
+      "zh": "一轮圆月",
+      "en": "a full moon",
+      "kind": "modern_scene_imagery_only"
+    },
+    {
+      "id": "MY25-NOSE-LONG-01",
+      "zh": "一条延向远处的长路",
+      "en": "a road stretching into the distance",
+      "kind": "modern_scene_imagery_only"
+    },
+    {
+      "id": "MY25-CHIN-WIDE-01",
+      "zh": "一片广阔的大地",
+      "en": "a wide expanse of earth",
+      "kind": "modern_scene_imagery_only"
+    }
+  ]
+}

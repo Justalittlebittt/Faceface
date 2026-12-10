@@ -114,7 +114,7 @@ function observedConditions(
     });
 }
 
-export function makeReading(analysis: Analysis, language: Language = "zh"): FaceReading | null {
+export function makeReading(analysis: Analysis, language: Language = "zh", storyRoute = 0): FaceReading | null {
   if (analysis.status !== "ok") return null;
 
   const byId = new Map(analysis.descriptors.map(d => [d.id, d]));
@@ -320,7 +320,7 @@ export function makeReading(analysis: Analysis, language: Language = "zh"): Face
         " 项可联系到已核对的古籍形态用语，但都不足以判定完整的传统相型。",
     patternSummary,
     publicStory,
-    oracle:buildOracle(publicStory.cardIds,language,undecided.length>0),
+    oracle:buildOracle(publicStory.cardIds,language,undecided.length>0,storyRoute),
     visibleGroups,
     crossRegionStudy,
     observations: analysis.descriptors.map(d => localizeDescriptor(d, language)),
