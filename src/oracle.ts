@@ -37,9 +37,15 @@ export function buildOracle(cardIds:string[], language:Language, hasUncertainFea
  const motifs=data.motifs.filter(m=>ids.includes(m.id));
  const words=motifs.map(m=>m[language]);
  const scene=words.length<2?words[0]:en?words.slice(0,-1).join(", ")+" and "+words[words.length-1]:words.slice(0,-1).join("、")+"与"+words[words.length-1];
+ // All three chapters use the same cultural symbols; image clauses are fiction, not biography or forecasts.
+ const imageLine=(chapter:"past"|"future")=>{
+  const parts=motifs.map(m=>chapter==="past"?m.pastImage[language]:m.futureImage[language]);
+  if(en) return (chapter==="past"?"In the imagined scene, ":"In the imagined next scene, ")+parts.join("; ")+". ";
+  return (chapter==="past"?"在雾中的旧景里，":"在尚未写定的图景里，")+parts.join("；")+"。";
+ };
  return {
   title:en?"The Fool's Oracle":"愚者的神谕",notice,cardIds:ids,
-  chapters:chapters(route.past[language],route.present[language].replace("{scene}",scene),route.future[language]),
+  chapters:chapters(imageLine("past")+route.past[language],route.present[language].replace("{scene}",scene),imageLine("future")+route.future[language]),
   literaryTrace:{routeId:route.id,primaryTheme:route.primary,supportingTheme:route.support,motifIds:motifs.map(m=>m.id),chapters:route.trace,researchCommit:data.research_commit}
  };
 }

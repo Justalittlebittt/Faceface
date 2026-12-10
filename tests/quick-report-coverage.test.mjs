@@ -161,5 +161,5 @@ test("all public oracle profiles and authored combinations address the reader ra
  assert.match(entry.zh[chapter],/你/);assert.doesNotMatch(entry.zh[chapter],/此人|这个人物|故事中的人|他曾|他愿|他的心性/);
  assert.match(entry.en[chapter],/\byou(?:rs|rself|r)?\b/i);assert.doesNotMatch(entry.en[chapter],/this (?:fictional )?character|the character (?:in this|learned)|their disposition/i);
  }
- for(const lang of ["en","zh"]){const r=buildOracle(["MY25-MOUTH-OX-01","MY25-CHIN-WIDE-01","MY25-EYE-01"],lang);assert.equal(r.chapters.length,3);assert.ok(r.chapters.every(c=>lang==="en"?/\byou\b/i.test(c.text):c.text.includes("你")));assert.doesNotMatch(r.chapters.map(c=>c.text).join(" "),/MY25-|sourceContext|derivation|此人|故事中的人/);}
+ for(const lang of ["en","zh"]){const r=buildOracle(["MY25-MOUTH-OX-01","MY25-CHIN-WIDE-01","MY25-EYE-01"],lang);assert.equal(r.chapters.length,3);assert.ok(r.chapters.every(c=>lang==="en"?/\byou(?:rs|rself|r)?\b/i.test(c.text):c.text.includes("你")));assert.doesNotMatch(r.chapters.map(c=>c.text).join(" "),/MY25-|sourceContext|derivation|此人|故事中的人/);}
 });

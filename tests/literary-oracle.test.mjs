@@ -19,15 +19,14 @@ test("all six work themes are covered, and each route traces both themes to exis
   }
  }
 });
-test("theme choice does not depend on face-derived card IDs; only scene changes",()=>{
+test("theme choice and source trace stay independent while imagery reaches every chapter",()=>{
  for(let route=0;route<literaryRouteCount;route++)for(const lang of ["en","zh"]){
   const a=buildOracle(["MY25-EYE-01"],lang,false,route),b=buildOracle(["MY25-CHIN-WIDE-01"],lang,false,route);
   assert.equal(a.literaryTrace.routeId,b.literaryTrace.routeId);
   assert.equal(a.literaryTrace.primaryTheme,b.literaryTrace.primaryTheme);
   assert.equal(a.literaryTrace.supportingTheme,b.literaryTrace.supportingTheme);
-  assert.equal(a.chapters[0].text,b.chapters[0].text);
-  assert.equal(a.chapters[2].text,b.chapters[2].text);
-  assert.notEqual(a.chapters[1].text,b.chapters[1].text);
+  assert.deepEqual(a.literaryTrace.chapters,b.literaryTrace.chapters);
+  for(let i=0;i<3;i++) assert.notEqual(a.chapters[i].text,b.chapters[i].text);
  }
 });
 test("all routes are available through the real makeReading and concise export; bilingual evidence stays identical",()=>{
@@ -48,5 +47,18 @@ test("all routes are available through the real makeReading and concise export; 
   }
   assert.equal(new Set(results.map(x=>x[0])).size,fixtures.cases.length);
   assert.equal(new Set(results.map(x=>x[1])).size,fixtures.cases.length);
+ }
+});
+
+test("each matched fixture has different imagery in each chapter; all selected motifs are present",()=>{
+ for(let route=0;route<literaryRouteCount;route++)for(const lang of ["en","zh"]){
+  const seen=[new Set(),new Set(),new Set()];
+  for(const f of fixtures.cases){
+   const descriptors=Object.entries({...fixtures.baseline,...f.patch}).map(([id,[ratio,text,certainty="clear"]])=>({id,ratio,text,certainty,usable:certainty!=="unavailable",region:id.split(".")[0],measurement:id,caveat:"Synthetic fixture"}));
+   const o=makeReading({status:"ok",message:"synthetic",descriptors},lang,route).oracle;
+   if(!o.literaryTrace)continue;
+   for(const id of o.literaryTrace.motifIds){const m=data.motifs.find(m=>m.id===id);assert.ok(o.chapters[0].text.includes(m.pastImage[lang]),f.id);assert.ok(o.chapters[1].text.includes(m[lang]),f.id);assert.ok(o.chapters[2].text.includes(m.futureImage[lang]),f.id);}
+   for(let i=0;i<3;i++){assert.ok(!seen[i].has(o.chapters[i].text),f.id+" / "+lang+" / "+i);seen[i].add(o.chapters[i].text);}
+  }
  }
 });

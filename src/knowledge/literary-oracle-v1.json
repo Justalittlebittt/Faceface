@@ -9,16 +9,16 @@
       "primary": "T01",
       "support": "T04",
       "past": {
-        "zh": "若往日有过喧嚣与必须作出抉择的时刻，你不妨回望那一刻真正发生的事。曾有哪些选择值得等待，又有哪些需要当即行动？答案在你的记忆中，不在这页神谕里。",
-        "en": "If the past holds a noisy crossroads, return to what actually happened. Which choices deserved time, and which called for action? The answer lies in your memory, not in this oracle."
+        "zh": "借这幅意象，你可以回望真正经历过的抉择。若有过纷扰之时，哪一次等待让事情变得清楚，哪一次行动才打开局面？那些答案只在你自己的记忆里。",
+        "en": "Let the image take you back to choices you actually faced. If there was a moment of confusion, when did waiting bring clarity, and when did action open a way? Those answers belong to your own memory."
       },
       "present": {
-        "zh": "在这则虚构神谕中，你眼前浮现{scene}。安定的力量，在于纷扰中仍有判断的余地；刚毅的力量，则在于作出选择后能够迈出一步。如果你愿意认同这样的心性，也可留意它的边界：守住原有节奏有时会延误改变，坚定也不必拒绝他人的修正。",
-        "en": "In this fictional oracle, you see {scene}. Steadiness leaves room for judgment when things grow unsettled; firmness gives a choice its next step. If these qualities resonate with you, consider their limits as well: holding to a rhythm can delay change, and resolve need not shut out another person's correction."
+        "zh": "你眼前浮现{scene}。安定的力量，是纷扰中仍留有判断的余地；刚毅的力量，是看清方向后愿意迈出一步。若你在其中找到共鸣，不妨想象这两股力量在同一条路上相遇：守住节奏，却不让节奏变成枷锁；坚定前行，却仍容许修正。",
+        "en": "You see {scene}. Steadiness leaves room for judgment when things grow unsettled; firmness gives a choice its next step. If you recognize something meaningful here, imagine the two forces sharing a road: keeping a rhythm without making it a chain, and moving with resolve without closing the door to correction."
       },
       "future": {
-        "zh": "前路尚未写定。若你在新的岔路上既愿意审视方向，也愿意及时行动，安定与刚毅便可以成为同一段故事中的两股力量。至于道路如何展开，仍取决于你真实的选择与处境。",
-        "en": "The road ahead is unwritten. If at a new crossroads you choose both to reconsider the direction and to take a timely step, steadiness and firmness can become two forces in the same story. What unfolds depends on your actual circumstances and choices."
+        "zh": "前路尚未写定。若你愿意在新的岔路上重新审视方向，又不放弃迈出一步的勇气，安定与刚毅便可能在同一段经历中相互支撑。如何选择，仍在你手中。",
+        "en": "The road ahead is unwritten. If at another crossroads you choose to reconsider the direction and still take a step, steadiness and firmness may sustain each other in a new experience. The choice remains with you."
       },
       "kind": "modern_fictional_composition",
       "trace": {
@@ -115,16 +115,16 @@
       "primary": "T02",
       "support": "T03",
       "past": {
-        "zh": "回望你确实经历过的相遇。若曾有意见不合，哪一次你为不同声音留出了空间，哪一次又需要说明自己的界限？那些真实的片段，才是回望的依据。",
-        "en": "Look back at encounters you actually remember. If views once differed, when did you make room for another voice, and when did you need to state a boundary? Those real moments are the ground of your reflection."
+        "zh": "你可以回望真正发生过的相遇。若曾有不同的声音，哪一次倾听让你看见此前没有留意的事，哪一次则需要说明自己的界限？只从记得的片段中寻找答案。",
+        "en": "Return to encounters you actually remember. If voices once differed, when did listening reveal something you had overlooked, and when did you need to state a boundary? Look for the answer only in remembered moments."
       },
       "present": {
-        "zh": "在这则虚构神谕中，你眼前浮现{scene}。如湖海容纳百川，宽容意味着给差异留有余地；温和则是与人相接的方式。若这样的意象与你相合，你可以体会开放的长处，也看见它的尺度：容纳不等于承担所有事情，平和亦不必以迟来的拒绝为代价。",
-        "en": "In this fictional oracle, you see {scene}. Like a lake receiving many streams, breadth makes room for difference; gentleness shapes how you meet what comes. If this imagery speaks to you, consider openness and its limits: making room need not mean carrying everything, and keeping the peace need not cost you a timely refusal."
+        "zh": "你眼前浮现{scene}。宽容如湖海，给差异留有余地；温和则是相接时的分寸。若你愿意借这一意象思量自己的选择，便可看见两种力量并不相同：容纳并非承担一切，平和也不必以沉默或延迟拒绝为代价。",
+        "en": "You see {scene}. Like a lake receiving streams, breadth makes room for difference; gentleness shapes how you meet what comes. If you wish to reflect through this image, notice the distinction: making room need not mean carrying everything, and keeping the peace need not cost you a timely refusal."
       },
       "future": {
-        "zh": "下一次相遇没有预定的结局。若你愿意同时保留别人的声音与自己的位置，宽容和温和便可能在一次真实的交流中找到新的尺度。你仍可以决定何时倾听，何时作出明确选择。",
-        "en": "No outcome is written for your next encounter. If you choose to leave room for other voices as well as your own place, breadth and gentleness may find a new measure in an actual conversation. You remain free to decide when to listen and when to choose clearly."
+        "zh": "下一次相遇没有预定的结局。若你在为不同声音留出空间时也保留自己的位置，宽容与温和或可在一次真实交流中找到新的尺度。你可以选择何时倾听，何时明确回应。",
+        "en": "No outcome is written for your next encounter. If you leave room for other voices as well as your own place, breadth and gentleness may find a new measure in an actual conversation. You can choose when to listen and when to answer clearly."
       },
       "kind": "modern_fictional_composition",
       "trace": {
@@ -218,16 +218,16 @@
       "primary": "T05",
       "support": "T06",
       "past": {
-        "zh": "回望你真正经历过的约定与交谈。若有一句话改变了事情的走向，或一种承诺需要重新商量，你可以想一想当时的原则与表达怎样相遇。没有发生过的事，不必写入你的过去。",
-        "en": "Recall agreements and conversations you actually experienced. If words changed a situation, or a commitment needed reconsidering, reflect on how principle and expression met at that moment. What did not happen need not be written into your past."
+        "zh": "借这幅意象，你可以回望真正经历过的约定与交谈。若有一句话改变了事情的走向，或一项承诺需要重新商量，当时什么值得守住，什么又需要重新说明？",
+        "en": "Through this image, return to agreements and conversations you actually experienced. If words changed a situation or a commitment needed reconsidering, what was worth keeping, and what needed to be said anew?"
       },
       "present": {
-        "zh": "在这则虚构神谕中，你眼前浮现{scene}。守正是让选择有所依据，慎言则使表达具有分寸与次序。若你愿意在这两个主题中寻找共鸣，可以看见清晰的承诺与有条理的言语如何相辅相成，也不必把某种手段当作永远不变的原则，或等到措辞完美才开口。",
-        "en": "In this fictional oracle, you see {scene}. Principle gives a choice its foundation; measured speech gives expression its care and order. If these themes resonate with you, consider how clear commitments and orderly words can work together, without mistaking a particular method for an unchanging principle or waiting for perfect wording before speaking."
+        "zh": "你眼前浮现{scene}。守正让选择有所依据，慎言使表达有分寸、有次序。若你愿意与这样的心性共鸣，不妨想象两者如何相遇：明白所守的原则，也让言语足够清楚；不把一时的手段当作永远的原则，也不必等到每一句话都完美才开口。",
+        "en": "You see {scene}. Principle gives a choice its foundation; measured speech gives expression care and order. If these themes resonate with you, imagine how they can meet: knowing what is worth keeping while making your words clear, without mistaking a method for an unchanging principle or waiting for perfect wording before speaking."
       },
       "future": {
-        "zh": "将来的约定仍由你作出，话语亦由你选择。若你能在情势变化时重审做法，并在需要沟通的时刻清楚表达，原则与言语或可在新的经历里相互照应。没有哪一页预先决定结果。",
-        "en": "Future agreements and words remain yours to choose. If you reconsider methods when circumstances change and express yourself clearly when communication matters, principle and speech may reinforce one another in a new experience. No page determines the outcome in advance."
+        "zh": "将来的约定仍由你作出，话语亦由你选择。若情势变化时你愿意重审做法，并在需要交流的时刻清楚表达，原则与言语便可能在新的经历里相互照应。没有哪一页预先决定结果。",
+        "en": "Future agreements and words remain yours to choose. If you reconsider methods when circumstances change and speak clearly when communication matters, principle and speech may reinforce one another in a new experience. No page determines the outcome in advance."
       },
       "kind": "modern_fictional_composition",
       "trace": {
@@ -325,73 +325,170 @@
       "id": "MY25-EYE-01",
       "zh": "一扇细长的窗",
       "en": "a slender window",
-      "kind": "modern_scene_imagery_only"
+      "kind": "modern_scene_imagery_only",
+      "pastImage": {
+        "zh": "窄窗里落着一线旧光",
+        "en": "the narrow window holds a thread of old light"
+      },
+      "futureImage": {
+        "zh": "窄窗之外仍有未见的景色",
+        "en": "beyond the narrow window, more of the landscape remains unseen"
+      }
     },
     {
       "id": "MY25-EYE-OX-01",
       "zh": "一盏牛形圆灯",
       "en": "a round ox-shaped lantern",
-      "kind": "modern_scene_imagery_only"
+      "kind": "modern_scene_imagery_only",
+      "pastImage": {
+        "zh": "圆灯映着未褪的光",
+        "en": "the round lantern holds a lingering glow"
+      },
+      "futureImage": {
+        "zh": "圆灯还可照亮另一段路",
+        "en": "the round lantern can illuminate another stretch of road"
+      }
     },
     {
       "id": "MY25-MOUTH-01",
       "zh": "一方宽阔的石门",
       "en": "a broad stone doorway",
-      "kind": "modern_scene_imagery_only"
+      "kind": "modern_scene_imagery_only",
+      "pastImage": {
+        "zh": "石门前的尘迹尚在",
+        "en": "traces of dust linger before the stone doorway"
+      },
+      "futureImage": {
+        "zh": "石门之后仍有未走的路",
+        "en": "beyond the stone doorway, another path lies open"
+      }
     },
     {
       "id": "MY25-MOUTH-ARC-01",
       "zh": "一弯新月",
       "en": "a crescent moon",
-      "kind": "modern_scene_imagery_only"
+      "kind": "modern_scene_imagery_only",
+      "pastImage": {
+        "zh": "新月的倒影落在静水里",
+        "en": "the crescent rests reflected in still water"
+      },
+      "futureImage": {
+        "zh": "新月之外是尚未圆满的夜空",
+        "en": "the crescent leaves the rest of the night sky open"
+      }
     },
     {
       "id": "MY25-MOUTH-OX-01",
       "zh": "一尊丰圆的牛形陶器",
       "en": "a rounded ox-shaped vessel",
-      "kind": "modern_scene_imagery_only"
+      "kind": "modern_scene_imagery_only",
+      "pastImage": {
+        "zh": "陶器映着火光的余温",
+        "en": "the vessel catches the last warmth of the fire"
+      },
+      "futureImage": {
+        "zh": "陶器仍留着可以盛放的空间",
+        "en": "the vessel still has room to hold something new"
+      }
     },
     {
       "id": "MY25-MOUTH-CATFISH-01",
       "zh": "一尾游于深水的鱼",
       "en": "a fish moving through deep water",
-      "kind": "modern_scene_imagery_only"
+      "kind": "modern_scene_imagery_only",
+      "pastImage": {
+        "zh": "水下的鱼划过一圈涟漪",
+        "en": "the fish leaves a ripple beneath the water"
+      },
+      "futureImage": {
+        "zh": "水流仍可通向不同的河湾",
+        "en": "the current can still lead toward different bends"
+      }
     },
     {
       "id": "MY25-MOUTH-SMALL-01",
       "zh": "一尾小鲫鱼",
       "en": "a small crucian carp",
-      "kind": "modern_scene_imagery_only"
+      "kind": "modern_scene_imagery_only",
+      "pastImage": {
+        "zh": "小鱼穿过水中的旧影",
+        "en": "the small carp crosses an old reflection"
+      },
+      "futureImage": {
+        "zh": "小鱼游向尚未抵达的水域",
+        "en": "the small carp moves toward waters not yet reached"
+      }
     },
     {
       "id": "MY25-LIP-THIN-01",
       "zh": "一缕纤细的丝带",
       "en": "a slender ribbon",
-      "kind": "modern_scene_imagery_only"
+      "kind": "modern_scene_imagery_only",
+      "pastImage": {
+        "zh": "丝带的一端隐在雾中",
+        "en": "one end of the ribbon disappears into mist"
+      },
+      "futureImage": {
+        "zh": "丝带的另一端尚未系定",
+        "en": "the other end of the ribbon remains untied"
+      }
     },
     {
       "id": "MY25-LIP-THICK-01",
       "zh": "一重厚实的帷幕",
       "en": "a heavy curtain",
-      "kind": "modern_scene_imagery_only"
+      "kind": "modern_scene_imagery_only",
+      "pastImage": {
+        "zh": "厚帷幕垂在旧光之前",
+        "en": "the heavy curtain hangs before a fading light"
+      },
+      "futureImage": {
+        "zh": "帷幕仍可以被轻轻拉开",
+        "en": "the curtain can still be drawn aside"
+      }
     },
     {
       "id": "MY25-FACE-ROUND-01",
       "zh": "一轮圆月",
       "en": "a full moon",
-      "kind": "modern_scene_imagery_only"
+      "kind": "modern_scene_imagery_only",
+      "pastImage": {
+        "zh": "圆月照着一段远去的夜",
+        "en": "the full moon lights a night receding into the past"
+      },
+      "futureImage": {
+        "zh": "圆月之下仍有未行的路",
+        "en": "beneath the full moon, paths remain untaken"
+      }
     },
     {
       "id": "MY25-NOSE-LONG-01",
       "zh": "一条延向远处的长路",
       "en": "a road stretching into the distance",
-      "kind": "modern_scene_imagery_only"
+      "kind": "modern_scene_imagery_only",
+      "pastImage": {
+        "zh": "长路消失在旧日雾色中",
+        "en": "the long road vanishes into the mist of an earlier day"
+      },
+      "futureImage": {
+        "zh": "长路前方还有未到的转弯",
+        "en": "another turn remains ahead on the long road"
+      }
     },
     {
       "id": "MY25-CHIN-WIDE-01",
       "zh": "一片广阔的大地",
       "en": "a wide expanse of earth",
-      "kind": "modern_scene_imagery_only"
+      "kind": "modern_scene_imagery_only",
+      "pastImage": {
+        "zh": "大地留着风雨的痕迹",
+        "en": "the earth bears traces of wind and rain"
+      },
+      "futureImage": {
+        "zh": "大地仍有未播种的一角",
+        "en": "a corner of the earth remains unsown"
+      }
     }
-  ]
+  ],
+  "imageryNote": "Past and future image clauses are original symbolic fiction. They never assert a reader's experience or predict a real event. Each selected motif remains visible in every chapter; route choice and evidence are independent of face-derived IDs."
 }
