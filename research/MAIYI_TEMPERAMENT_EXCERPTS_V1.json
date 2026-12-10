@@ -179,7 +179,8 @@
     "第十批2026-12-10实际通过PDF截图视觉查看下册69–114号全部46个新页，89号初次截图失败后成功重试，69号旧失败页亦恢复。25、27、34两次截图尝试均报错，馆藏原文件链接重新打开仍失败；容器下载因域名解析失败未能取得PDF，三页不计阅读。卷五72号起金鎖賦、73号起銀匙歌、76号起相形氣色賦（新增）；79号至111号主体为传统气色与吉凶、疾病等论述，不硬凑品性条目。新增9条历史摘录，保留70、71号心相与利人论述的传统善恶报应语境，以及111号作者论通变的语境；不将形貌当作人格、能力、健康、命运证据。原书圈点转为句号；非独立校勘。",
     "第十一批同一编辑视觉复读第一册14个既有扫描页（42、45、46、53、54、62、63、73、79、90、91、95、100、125），纠正两条上下文待核记录，七候选中三条确认字面并新增摘录、一条因古义不明排除、三条仍待核；复读关键篇章13条。保留修订前字段及候选处置记录，非独立校勘。下册25、27、34号PDF截图和500px逐页缩略图均失败，未增加阅读覆盖。",
     "第十二批實際復讀12個掃描頁，整理10組上下文資料，連結21條原有摘錄；三個仍不清晰或語義不適用的候選保留原始資料並排除於當前文學證據，不視為校勘成功。第二冊三缺頁截圖再次失敗，覆蓋不變。",
-    "第十三批实际视觉复读14页，新增12组上下文，关联19条旧摘录；复核论气、达磨及卷五困穷旧包，修正清不枯释句多出的者字。按直接言语伦理、文学修辞候选与形貌条件史料分别保留，不建立真实人格映射。第二册25、27、34号截图仍失败，不计阅读。"
+    "第十三批实际视觉复读14页，新增12组上下文，关联19条旧摘录；复核论气、达磨及卷五困穷旧包，修正清不枯释句多出的者字。按直接言语伦理、文学修辞候选与形貌条件史料分别保留，不建立真实人格映射。第二册25、27、34号截图仍失败，不计阅读。",
+    "第十四批本轮实际打开25个扫描页（第一册16、第二册9），恢复下册25、27、34全部缺页，265→268；再次核对全部入选文学参考的原文页，新增8组上下文及1条跨页集义原文。对其余未链接历史索引作范围筛选而非逐条校勘，保留并排除于当前文学输入。完成有边界的编辑性古籍提取阶段，未独立校勘或批准报告。"
   ],
   "records": [
     {
@@ -195,7 +196,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=64",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-002",
@@ -209,7 +212,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=64",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-003",
@@ -223,7 +228,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=65",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-004",
@@ -237,7 +244,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=65",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-005",
@@ -251,7 +260,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=66",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-006",
@@ -265,7 +276,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=66",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-007",
@@ -279,7 +292,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=66",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-008",
@@ -293,7 +308,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=67",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-009",
@@ -307,7 +324,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=67",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-010",
@@ -321,7 +340,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=67",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-011",
@@ -335,7 +356,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=67",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-012",
@@ -349,7 +372,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=68",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-013",
@@ -363,7 +388,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=68",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-014",
@@ -377,7 +404,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=68",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-015",
@@ -391,7 +420,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=69",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-016",
@@ -405,7 +436,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=69",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-017",
@@ -419,7 +452,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=70",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-018",
@@ -433,7 +468,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=70",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-019",
@@ -447,7 +484,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=71",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-020",
@@ -461,7 +500,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=73",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-021",
@@ -475,7 +516,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=73",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-022",
@@ -489,7 +532,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=73",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-023",
@@ -504,7 +549,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=74",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-024",
@@ -537,7 +584,7 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-16",
-      "literary_reference_disposition": "reference_candidate_not_approved",
+      "literary_reference_disposition": "archive_only",
       "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
@@ -569,7 +616,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=86",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-028",
@@ -583,7 +632,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=87",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-029",
@@ -597,7 +648,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=87",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-030",
@@ -611,7 +664,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=88",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-031",
@@ -625,7 +680,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=89",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-032",
@@ -707,7 +764,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-037",
@@ -721,7 +780,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-038",
@@ -735,7 +796,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-039",
@@ -749,7 +812,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-040",
@@ -763,7 +828,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-041",
@@ -777,7 +844,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-042",
@@ -791,7 +860,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-043",
@@ -805,7 +876,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=58",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-044",
@@ -819,7 +892,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=60",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-045",
@@ -833,7 +908,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=60",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-046",
@@ -847,7 +924,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=61",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-047",
@@ -861,7 +940,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=62",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-048",
@@ -875,7 +956,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=63",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-049",
@@ -889,7 +972,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=63",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-050",
@@ -903,7 +988,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=63",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-051",
@@ -917,7 +1004,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=75",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-052",
@@ -931,7 +1020,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=75",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-053",
@@ -945,7 +1036,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=76",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-054",
@@ -959,7 +1052,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=76",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-055",
@@ -973,7 +1068,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=79",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-056",
@@ -987,7 +1084,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=79",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-057",
@@ -1001,7 +1100,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=79",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-058",
@@ -1015,7 +1116,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=83",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-059",
@@ -1029,7 +1132,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=83",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-060",
@@ -1043,7 +1148,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=83",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-061",
@@ -1057,7 +1164,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=83",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-062",
@@ -1071,7 +1180,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=84",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-063",
@@ -1085,7 +1196,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=93",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-064",
@@ -1099,7 +1212,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=94",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-065",
@@ -1113,7 +1228,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=94",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-066",
@@ -1127,7 +1244,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=95",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-067",
@@ -1141,7 +1260,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=101",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-068",
@@ -1156,7 +1277,8 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=101",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "literary_reference_disposition": "archive_only"
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-069",
@@ -1170,7 +1292,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=104",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-070",
@@ -1184,7 +1308,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=105",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-071",
@@ -1198,7 +1324,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=106",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-072",
@@ -1212,7 +1340,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=109",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-073",
@@ -1226,7 +1356,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=112",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-074",
@@ -1240,7 +1372,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=114",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-075",
@@ -1254,7 +1388,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=115",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-076",
@@ -1268,7 +1404,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=115",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-077",
@@ -1282,7 +1420,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=31",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-078",
@@ -1296,7 +1436,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=33",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-079",
@@ -1310,7 +1452,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=34",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-080",
@@ -1324,7 +1468,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=36",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-081",
@@ -1559,7 +1705,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-23",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-095",
@@ -1573,7 +1722,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-23",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-096",
@@ -1587,7 +1739,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=11",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-24",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-097",
@@ -1601,7 +1756,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=14",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-098",
@@ -1615,7 +1772,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=24",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-099",
@@ -1629,7 +1788,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=26",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-100",
@@ -1643,7 +1804,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=51",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-101",
@@ -1657,7 +1820,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=51",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-102",
@@ -1671,7 +1836,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=51",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-103",
@@ -1685,7 +1852,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=53",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-104",
@@ -1699,7 +1868,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=53",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-105",
@@ -1713,7 +1884,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=54",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-106",
@@ -1727,7 +1900,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=54",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-107",
@@ -1741,7 +1916,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=54",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-108",
@@ -1755,7 +1932,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=54",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-109",
@@ -1769,7 +1948,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=116",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-110",
@@ -1783,7 +1964,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=116",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-111",
@@ -1797,7 +1980,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=116",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-112",
@@ -1811,7 +1996,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=117",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-113",
@@ -1825,7 +2012,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=117",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-114",
@@ -1839,7 +2028,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=122",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-115",
@@ -1853,7 +2044,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=122",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-116",
@@ -1867,7 +2060,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=125",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-117",
@@ -2000,7 +2195,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=127",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-125",
@@ -2033,7 +2230,7 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-07",
-      "literary_reference_disposition": "reference_candidate_not_approved",
+      "literary_reference_disposition": "archive_only",
       "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
@@ -2048,7 +2245,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=132",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-128",
@@ -2062,7 +2261,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=134",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-25",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-129",
@@ -2076,7 +2278,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=134",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-25",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-130",
@@ -2090,7 +2295,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=135",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-26",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-131",
@@ -2104,7 +2312,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=135",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-26",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-132",
@@ -2118,7 +2329,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=137",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-133",
@@ -2132,7 +2345,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=139",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-134",
@@ -2146,7 +2361,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=139",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-135",
@@ -2160,7 +2377,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-136",
@@ -2174,7 +2393,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-137",
@@ -2188,7 +2409,9 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-138",
@@ -2239,7 +2462,9 @@
       "context_note": "印刷第五页正文；传统相法语境，仅史料词汇，不把形貌作为人格证据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-141",
@@ -2256,7 +2481,9 @@
       "context_note": "第五页注文，原文将其放在传统相法论述中。仅文学史索引。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-142",
@@ -2273,7 +2500,9 @@
       "context_note": "第五页正文；带有传统贬抑评价，不作为现实个人评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-143",
@@ -2290,7 +2519,9 @@
       "context_note": "第五页末至第六页首连续注文，前文论机谋；非独立现代人格论断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-144",
@@ -2307,7 +2538,9 @@
       "context_note": "第六页正文，旧式伦理判断，仅保存语汇，不作相貌映射。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=7",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-145",
@@ -2324,7 +2557,9 @@
       "context_note": "第六页注文，作为古代贬抑语料保留，不用于照片持有者评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=7",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-146",
@@ -2341,7 +2576,9 @@
       "context_note": "第十六页注文，随后有传统祸福断语；不用于推断真实个人或命运。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=17",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-147",
@@ -2358,7 +2595,9 @@
       "context_note": "第十九页注文，页顶小注指出该段为女相；性别化历史伦理，不转为个人评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=20",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-148",
@@ -2375,7 +2614,9 @@
       "context_note": "第十九页末注文，性别化相法语境，内部史料限定。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=20",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-149",
@@ -2392,7 +2633,9 @@
       "context_note": "第二十页注文，古书将该语句置于传统相法解释中；仅历史处世语汇。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=21",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-150",
@@ -2409,7 +2652,9 @@
       "context_note": "注文在解释传统唇齿断语，后接岂不自招是非哉。仅历史伦理语汇，不评价照片持有者。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=32",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-151",
@@ -2426,7 +2671,9 @@
       "context_note": "赋文与狼行虎吻并列，古代形貌条件不作为现实人格依据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=32",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-152",
@@ -2443,7 +2690,9 @@
       "context_note": "注文承上述赋文，含历史贬抑评价；仅史料，不生成个人评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=32",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-153",
@@ -2460,7 +2709,9 @@
       "context_note": "赋文与胸上生毫并列，传统身体条件不作为现实性格证据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=36",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-154",
@@ -2477,7 +2728,9 @@
       "context_note": "注文紧随上述赋文，后引经云；仅历史品性语汇。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=36",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-155",
@@ -2494,7 +2747,9 @@
       "context_note": "页末注文关联酒后赤色，非现实推断依据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=37",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-156",
@@ -2571,7 +2826,9 @@
       "context_note": "赋文与眼如雞目并列，历史条件不得用作个人性格证据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=42",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-160",
@@ -2588,7 +2845,9 @@
       "context_note": "原文与威权及传统骨神条件并列；历史伦理语汇，非个人判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=34",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-161",
@@ -2605,7 +2864,9 @@
       "context_note": "原书眼似虎睛句后，注文另称其性必烈；仅内部史料。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=34",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-162",
@@ -2622,7 +2883,9 @@
       "context_note": "原注以牙齿为条件，保留历史词汇，不认可相貌推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=47",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-163",
@@ -2639,7 +2902,9 @@
       "context_note": "原赋与唇薄口尖并列，历史伦理评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=49",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-164",
@@ -2656,7 +2921,9 @@
       "context_note": "原注解释上句，与31页相近但出处不同；仅内部史料。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=49",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-165",
@@ -2673,7 +2940,9 @@
       "context_note": "原赋与发质条件同现，且属性别化传统相法语境；不作为现实判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=51",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-166",
@@ -2690,7 +2959,9 @@
       "context_note": "原注解释温良赋句，另有急燥对照；历史性别化伦理。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=51",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-167",
@@ -2707,7 +2978,9 @@
       "context_note": "女相注文，伴传统贫乏断语；只作史料。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=52",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-168",
@@ -2724,7 +2997,9 @@
       "context_note": "女相赋句，历史性别角色语境，不评价个人。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=53",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-169",
@@ -2741,7 +3016,9 @@
       "context_note": "原注以体貌拘缩为条件，仅保存历史用语。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=56",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-170",
@@ -2758,7 +3035,9 @@
       "context_note": "与前条同一注文，后接无往而不利；古代处世语汇。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=56",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-171",
@@ -2875,7 +3154,9 @@
       "context_note": "卷五第十一页僧道相论述，原文含传统外貌条件；仅史料。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=68",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-177",
@@ -2892,7 +3173,9 @@
       "context_note": "僧道相语境，前文混有性道德与形貌评价；仅历史研究。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=70",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-178",
@@ -2929,7 +3212,10 @@
       "context_note": "原注解释不为现世阴功、亦作来生道果，属于相术自身的伦理与宗教报应观，不作事实主张。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=72",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-27",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-180",
@@ -2946,7 +3232,10 @@
       "context_note": "印刷16页金鎖賦中句，周围多为传统吉凶断语；仅文学行为语汇。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=73",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-28",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-181",
@@ -2963,7 +3252,9 @@
       "context_note": "原文含曲直形貌条件；只索引古代词语，不作现实智力推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=74",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-182",
@@ -2980,7 +3271,9 @@
       "context_note": "同页末段，原文并述眉形与侍从断语，不用于外貌判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=74",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-183",
@@ -2997,7 +3290,9 @@
       "context_note": "原句附近另有读诗书、手作百般的描述，保留技艺语境，不推断真实性格或能力。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=75",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-184",
@@ -3014,7 +3309,9 @@
       "context_note": "印刷44页右首，原文将形貌与伦理、亲缘吉凶混写；仅内部文化史。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=101",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-185",
@@ -3031,7 +3328,10 @@
       "context_note": "卷五印刷55页末段，属于作者论相术学习与通变的自述，不解释为外貌与现实人格之间的证据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=112",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-29",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-186",
@@ -3046,7 +3346,9 @@
       "status": "historical_only",
       "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-187",
@@ -3061,7 +3363,9 @@
       "status": "historical_only",
       "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=92",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
     },
     {
       "id": "MY1925-T-188",
@@ -3076,23 +3380,44 @@
       "status": "historical_only",
       "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=92",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。"
+    },
+    {
+      "id": "MY1925-T-189",
+      "scan_file": 1,
+      "pdf_index": 142,
+      "pdf_index_end": 143,
+      "printed_page": 43,
+      "printed_page_end": 44,
+      "volume": "卷三",
+      "section": "達磨祖師相訣秘傳·總訣第五（續）",
+      "excerpt": "所養之氣。是集義而生之氣也。",
+      "literal_topic": "所养之气、集义",
+      "context_note": "142末至143首跨页，原书区分自然、所养、所袭三种气。只作传统修养文学资料，不当作身体气色或现实人格证据。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=143",
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-30",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     }
   ],
   "counts": {
-    "pages_read": 265,
-    "excerpt_records": 188,
+    "pages_read": 268,
+    "excerpt_records": 189,
     "context_pending": 0,
     "remaining_in_this_pdf": 0,
     "pending_new_candidates": 0,
     "total_scanned_pages": 268,
-    "remaining_across_both_files": 3,
+    "remaining_across_both_files": 0,
     "first_scan_pages_read": 153,
-    "second_scan_pages_read": 112,
-    "remaining_in_second_pdf": 3,
+    "second_scan_pages_read": 115,
+    "remaining_in_second_pdf": 0,
     "excluded_unresolved_candidates": 3
   },
-  "phase1_complete": false,
+  "phase1_complete": true,
   "pending_transcription_candidates": [],
   "source_inventory": {
     "physical_scan_files": [
@@ -3106,13 +3431,13 @@
         "file": 2,
         "pages": 115,
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf",
-        "read": 112
+        "read": 115
       }
     ],
     "total_scanned_pages": 268,
     "logical_volumes": 5,
     "metadata_source": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44092_麻衣相法_第2卷.pdf",
-    "note": "第一册153页沿用已提交初读记录；第二册112/115页，25、27、34号未能打开；卷五112号为终页，113号版权页确认民国十四年十二月出版、秦慎安校勘、文明书局、全二册，114号为封底。"
+    "note": "两册扫描初读覆盖完整（第一册153页沿用已提交记录，第二册原有112页加本次实见25、27、34号）；卷四、卷五印刷页分别计数。"
   },
   "second_scan": {
     "source_pdf": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf",
@@ -3143,13 +3468,16 @@
       22,
       23,
       24,
+      25,
       26,
+      27,
       28,
       29,
       30,
       31,
       32,
       33,
+      34,
       35,
       36,
       37,
@@ -3231,16 +3559,8 @@
       113,
       114
     ],
-    "unreviewed_pages_zero_based": [
-      25,
-      27,
-      34
-    ],
-    "screenshot_failed_pages_zero_based": [
-      25,
-      27,
-      34
-    ]
+    "unreviewed_pages_zero_based": [],
+    "screenshot_failed_pages_zero_based": []
   },
   "calibration_review": {
     "date": "2026-12-10",
@@ -3697,8 +4017,8 @@
         "printed_page": 30,
         "section": "達磨祖師相訣秘傳·總訣第一（續）",
         "text": "俱好。不如心好。",
-        "context": "承前身相论述，下文谈心取相、阴骘纹及佛眼、好义施仁与子孙福报；属于传统宗教伦理和相术思想，不构成现代人格证据。",
-        "disposition": "literary_reference_only",
+        "context": "128末至129首：耳目口鼻諸身相俱好。不如心好。下文若心取相与阴骘纹、佛眼论述及子孙福报；125可作为古代心性文学引文，126“好義施仁”明确是佛眼条件，归档。",
+        "disposition": "mixed_reference",
         "id": "MY1925-CONTEXT-07",
         "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=130",
         "record_ids": [
@@ -3713,7 +4033,7 @@
         "printed_page": 44,
         "section": "達磨祖師相訣秘傳·總訣第五（續）",
         "text": "吾能自安物不能擾。",
-        "context": "原句接所袭之气、邪气等旧式论述，同页另有喜怒哀懼及色变、五色、疾病、财禄断语；仅以自安句为文学资料，139保留历史情志气色语境、不进入文学品性候选。",
+        "context": "142–143页区分自然、所养、所袭之气。前句所養之氣是集義而生之氣也见新跨页上下文；吾能自安物不能擾之后接所袭之气、邪气等旧式论述。139色变语汇仅历史档案。",
         "disposition": "mixed_reference",
         "id": "MY1925-CONTEXT-08",
         "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
@@ -3940,6 +4260,131 @@
         ],
         "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
         "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-23",
+        "scan_file": 1,
+        "pdf_index": 47,
+        "printed_page": 34,
+        "section": "論氣（詩）",
+        "text": "小人多急躁。君子則寬舒。暴戾災相及。深沈福有餘。誰知公輔量。虛受若重湖。",
+        "context": "卷一末诗，前文以气察贤愚，诗中混合伦理等级、吉凶与公辅意象。094的等级评价仅归档；095的水域比喻可作独立文学修辞，不用于个人断言。",
+        "disposition": "mixed_reference",
+        "record_ids": [
+          "MY1925-T-094",
+          "MY1925-T-095"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
+        "review_method": "same-editor direct PDF screenshot visual reread 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-24",
+        "scan_file": 1,
+        "pdf_index": 10,
+        "printed_page": 9,
+        "section": "觀人八法·二曰厚",
+        "text": "體貌敦重謂之厚。主福祿也。其量如滄海。其器如萬斛之舟。引之不來。而搖之不動也。",
+        "context": "卷首图说，形貌与福禄仅作为历史条件存档。海、舟比喻可作为独立文学意象；不以图像或脸型判断真实气量。",
+        "disposition": "reference_candidate_not_approved",
+        "record_ids": [
+          "MY1925-T-096"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=11",
+        "review_method": "same-editor direct PDF screenshot visual reread 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-25",
+        "scan_file": 1,
+        "pdf_index": 133,
+        "printed_page": 34,
+        "section": "達磨祖師相訣秘傳·總訣第三（續）",
+        "text": "行來幾度開懷。性燥而難與同樂。別去三番回首。多疑而莫與同憂。",
+        "context": "原页分别以解衣、回首行为为条件，并有贬抑注文；两句之间原有解释，非连续全文。仅历史档案，不对照片持有者评价。",
+        "disposition": "archive_only",
+        "record_ids": [
+          "MY1925-T-128",
+          "MY1925-T-129"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=134",
+        "review_method": "same-editor direct PDF screenshot visual reread 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-26",
+        "scan_file": 1,
+        "pdf_index": 134,
+        "printed_page": 35,
+        "section": "達磨祖師相訣秘傳·總訣第三（續）",
+        "text": "語對人眼不對人。心疑而志則專。終非好相識。",
+        "context": "同页另一处：眼慈者輕財。財不聚而不缺。两处均为传统相法条件，不能作为人格或财务事实，仅存史料。",
+        "disposition": "archive_only",
+        "record_ids": [
+          "MY1925-T-130",
+          "MY1925-T-131"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=135",
+        "review_method": "same-editor direct PDF screenshot visual reread 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-27",
+        "scan_file": 2,
+        "pdf_index": 71,
+        "printed_page": 15,
+        "section": "卷五正文及注文（承前）",
+        "text": "學相者宜通此理。其術有益於人。其報亦及乎己。豈待來生哉。",
+        "context": "注文解释相术与现世阴功、来生道果；属宗教伦理及术业自述，不据此推断真实品性或报应。",
+        "disposition": "archive_only",
+        "record_ids": [
+          "MY1925-T-179"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=72",
+        "review_method": "same-editor direct PDF screenshot visual reread 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-28",
+        "scan_file": 2,
+        "pdf_index": 72,
+        "printed_page": 16,
+        "section": "金鎖賦",
+        "text": "作事弄巧反成拙。",
+        "context": "原句在赋文关于山根、兄弟、祖宅及事务吉凶的连续断语中；仅历史索引，不孤立提炼为真实个人行为。",
+        "disposition": "archive_only",
+        "record_ids": [
+          "MY1925-T-180"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=73",
+        "review_method": "same-editor direct PDF screenshot visual reread 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-29",
+        "scan_file": 2,
+        "pdf_index": 111,
+        "printed_page": 55,
+        "section": "相形氣色賦（末）",
+        "text": "圓機之士不泥於文。通變之才自符於古。",
+        "context": "前句听声知吉凶，后文提到柳莊、麻衣、許負、班唐；这是作者谈相术阅读与写作，不作为一般人格结论。",
+        "disposition": "archive_only",
+        "record_ids": [
+          "MY1925-T-185"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=112",
+        "review_method": "same-editor direct PDF screenshot visual reread 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-30",
+        "scan_file": 1,
+        "pdf_index": 142,
+        "pdf_index_end": 143,
+        "printed_page_end": 44,
+        "printed_page": 43,
+        "section": "達磨祖師相訣秘傳·總訣第五（續）",
+        "text": "自然之氣。五行之秀氣也。吾稟受之。其清常存。所養之氣。是集義而生之氣也。",
+        "context": "142页末“是集義而生之”至143页首“氣也”，随后为吾能自安物不能擾及所袭之气、邪气；历史修养观，非现代气色或人格判断。",
+        "disposition": "reference_candidate_not_approved",
+        "record_ids": [
+          "MY1925-T-189"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=143",
+        "review_method": "same-editor direct PDF screenshot visual reread 2026-12-10; punctuation normalized; not independent"
       }
     ],
     "excluded_candidates": [
@@ -4029,7 +4474,18 @@
       "MY1925-T-158",
       "MY1925-T-171",
       "MY1925-T-172",
-      "MY1925-T-173"
+      "MY1925-T-173",
+      "MY1925-T-094",
+      "MY1925-T-095",
+      "MY1925-T-096",
+      "MY1925-T-128",
+      "MY1925-T-129",
+      "MY1925-T-130",
+      "MY1925-T-131",
+      "MY1925-T-179",
+      "MY1925-T-180",
+      "MY1925-T-185",
+      "MY1925-T-189"
     ],
     "limits": "Only the linked records have a new context packet. Other records remain historical ledger entries without this level of context review. No literary theme grouping, no photo-personality mapping.",
     "latest_pass": {
@@ -4080,11 +4536,141 @@
       "limits": "Only context packet linked records have this level of review. Remaining records are historical index; no approval or theme grouping. Earlier context review retained."
     },
     "coverage": {
-      "packets": 22,
-      "linked": 40,
-      "remaining_historical_index": 148,
-      "reference_candidates": 25,
-      "archive_linked": 15
+      "packets": 30,
+      "linked": 51,
+      "remaining_historical_index": 138,
+      "reference_candidates": 26,
+      "archive_linked": 25
+    },
+    "final_editorial_pass": {
+      "date": "2026-12-10",
+      "reread_pages": {
+        "first": [
+          10,
+          39,
+          41,
+          42,
+          44,
+          45,
+          46,
+          47,
+          84,
+          125,
+          128,
+          129,
+          133,
+          134,
+          142,
+          143
+        ],
+        "second": [
+          25,
+          27,
+          34,
+          57,
+          58,
+          61,
+          71,
+          72,
+          111
+        ]
+      },
+      "recovered_pages": [
+        {
+          "pdf_index": 25,
+          "summary": "邓通、梁武帝、班超等相法案例及命运断语"
+        },
+        {
+          "pdf_index": 27,
+          "summary": "神气、气色及寿夭疾病等传统论述"
+        },
+        {
+          "pdf_index": 34,
+          "summary": "含心性急、怒气等与眼髭、唇眉条件及灾祸相连的旧式断语；不纳入独立文学证据"
+        }
+      ],
+      "new_packets": 8,
+      "new_linked_records": [
+        "MY1925-T-094",
+        "MY1925-T-095",
+        "MY1925-T-096",
+        "MY1925-T-128",
+        "MY1925-T-129",
+        "MY1925-T-130",
+        "MY1925-T-131",
+        "MY1925-T-179",
+        "MY1925-T-180",
+        "MY1925-T-185",
+        "MY1925-T-189"
+      ],
+      "archive_scope": "remaining unlinked records screened from index only; not verified or deleted",
+      "candidate_ids": [
+        "MY1925-T-024",
+        "MY1925-T-084",
+        "MY1925-T-085",
+        "MY1925-T-086",
+        "MY1925-T-087",
+        "MY1925-T-088",
+        "MY1925-T-089",
+        "MY1925-T-090",
+        "MY1925-T-091",
+        "MY1925-T-092",
+        "MY1925-T-093",
+        "MY1925-T-095",
+        "MY1925-T-096",
+        "MY1925-T-117",
+        "MY1925-T-118",
+        "MY1925-T-119",
+        "MY1925-T-121",
+        "MY1925-T-122",
+        "MY1925-T-123",
+        "MY1925-T-125",
+        "MY1925-T-138",
+        "MY1925-T-171",
+        "MY1925-T-172",
+        "MY1925-T-173",
+        "MY1925-T-175",
+        "MY1925-T-189"
+      ],
+      "limits": "same-editor review; not independent; no exhaustive diplomatic transcription or scientific personal inference"
     }
+  },
+  "phase1_completion_scope": {
+    "date": "2026-12-10",
+    "status": "bounded_editorial_extraction_complete_for_internal_literary_theme_research",
+    "basis": "complete carried-forward scan inventory; recovered three gaps; all selected literary references re-opened in current pass and context-linked; all other historical records retained and excluded from current corpus; unresolved three candidate readings explicitly isolated",
+    "independent_calibration": false,
+    "all_records_independently_verified": false,
+    "report_approval": false,
+    "theme_input_ids": [
+      "MY1925-T-024",
+      "MY1925-T-084",
+      "MY1925-T-085",
+      "MY1925-T-086",
+      "MY1925-T-087",
+      "MY1925-T-088",
+      "MY1925-T-089",
+      "MY1925-T-090",
+      "MY1925-T-091",
+      "MY1925-T-092",
+      "MY1925-T-093",
+      "MY1925-T-095",
+      "MY1925-T-096",
+      "MY1925-T-117",
+      "MY1925-T-118",
+      "MY1925-T-119",
+      "MY1925-T-121",
+      "MY1925-T-122",
+      "MY1925-T-123",
+      "MY1925-T-125",
+      "MY1925-T-138",
+      "MY1925-T-171",
+      "MY1925-T-172",
+      "MY1925-T-173",
+      "MY1925-T-175",
+      "MY1925-T-189"
+    ],
+    "reopen_if": "clearer scan resolves excluded readings or a later theme field needs specific source verification",
+    "limits": "not exhaustive transcription, not independent review, not report gate approval; no face-to-personality mapping"
   }
 }
