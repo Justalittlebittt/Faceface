@@ -175,7 +175,8 @@
     "第六批实际逐页打开第一册115–152号扫描图（0编号）38页；115–122掌纹图，123–124论足及足纹，124末至149達磨祖師相訣秘傳（卷三终），150–151书目广告，152封底。新增31条历史摘录，重点保留125号页七组对照原文及其可辨解释、129号页心性修养语句、143号页自安与喜怒哀惧；不把历史贬抑、性别伦理、外貌条件或吉凶断语用于真实个人评价。未增加无明确品性论述的图式。原书圈点部分转为句号；独立校勘及完整条件仍未完成。第一册扫描初读全部覆盖，第二册未读；旧候选尚待复核。",
     "第七批（2026-12-10）核实第二册馆藏元数据与原始PDF（115页），实际视觉查看0–23号扫描页，0为下册封面，1–23为卷四《麻衣先生石室神異賦》及注文。新增10条历史语汇摘录，其中第五、六页心量必重而不輕也跨页，单独标明终止页。未摘录页面仍不可判为没有材料；多为传统吉凶、形貌、寿夭、气色等论述，未将它们转换为人格判断。区分赋文与注文；原文圈点未全量录入，非独立校勘。新增scan_file以明确两册来源；原source_pdf及pages_read_zero_based仍只指第一册，第二册独立使用second_scan。counts.pages_read自此为两册合计，remaining_in_this_pdf仍指第一册。",
     "第八批2026-12-10实际成功打开第二册24、26、28–32、35–42、44号扫描页共16页（从0编号）。25、27、33、34、43、45截图报错，前两页重复尝试仍失败；不计入阅读。卷四神異賦及注文，多数为传统气色、疾病、寿夭、吉凶叙述；仅新增10条可辨的品性/处世历史摘录。其余页未新增不等于无相关信息。41号注文中性情与诚信并列处需复读，不扩大摘录。原文完整条件及独立校勘仍未完成。",
-    "第九批2026-12-10实际视觉查看下册33、43、45、46–68号共26个新增扫描页。补回上批3个失败页；25、27、34仍失败，69新失败。卷四56号结束，卷五57号首页，印刷页重置。新增17条历史短摘录，优先记录57–58、61号言语条理、襟怀与困穷时态度的论述；部分历史贬抑与性别化伦理仅保留内部史料。未摘录的页多为传统吉凶、五行形局、僧道相等，不等于无信息。未独立校勘及完整条件转录，未归并底色。"
+    "第九批2026-12-10实际视觉查看下册33、43、45、46–68号共26个新增扫描页。补回上批3个失败页；25、27、34仍失败，69新失败。卷四56号结束，卷五57号首页，印刷页重置。新增17条历史短摘录，优先记录57–58、61号言语条理、襟怀与困穷时态度的论述；部分历史贬抑与性别化伦理仅保留内部史料。未摘录的页多为传统吉凶、五行形局、僧道相等，不等于无信息。未独立校勘及完整条件转录，未归并底色。",
+    "第十批2026-12-10实际通过PDF截图视觉查看下册69–114号全部46个新页，89号初次截图失败后成功重试，69号旧失败页亦恢复。25、27、34两次截图尝试均报错，馆藏原文件链接重新打开仍失败；容器下载因域名解析失败未能取得PDF，三页不计阅读。卷五72号起金鎖賦、73号起銀匙歌、76号起相形氣色賦（新增）；79号至111号主体为传统气色与吉凶、疾病等论述，不硬凑品性条目。新增9条历史摘录，保留70、71号心相与利人论述的传统善恶报应语境，以及111号作者论通变的语境；不将形貌当作人格、能力、健康、命运证据。原书圈点转为句号；非独立校勘。"
   ],
   "records": [
     {
@@ -2752,19 +2753,172 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=68",
       "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-177",
+      "scan_file": 2,
+      "pdf_index": 69,
+      "pdf_index_end": 69,
+      "printed_page": 13,
+      "printed_page_end": 13,
+      "volume": "卷五",
+      "section": "卷五正文及注文（承前）",
+      "text_kind": "正文",
+      "excerpt": "舉止多輕",
+      "literal_topic": "举止轻率",
+      "context_note": "僧道相语境，前文混有性道德与形貌评价；仅历史研究。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=70",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-178",
+      "scan_file": 2,
+      "pdf_index": 70,
+      "pdf_index_end": 70,
+      "printed_page": 14,
+      "printed_page_end": 14,
+      "volume": "卷五",
+      "section": "卷五正文及注文（承前）",
+      "text_kind": "正文",
+      "excerpt": "未觀形貌。先用心相。",
+      "literal_topic": "先论心相",
+      "context_note": "前文以现世修行、前生作恶解释富贵贫穷，后注谈善恶报应及裴度自赞画像；保留历史思想语境，不认可报应或外貌推断。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=71",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-179",
+      "scan_file": 2,
+      "pdf_index": 71,
+      "pdf_index_end": 71,
+      "printed_page": 15,
+      "printed_page_end": 15,
+      "volume": "卷五",
+      "section": "卷五正文及注文（承前）",
+      "text_kind": "注文",
+      "excerpt": "其術有益於人。其報亦及乎己。",
+      "literal_topic": "利人、及己",
+      "context_note": "原注解释不为现世阴功、亦作来生道果，属于相术自身的伦理与宗教报应观，不作事实主张。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=72",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-180",
+      "scan_file": 2,
+      "pdf_index": 72,
+      "pdf_index_end": 72,
+      "printed_page": 16,
+      "printed_page_end": 16,
+      "volume": "卷五",
+      "section": "金鎖賦",
+      "text_kind": "正文",
+      "excerpt": "作事弄巧反成拙",
+      "literal_topic": "弄巧成拙",
+      "context_note": "印刷16页金鎖賦中句，周围多为传统吉凶断语；仅文学行为语汇。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=73",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-181",
+      "scan_file": 2,
+      "pdf_index": 73,
+      "pdf_index_end": 73,
+      "printed_page": 17,
+      "printed_page_end": 17,
+      "volume": "卷五",
+      "section": "金鎖賦（續）",
+      "text_kind": "正文",
+      "excerpt": "多學又聰俊",
+      "literal_topic": "多学、聪俊",
+      "context_note": "原文含曲直形貌条件；只索引古代词语，不作现实智力推断。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=74",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-182",
+      "scan_file": 2,
+      "pdf_index": 73,
+      "pdf_index_end": 73,
+      "printed_page": 17,
+      "printed_page_end": 17,
+      "volume": "卷五",
+      "section": "金鎖賦（續）",
+      "text_kind": "正文",
+      "excerpt": "性巧能通變",
+      "literal_topic": "巧、通变",
+      "context_note": "同页末段，原文并述眉形与侍从断语，不用于外貌判断。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=74",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-183",
+      "scan_file": 2,
+      "pdf_index": 74,
+      "pdf_index_end": 74,
+      "printed_page": 18,
+      "printed_page_end": 18,
+      "volume": "卷五",
+      "section": "銀匙歌（續）",
+      "text_kind": "正文",
+      "excerpt": "心中巧",
+      "literal_topic": "巧",
+      "context_note": "原句附近另有读诗书、手作百般的描述，保留技艺语境，不推断真实性格或能力。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=75",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-184",
+      "scan_file": 2,
+      "pdf_index": 100,
+      "pdf_index_end": 100,
+      "printed_page": 44,
+      "printed_page_end": 44,
+      "volume": "卷五",
+      "section": "論中下二停凶氣（續）",
+      "text_kind": "正文",
+      "excerpt": "情性多剛",
+      "literal_topic": "刚",
+      "context_note": "印刷44页右首，原文将形貌与伦理、亲缘吉凶混写；仅内部文化史。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=101",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-185",
+      "scan_file": 2,
+      "pdf_index": 111,
+      "pdf_index_end": 111,
+      "printed_page": 55,
+      "printed_page_end": 55,
+      "volume": "卷五",
+      "section": "相形氣色賦（末）",
+      "text_kind": "正文",
+      "excerpt": "圓機之士不泥於文。通變之才自符於古。",
+      "literal_topic": "不拘泥、通变",
+      "context_note": "卷五印刷55页末段，属于作者论相术学习与通变的自述，不解释为外貌与现实人格之间的证据。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=112",
+      "use": "internal historical research only; no personal inference, no executable mapping"
     }
   ],
   "counts": {
-    "pages_read": 219,
-    "excerpt_records": 176,
+    "pages_read": 265,
+    "excerpt_records": 185,
     "context_pending": 2,
     "remaining_in_this_pdf": 0,
     "pending_new_candidates": 7,
     "total_scanned_pages": 268,
-    "remaining_across_both_files": 49,
+    "remaining_across_both_files": 3,
     "first_scan_pages_read": 153,
-    "second_scan_pages_read": 66,
-    "remaining_in_second_pdf": 49
+    "second_scan_pages_read": 112,
+    "remaining_in_second_pdf": 3
   },
   "phase1_complete": false,
   "pending_transcription_candidates": [
@@ -2844,13 +2998,13 @@
         "file": 2,
         "pages": 115,
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf",
-        "read": 66
+        "read": 112
       }
     ],
     "total_scanned_pages": 268,
     "logical_volumes": 5,
     "metadata_source": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44092_麻衣相法_第2卷.pdf",
-    "note": "第一册153页初读记录沿用；第二册0–68号中25、27、34未读，69号截图失败。卷四在56号印刷56页结束，卷五57号起印刷页重置为1。"
+    "note": "第一册153页沿用已提交初读记录；第二册112/115页，25、27、34号未能打开；卷五112号为终页，113号版权页确认民国十四年十二月出版、秦慎安校勘、文明书局、全二册，114号为封底。"
   },
   "second_scan": {
     "source_pdf": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf",
@@ -2921,12 +3075,7 @@
       65,
       66,
       67,
-      68
-    ],
-    "unreviewed_pages_zero_based": [
-      25,
-      27,
-      34,
+      68,
       69,
       70,
       71,
@@ -2974,11 +3123,15 @@
       113,
       114
     ],
+    "unreviewed_pages_zero_based": [
+      25,
+      27,
+      34
+    ],
     "screenshot_failed_pages_zero_based": [
       25,
       27,
-      34,
-      69
+      34
     ]
   }
 }
