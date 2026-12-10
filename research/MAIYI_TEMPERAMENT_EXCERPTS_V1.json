@@ -1,6 +1,6 @@
 {
   "schema": "historical-temperament-excerpt-ledger-v1",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "edition": "项目登记1925年文明书局秦慎安校勘本",
   "source_pdf": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf",
   "pdf_page_count": 153,
@@ -172,7 +172,8 @@
     "第三批视觉读取第一册99–114号扫描页（从0编号）。99为卷二结束页，100–114为卷三论四肢、论手、论掌纹、论手背纹及手纹图。新增10条仅作历史品性语汇索引；其他页未新增短摘录不等于无相关内容。100页性鄙后字及全段条件仍待校勘；不作手纹或面貌到现实性格的映射。",
     "第四批以本次实际打开的第一册扫描图为准，视觉读取28–33、35–48（0编号），共20个新页。涵盖四瀆、五星六曜、四/八學堂、人面總論、五形象說、論形、論神及有餘/不足、論聲、論氣、卷二相骨首頁。新增19条历史摘录，优先保留42/45/46页连续修养论述；28页承前的無慈愛未单独新增，待前页上下文；其余未摘录不表示无相关内容。原书圈点以现代句号转写，未独立校勘。上一轮对话中未写入的24页不额外计数。",
     "第五批实际打开第一册0–4、8–26、49–53号扫描图（0编号），29个新页。0–4为封面与部位图；8–13为图说（10–13觀人八法）；14–19为部位、流年及识限歌；20–26十二宮、五官總論開頭；49–53卷二相骨续、相肉、相頭並髮、相額、論面。仅13条明确品性或伦理短摘录；其他页未新增不表示无信息，细小夹注及完整条件仍需校勘。卷首圖說与卷一独立编号。第50号性剛而傾中傾的语义待校勘；53号性易、性難未纳入正式摘录，避免脱离原意。",
-    "第六批实际逐页打开第一册115–152号扫描图（0编号）38页；115–122掌纹图，123–124论足及足纹，124末至149達磨祖師相訣秘傳（卷三终），150–151书目广告，152封底。新增31条历史摘录，重点保留125号页七组对照原文及其可辨解释、129号页心性修养语句、143号页自安与喜怒哀惧；不把历史贬抑、性别伦理、外貌条件或吉凶断语用于真实个人评价。未增加无明确品性论述的图式。原书圈点部分转为句号；独立校勘及完整条件仍未完成。第一册扫描初读全部覆盖，第二册未读；旧候选尚待复核。"
+    "第六批实际逐页打开第一册115–152号扫描图（0编号）38页；115–122掌纹图，123–124论足及足纹，124末至149達磨祖師相訣秘傳（卷三终），150–151书目广告，152封底。新增31条历史摘录，重点保留125号页七组对照原文及其可辨解释、129号页心性修养语句、143号页自安与喜怒哀惧；不把历史贬抑、性别伦理、外貌条件或吉凶断语用于真实个人评价。未增加无明确品性论述的图式。原书圈点部分转为句号；独立校勘及完整条件仍未完成。第一册扫描初读全部覆盖，第二册未读；旧候选尚待复核。",
+    "第七批（2026-12-10）核实第二册馆藏元数据与原始PDF（115页），实际视觉查看0–23号扫描页，0为下册封面，1–23为卷四《麻衣先生石室神異賦》及注文。新增10条历史语汇摘录，其中第五、六页心量必重而不輕也跨页，单独标明终止页。未摘录页面仍不可判为没有材料；多为传统吉凶、形貌、寿夭、气色等论述，未将它们转换为人格判断。区分赋文与注文；原文圈点未全量录入，非独立校勘。新增scan_file以明确两册来源；原source_pdf及pages_read_zero_based仍只指第一册，第二册独立使用second_scan。counts.pages_read自此为两册合计，remaining_in_this_pdf仍指第一册。"
   ],
   "records": [
     {
@@ -186,7 +187,8 @@
       "context_note": "正文承前，局部段落界限待继续读前页；不独立确认完整条件。",
       "status": "context_pending",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=64",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-002",
@@ -199,7 +201,8 @@
       "context_note": "诗句上下文另有吉凶断语；字义不作现代扩展。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=64",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-003",
@@ -212,7 +215,8 @@
       "context_note": "正文中与黑白分明相邻，断句及完整相型须保留同页上下文。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=65",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-004",
@@ -225,7 +229,8 @@
       "context_note": "正文中与多种传统眼类并列；图式说明另见扫描66页。此前牛眼主题引申为好奇，不应冒充原文。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=65",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-005",
@@ -238,7 +243,8 @@
       "context_note": "图下诗句兼述波长、神清和功名；非单一形态条件。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=66",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-006",
@@ -251,7 +257,8 @@
       "context_note": "图题旁短语，正文另列多个观察条件；不把题签扩展为心理诊断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=66",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-007",
@@ -264,7 +271,8 @@
       "context_note": "图下正文；图文还有波纹、眼形和其他吉祥叙述。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=66",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-008",
@@ -277,7 +285,8 @@
       "context_note": "图下诗句，另有余纹及形态叙述；不将一项测量等同该历史图式。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=67",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-009",
@@ -290,7 +299,8 @@
       "context_note": "图下正文同栏也有不贪不酷；两者都保留，不只取单一正负评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=67",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-010",
@@ -303,7 +313,8 @@
       "context_note": "与前条同图同栏；属历史政治伦理语言，不解释为现代测评。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=67",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-011",
@@ -316,7 +327,8 @@
       "context_note": "同栏另列眼睛及瞳人条件，不归入相邻牛眼。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=67",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-012",
@@ -329,7 +341,8 @@
       "context_note": "图下正文与目光、波纹等叙述同现；保留图式整体语境。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=68",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-013",
@@ -342,7 +355,8 @@
       "context_note": "正文与视线、眼形和际遇叙述并列；暂不解释为果断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=68",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-014",
@@ -355,7 +369,8 @@
       "context_note": "图下正文；同栏有平视及和容叙述。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=68",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-015",
@@ -368,7 +383,8 @@
       "context_note": "图下正文，保留简短原句；不转译为确定的现代性格。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=69",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-016",
@@ -381,7 +397,8 @@
       "context_note": "原文负面伦理判断；仅内部史料，不作为人身评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=69",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-017",
@@ -394,7 +411,8 @@
       "context_note": "图下正文，另有多项观察与福寿断语。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=70",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-018",
@@ -407,7 +425,8 @@
       "context_note": "图下诗句；非可测量人格指标。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=70",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-019",
@@ -420,7 +439,8 @@
       "context_note": "图下正文；仅内部史料，不可由外貌判断暴力倾向。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=71",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-020",
@@ -433,7 +453,8 @@
       "context_note": "图下正文同时含其他评价，保留原并列，不转译为对用户的多疑判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=73",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-021",
@@ -446,7 +467,8 @@
       "context_note": "图题旁短语；同栏正文另有性且刚义，及行步等非眼部观察。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=73",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-022",
@@ -459,7 +481,8 @@
       "context_note": "与前条同图，区分题签和正文，不计为新相型。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=73",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-023",
@@ -472,7 +495,8 @@
       "context_note": "原句前后还有口部及眼部多项叙述；不是眼形单条件，短语断句待复核。",
       "status": "context_pending",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=74",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-024",
@@ -485,7 +509,8 @@
       "context_note": "段首定义口为言语之门；描述言语德行，而非几何形态独立规则。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-025",
@@ -498,7 +523,8 @@
       "context_note": "与口德定义相邻；可作为历史言语伦理材料，不按外貌评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-026",
@@ -511,7 +537,8 @@
       "context_note": "同栏还含口部比喻及贤人之说；不可只截取口宽。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-027",
@@ -524,7 +551,8 @@
       "context_note": "诗句中与口方四字相邻；不独立视为现代人格条件。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=86",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-028",
@@ -537,7 +565,8 @@
       "context_note": "图下诗句兼述唇和口角；未与现有大口卡认定等同。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=87",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-029",
@@ -550,7 +579,8 @@
       "context_note": "图下诗句，完整图示兼述口形、齿及唇色；不是直接性情断语。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=87",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-030",
@@ -563,7 +593,8 @@
       "context_note": "与衣禄、唇厚丰等古代叙述同栏；不是现代人格推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=88",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-031",
@@ -576,7 +607,8 @@
       "context_note": "图下正文；不将口形等同实际心情或能力。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=89",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-032",
@@ -589,7 +621,8 @@
       "context_note": "原段同时讨论上下唇、厚薄、相称及其他历史说法；不将合计唇厚视为完整古籍条件。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=91",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-033",
@@ -602,7 +635,8 @@
       "context_note": "与上下两相称相关的历史段落；不同于上一条忠信。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=91",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-034",
@@ -615,7 +649,8 @@
       "context_note": "同段厚薄对比；仅内部史料，不沿用为用户诚信评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=91",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-035",
@@ -628,7 +663,8 @@
       "context_note": "同页纹理叙述附近；保留历史用语，不作心理诊断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=91",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-036",
@@ -641,7 +677,8 @@
       "context_note": "正文首段，前列清细、平阔、秀长等多项描述；历史能力观念，不是现代人格或智力评估。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-037",
@@ -654,7 +691,8 @@
       "context_note": "同一段反面描述；仅史料，不转化为人物评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-038",
@@ -667,7 +705,8 @@
       "context_note": "承接气刚的句子；不擅自解为外向、好胜。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-039",
@@ -680,7 +719,8 @@
       "context_note": "同段眉尾论述；不用于对真实人评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-040",
@@ -693,7 +733,8 @@
       "context_note": "诀曰一段；保留原文并列含义，不改写为现代性格。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-041",
@@ -706,7 +747,8 @@
       "context_note": "诀曰一段，另附禄的传统说法；不作为诚信判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-042",
@@ -719,7 +761,8 @@
       "context_note": "跨相邻栏，原书心理社会观念；不作诊断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=55",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-043",
@@ -732,7 +775,8 @@
       "context_note": "图下末段，另有亲族与贵人叙述；完整图式非单一眉长。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=58",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-044",
@@ -745,7 +789,8 @@
       "context_note": "图下诗句跨栏，另有鸡黍约等用典；暂保留历史伦理语汇。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=60",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-045",
@@ -758,7 +803,8 @@
       "context_note": "图下诗句，后续句中有褒贬混合，不将心巧独立定义为某人格类型。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=60",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-046",
@@ -771,7 +817,8 @@
       "context_note": "图下叙述跨栏，另有富贵断语；胆志不直接等同现代果断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=61",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-047",
@@ -784,7 +831,8 @@
       "context_note": "正文中与寿数断语并列；仅历史用语，不作现实心理判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=62",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-048",
@@ -797,7 +845,8 @@
       "context_note": "相目正文承前，另有不同形态、神色及旧式断语；不把性急扩展为暴力倾向。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=63",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-049",
@@ -810,7 +859,8 @@
       "context_note": "正文相邻有眼势、视、神等多个传统观察维度；此句描述神态，不自动归为性格。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=63",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-050",
@@ -823,7 +873,8 @@
       "context_note": "末栏，另有性别化旧式断语；保留史料，不作诚信评估。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=63",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-051",
@@ -836,7 +887,8 @@
       "context_note": "猫目图下原行后有好飽鮮，保留相邻语境；不作饮食或真实性格推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=75",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-052",
@@ -849,7 +901,8 @@
       "context_note": "相鼻正文左栏，前后有鼻准头丰大及相反的旧式贬抑说法；不是独立人格事实。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=75",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-053",
@@ -862,7 +915,8 @@
       "context_note": "正文末段，与鼻头短小相邻；历史评价，不作实际能力判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=76",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-054",
@@ -875,7 +929,8 @@
       "context_note": "同栏相鼻诀，属于传统能力与身份语言。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=76",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-055",
@@ -888,7 +943,8 @@
       "context_note": "图题下小字；正文另述多个形态条件及财富断语；与牛眼、牛口并非同一图式。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=79",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-056",
@@ -901,7 +957,8 @@
       "context_note": "图题下小字；正文另有形态组合及功名等旧说。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=79",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-057",
@@ -914,7 +971,8 @@
       "context_note": "图下诗句，邻接亲族叙述；仅史料。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=79",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-058",
@@ -927,7 +985,8 @@
       "context_note": "图下诗句跨栏；正文同时涉及身形及其他部位，不是鼻单项条件。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=83",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-059",
@@ -940,7 +999,8 @@
       "context_note": "图下正文紧邻步急、义仁等词；保留不同语义，不能简化为统一的急躁。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=83",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-060",
@@ -953,7 +1013,8 @@
       "context_note": "图下诗句跨栏；与情宽、步急同见。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=83",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-061",
@@ -966,7 +1027,8 @@
       "context_note": "同栏另有其他贬抑用语；仅记录历史文献，不作为外貌推断情绪或心理状态依据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=83",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-062",
@@ -979,7 +1041,8 @@
       "context_note": "正文中段，原书含相邻相反贬抑断语；仅历史伦理材料。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=84",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-063",
@@ -992,7 +1055,8 @@
       "context_note": "正文中段，另有食肉、齿形及贫富等旧说；不转译为现代人格。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=93",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-064",
@@ -1005,7 +1069,8 @@
       "context_note": "正文中轮廓分明相邻；历史能力观念。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=94",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-065",
@@ -1018,7 +1083,8 @@
       "context_note": "诀曰段中，邻接轮廓桃红；不与其他五官的灵巧自动合并。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=94",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-066",
@@ -1031,7 +1097,8 @@
       "context_note": "诗句中与耳轮廓及垂珠叙述同现；仅史料。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=95",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-067",
@@ -1044,7 +1111,8 @@
       "context_note": "正文将慈与施舍并述；属于手部相法的历史陈述，未校勘完整条件。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=101",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-068",
@@ -1057,7 +1125,8 @@
       "context_note": "与前句相对，后续取字前一字待复核；仅记录历史语汇。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=101",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-069",
@@ -1070,7 +1139,8 @@
       "context_note": "正文将性乱和灾祸并述；不作为现实人格或灾祸判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=104",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-070",
@@ -1083,7 +1153,8 @@
       "context_note": "承前页掌纹正文，妨害与兇逆并述；仅文化史。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=105",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-071",
@@ -1096,7 +1167,8 @@
       "context_note": "图下诗句同时讨论文章；不将掌纹当作性格证据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=106",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-072",
@@ -1109,7 +1181,8 @@
       "context_note": "图下诗句，胆气与其他赞语同现；不推导行为特点。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=109",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-073",
@@ -1122,7 +1195,8 @@
       "context_note": "图下诗句同时包含传统福祸内容；仅保留历史品性语汇。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=112",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-074",
@@ -1135,7 +1209,8 @@
       "context_note": "图下诗末句；传统条件尚未全段转录。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=114",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-075",
@@ -1148,7 +1223,8 @@
       "context_note": "图下诗句，阴德与聪明并述，未归并主题。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=115",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-076",
@@ -1161,7 +1237,8 @@
       "context_note": "图下诗末句与念经并述；保留宗教语境，非现实推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=115",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-077",
@@ -1174,7 +1251,8 @@
       "context_note": "五星六曜正文中的土星段，夹杂贫贱、家业等旧式断语；不得用于照片持有者评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=31",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-078",
@@ -1187,7 +1265,8 @@
       "context_note": "水星诗末，原书并述口部形态；仅史料，不作个体判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=33",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-079",
@@ -1200,7 +1279,8 @@
       "context_note": "罗计段诗句开头，后半句字义未核；不补写现代行为。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=34",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-080",
@@ -1213,7 +1293,8 @@
       "context_note": "第三内学堂段原文以齿形论述忠信孝敬，属于传统文化史；不可执行映射。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=36",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-081",
@@ -1226,7 +1307,8 @@
       "context_note": "五形象说以五行和气质为背景，并混合传统富贵寿夭断语；仅保留历史语境，不认可吉凶推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=38",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-082",
@@ -1239,7 +1321,8 @@
       "context_note": "火形段正文，词形依原扫描页；不从体貌推断性情。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=39",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-083",
@@ -1252,7 +1335,8 @@
       "context_note": "火形段诗句，原诗和形貌并列，仅历史语汇。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=39",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-084",
@@ -1265,7 +1349,8 @@
       "context_note": "承38页土形段后整首四句，保留太山原字，不以土形判断人格。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-085",
@@ -1278,7 +1363,8 @@
       "context_note": "正文以传统形血气神关系讨论安神；古代伦理语境非现代测量。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-086",
@@ -1291,7 +1377,8 @@
       "context_note": "论神段末，先述神与形，再述器识；区分传统修养论述与相法条件。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-087",
@@ -1304,7 +1391,8 @@
       "context_note": "承41页论神有余，原段还比喻立、坐、行止；不把外貌当性格证据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-088",
@@ -1317,7 +1405,8 @@
       "context_note": "连续句保留原书语序及圈点，前文含姿态比喻，后文总结神有余并混有传统吉凶；不可用于个人推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-089",
@@ -1330,7 +1419,8 @@
       "context_note": "正文谈声音与传统形神关系；仅摘确定可辨的连续部分，后续语句未转录。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-090",
@@ -1343,7 +1433,8 @@
       "context_note": "正文由神安气静转入得失喜怒与德量，末句有传统福寿判断；此处仅研究修养语境。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-091",
@@ -1356,7 +1447,8 @@
       "context_note": "前文形犹林、神犹工、声犹器、气犹马的比喻，保留修养语境；不是现代人格测量。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-092",
@@ -1369,7 +1461,8 @@
       "context_note": "连续正文保留五项并列，后文以不宽不和不刚不清不正作对照；不提前归并主题。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-093",
@@ -1382,7 +1475,8 @@
       "context_note": "承前文对照，原书连接君子小人及福寿等级；仅保留历史修养语汇。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-094",
@@ -1395,7 +1489,8 @@
       "context_note": "卷一末诗以君子小人作历史伦理对照，禁止将其变成对真实个人的等级评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-095",
@@ -1408,7 +1503,8 @@
       "context_note": "卷一末诗最后一句，保留比喻字面，尚未作现代诠释。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-096",
@@ -1421,7 +1517,8 @@
       "context_note": "图说在體貌敦重及福禄断语后，以沧海、大舟比喻量与器；后句讲引之不来、摇之不动。只研究历史修辞。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=11",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-097",
@@ -1434,7 +1531,8 @@
       "context_note": "图说把形貌、声音、性暴与凶暴混写；仅史料，不用于评价真实个人。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=14",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-098",
@@ -1447,7 +1545,8 @@
       "context_note": "正文涉及婚姻、性道德及传统相法；不据外貌推断真实个人的性行为或性格。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=24",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-099",
@@ -1460,7 +1559,8 @@
       "context_note": "正文在天地相朝之后提出德行须全，并与传统福禄断语相接；作为历史伦理语汇。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=26",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-100",
@@ -1473,7 +1573,8 @@
       "context_note": "承49页相肉正文，与肉不欲横的传统条件相连；仅历史文献，不推断现实人格，倾字含义待语义校勘。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=51",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-101",
@@ -1486,7 +1587,8 @@
       "context_note": "相肉正文与前句刚而倾并列，保留原文的对照语义，不归并主题。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=51",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-102",
@@ -1499,7 +1601,8 @@
       "context_note": "诗句中的短语，前接遍体生毛等身体描述；不形成可执行的相貌性格规则。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=51",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-103",
@@ -1512,7 +1615,8 @@
       "context_note": "相额诗中的一句，前后均有旧式相法断语；英豪仅文学用语。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=53",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-104",
@@ -1525,7 +1629,8 @@
       "context_note": "正文以貌端、神静、气和和传统富贵断语并列；保留修养词，不承认富贵预测。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=53",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-105",
@@ -1538,7 +1643,8 @@
       "context_note": "正文与面皮及财富旧断语相连；仅保留可辨词汇，不作现代心理解释。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=54",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-106",
@@ -1551,7 +1657,8 @@
       "context_note": "与性纯相邻，正文另有古代贫富评价；仅历史词汇。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=54",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-107",
@@ -1564,7 +1671,8 @@
       "context_note": "正文后接另一性急叙述；古书混合身材与寿命等传统断语，不作现实推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=54",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-108",
@@ -1577,7 +1685,8 @@
       "context_note": "与前句性缓成对；仅历史语汇，不作形貌人格映射。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=54",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-109",
@@ -1590,7 +1699,8 @@
       "context_note": "图下诗以掌纹为旧式条件，并列慈善与祸福论述；仅作历史文学索引。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=116",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-110",
@@ -1603,7 +1713,8 @@
       "context_note": "图下诗跨行连续，后接好吉昌、爱乐幽闲；不作真实人格映射。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=116",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-111",
@@ -1616,7 +1727,8 @@
       "context_note": "与同页慈悲语句同属图下诗，保留古语，不推导现代人格。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=116",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-112",
@@ -1629,7 +1741,8 @@
       "context_note": "图下诗另言好术及畏人侵扰；仅取可辨品性原句。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=117",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-113",
@@ -1642,7 +1755,8 @@
       "context_note": "图下诗并有旧式欲念伦理评价，仅作历史文化索引。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=117",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-114",
@@ -1655,7 +1769,8 @@
       "context_note": "图下诗与贪心、爱便宜等旧式贬抑断语相连，禁止转化为照片评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=122",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-115",
@@ -1668,7 +1783,8 @@
       "context_note": "图下标题，正文多为传统财祸推断；内部保留。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=122",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-116",
@@ -1681,7 +1797,8 @@
       "context_note": "十螺纹段与脚纹、富贵叙述相连，仅为史料。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=125",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-117",
@@ -1694,7 +1811,8 @@
       "context_note": "原文以藏晦作对照，圈点用句号表示；相神术语不能直接等同现代人格。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-118",
@@ -1707,7 +1825,8 @@
       "context_note": "保留成组解释，原书安/愚对照，不为现代主题提前分类。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-119",
@@ -1720,7 +1839,8 @@
       "context_note": "保留成组解释，原书所言发扬和轻佻为历史术语。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-120",
@@ -1733,7 +1853,8 @@
       "context_note": "后文释神足与枯，混有传统生死断语；不转化为人格或健康判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-121",
@@ -1746,7 +1867,8 @@
       "context_note": "成组解释保留可亲、可狎，不把和弱等同。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-122",
@@ -1759,7 +1881,8 @@
       "context_note": "原书区分正气与戾气，属于古代伦理语境。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-123",
@@ -1772,7 +1895,8 @@
       "context_note": "原文含古代伦理评价，仅作文学材料，不评价真实个人。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-124",
@@ -1785,7 +1909,8 @@
       "context_note": "原句承眼正心亦正，属于旧式相法假设；不用于现实推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=127",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-125",
@@ -1798,7 +1923,8 @@
       "context_note": "承128页末的诸身相，后接若心取相等佛教语境；保留原书修养论述。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=130",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-126",
@@ -1811,7 +1937,8 @@
       "context_note": "佛眼论述及福及子孙旧式断语相连，仅文化史。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=130",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-127",
@@ -1824,7 +1951,8 @@
       "context_note": "原文将眼部及富贵祸福断语与此相连；仅内部历史评价。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=132",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-128",
@@ -1837,7 +1965,8 @@
       "context_note": "前接行来几度开怀，后文另释开怀方住步而解衣；不可作真实个人判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=134",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-129",
@@ -1850,7 +1979,8 @@
       "context_note": "与前文别去三番回首及后文疑而心险相连；仅史料。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=134",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-130",
@@ -1863,7 +1993,8 @@
       "context_note": "前接语对人眼不对人，后接终非好相识；仅保留历史并列而不作主题归并。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=135",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-131",
@@ -1876,7 +2007,8 @@
       "context_note": "后文言财不聚而不缺；古书借眼论述财务，不认可外貌推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=135",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-132",
@@ -1889,7 +2021,8 @@
       "context_note": "与心高语大相邻，夹杂传统相貌与财裕断语；仅文学品性词。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=137",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-133",
@@ -1902,7 +2035,8 @@
       "context_note": "原书性别化伦理条目，只作历史研究，不能按性别或外貌评价个体。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=139",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-134",
@@ -1915,7 +2049,8 @@
       "context_note": "原书释默，性别化伦理语境，仅史料。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=139",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-135",
@@ -1928,7 +2063,8 @@
       "context_note": "原书释凝无变态，属历史性别化伦理，不转为个人判定。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-136",
@@ -1941,7 +2077,8 @@
       "context_note": "后文并列失意待人，古书评价语境，未作现代补充。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-137",
@@ -1954,7 +2091,8 @@
       "context_note": "与上条并列，后文终非久远，历史性别化伦理，不作现实人格判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-138",
@@ -1967,7 +2105,8 @@
       "context_note": "承142页自然之气、所养之气、所袭之气的区分，保留古代修养论述。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
     },
     {
       "id": "MY1925-T-139",
@@ -1980,17 +2119,191 @@
       "context_note": "古代神气色论述，不是现代心理或生理证据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "scan_file": 1
+    },
+    {
+      "id": "MY1925-T-140",
+      "scan_file": 2,
+      "pdf_index": 5,
+      "pdf_index_end": 5,
+      "printed_page": 5,
+      "printed_page_end": 5,
+      "volume": "卷四",
+      "section": "麻衣先生石室神異賦",
+      "text_kind": "賦文",
+      "excerpt": "為人剛介心平",
+      "literal_topic": "刚介、心平",
+      "context_note": "印刷第五页正文；传统相法语境，仅史料词汇，不把形貌作为人格证据。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-141",
+      "scan_file": 2,
+      "pdf_index": 5,
+      "pdf_index_end": 5,
+      "printed_page": 5,
+      "printed_page_end": 5,
+      "volume": "卷四",
+      "section": "麻衣先生石室神異賦",
+      "text_kind": "注文",
+      "excerpt": "心地坦直志氣剛介",
+      "literal_topic": "坦直、刚介",
+      "context_note": "第五页注文，原文将其放在传统相法论述中。仅文学史索引。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-142",
+      "scan_file": 2,
+      "pdf_index": 5,
+      "pdf_index_end": 5,
+      "printed_page": 5,
+      "printed_page_end": 5,
+      "volume": "卷四",
+      "section": "麻衣先生石室神異賦",
+      "text_kind": "賦文",
+      "excerpt": "冷笑無情作事機深內重",
+      "literal_topic": "冷笑、无情、机深内重",
+      "context_note": "第五页正文；带有传统贬抑评价，不作为现实个人评价。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-143",
+      "scan_file": 2,
+      "pdf_index": 5,
+      "pdf_index_end": 6,
+      "printed_page": 5,
+      "printed_page_end": 6,
+      "volume": "卷四",
+      "section": "麻衣先生石室神異賦",
+      "text_kind": "注文",
+      "excerpt": "心量必重而不輕也",
+      "literal_topic": "重、不轻",
+      "context_note": "第五页末至第六页首连续注文，前文论机谋；非独立现代人格论断。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-144",
+      "scan_file": 2,
+      "pdf_index": 6,
+      "pdf_index_end": 6,
+      "printed_page": 6,
+      "printed_page_end": 6,
+      "volume": "卷四",
+      "section": "麻衣先生石室神異賦",
+      "text_kind": "賦文",
+      "excerpt": "心無毒",
+      "literal_topic": "心无毒",
+      "context_note": "第六页正文，旧式伦理判断，仅保存语汇，不作相貌映射。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=7",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-145",
+      "scan_file": 2,
+      "pdf_index": 6,
+      "pdf_index_end": 6,
+      "printed_page": 6,
+      "printed_page_end": 6,
+      "volume": "卷四",
+      "section": "麻衣先生石室神異賦",
+      "text_kind": "注文",
+      "excerpt": "其性必凶暴",
+      "literal_topic": "凶暴（历史贬抑）",
+      "context_note": "第六页注文，作为古代贬抑语料保留，不用于照片持有者评价。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=7",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-146",
+      "scan_file": 2,
+      "pdf_index": 16,
+      "pdf_index_end": 16,
+      "printed_page": 16,
+      "printed_page_end": 16,
+      "volume": "卷四",
+      "section": "麻衣先生石室神異賦",
+      "text_kind": "注文",
+      "excerpt": "性燥好勇",
+      "literal_topic": "燥、好勇",
+      "context_note": "第十六页注文，随后有传统祸福断语；不用于推断真实个人或命运。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=17",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-147",
+      "scan_file": 2,
+      "pdf_index": 19,
+      "pdf_index_end": 19,
+      "printed_page": 19,
+      "printed_page_end": 19,
+      "volume": "卷四",
+      "section": "麻衣先生石室神異賦",
+      "text_kind": "注文",
+      "excerpt": "舉止輕浮而不穩重",
+      "literal_topic": "轻浮、不稳重",
+      "context_note": "第十九页注文，页顶小注指出该段为女相；性别化历史伦理，不转为个人评价。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=20",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-148",
+      "scan_file": 2,
+      "pdf_index": 19,
+      "pdf_index_end": 19,
+      "printed_page": 19,
+      "printed_page_end": 19,
+      "volume": "卷四",
+      "section": "麻衣先生石室神異賦",
+      "text_kind": "注文",
+      "excerpt": "心地狡猾貪鄙",
+      "literal_topic": "狡猾、贪鄙（历史贬抑）",
+      "context_note": "第十九页末注文，性别化相法语境，内部史料限定。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=20",
+      "use": "internal historical research only; no personal inference, no executable mapping"
+    },
+    {
+      "id": "MY1925-T-149",
+      "scan_file": 2,
+      "pdf_index": 20,
+      "pdf_index_end": 20,
+      "printed_page": 20,
+      "printed_page_end": 20,
+      "volume": "卷四",
+      "section": "麻衣先生石室神異賦",
+      "text_kind": "注文",
+      "excerpt": "好談人過與衆不和",
+      "literal_topic": "谈人过、与众不和",
+      "context_note": "第二十页注文，古书将该语句置于传统相法解释中；仅历史处世语汇。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=21",
       "use": "internal historical research only; no personal inference, no executable mapping"
     }
   ],
   "counts": {
-    "pages_read": 153,
-    "excerpt_records": 139,
+    "pages_read": 177,
+    "excerpt_records": 149,
     "context_pending": 2,
     "remaining_in_this_pdf": 0,
     "pending_new_candidates": 7,
     "total_scanned_pages": 268,
-    "remaining_across_both_files": 115
+    "remaining_across_both_files": 91,
+    "first_scan_pages_read": 153,
+    "second_scan_pages_read": 24,
+    "remaining_in_second_pdf": 91
   },
   "phase1_complete": false,
   "pending_transcription_candidates": [
@@ -2000,7 +2313,8 @@
       "section": "論眉",
       "candidate_reading": "氣剛",
       "reason": "与随后性豪相邻，原行断句待复核。",
-      "status": "needs_reread"
+      "status": "needs_reread",
+      "scan_file": 1
     },
     {
       "pdf_index": 79,
@@ -2008,7 +2322,8 @@
       "section": "相鼻·猴鼻",
       "candidate_reading": "疑慮否吝",
       "reason": "图题下小字，末字辨认不稳；不据此构建任何主题。",
-      "status": "needs_reread"
+      "status": "needs_reread",
+      "scan_file": 1
     },
     {
       "pdf_index": 91,
@@ -2016,7 +2331,8 @@
       "section": "論舌（題名見前頁，待核）",
       "candidate_reading": "言談虛偽",
       "reason": "本页承上论舌文字，未复读前页标题，卷内标题暂记。",
-      "status": "needs_reread"
+      "status": "needs_reread",
+      "scan_file": 1
     },
     {
       "pdf_index": 91,
@@ -2024,7 +2340,8 @@
       "section": "論舌（題名見前頁，待核）",
       "candidate_reading": "好妄談",
       "reason": "同页相邻语句；不是用户诚信判定。",
-      "status": "needs_reread"
+      "status": "needs_reread",
+      "scan_file": 1
     },
     {
       "pdf_index": 95,
@@ -2032,7 +2349,8 @@
       "section": "相耳·木耳",
       "candidate_reading": "好碌碌度",
       "reason": "图下句有好碌碌度，语义及字形未稳；暂不归类。",
-      "status": "needs_reread"
+      "status": "needs_reread",
+      "scan_file": 1
     },
     {
       "pdf_index": 100,
@@ -2040,7 +2358,8 @@
       "section": "論手",
       "candidate_reading": "性鄙而〔待核〕取",
       "reason": "性鄙可辨，取字前一字待复核；不扩大摘录。",
-      "status": "needs_reread"
+      "status": "needs_reread",
+      "scan_file": 1
     },
     {
       "pdf_index": 53,
@@ -2048,7 +2367,8 @@
       "section": "論面（續）",
       "candidate_reading": "性易／性難",
       "reason": "字形初读可辨，但易難古义和断句需要复核；不作现代性格引申。",
-      "status": "needs_reread"
+      "status": "needs_reread",
+      "scan_file": 1
     }
   ],
   "source_inventory": {
@@ -2062,13 +2382,136 @@
       {
         "file": 2,
         "pages": 115,
-        "url": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44092_麻衣相法_第2卷.pdf",
-        "read": 0
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf",
+        "read": 24
       }
     ],
     "total_scanned_pages": 268,
     "logical_volumes": 5,
     "metadata_source": "https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44092_麻衣相法_第2卷.pdf",
-    "note": "两册扫描文件合计268页，目录元数据称全书5卷；扫描册号与书内卷号不可混同。第二册仅确认馆藏元数据，本轮未读正文。"
+    "note": "两册扫描文件合计268页。第一册卷一至卷三初读覆盖，第二册封面题下册，第1号扫描页起卷四。扫描册号与书内卷号不可混同。第二册初读0–23。"
+  },
+  "second_scan": {
+    "source_pdf": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf",
+    "pdf_page_count": 115,
+    "pages_read_zero_based": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "unreviewed_pages_zero_based": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+    ]
   }
 }
