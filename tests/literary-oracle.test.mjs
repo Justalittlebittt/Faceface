@@ -42,7 +42,7 @@ test("all routes are available through the real makeReading and concise export; 
     assert.doesNotMatch(out,/MY1925-|MY25-|\{scene\}|researchCommit|PDF|T0[1-7]/);
     assert.match(out,lang==="en"?/fictional oracle/:/虚构神谕/);
     assert.equal(r.oracle.chapters.length,3);
-    assert.ok(r.oracle.chapters.every(c=>lang==="en"?/\byou(?:r)?\b/i.test(c.text):c.text.includes("你")));
+    assert.ok(r.oracle.chapters.every(c=>lang==="en"?/\byou(?:rs|rself|r)?\b/i.test(c.text):c.text.includes("你")));
    }
    results.push([shortLifeReadingAsText(en,"en"),shortLifeReadingAsText(zh,"zh")]);
   }

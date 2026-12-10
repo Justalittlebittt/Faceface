@@ -30,7 +30,7 @@ export function buildOracle(cardIds:string[], language:Language, hasUncertainFea
   chapters:chapters(
    en?"Look back along the road you have travelled. Which memories matter, and which are still changing in meaning?":"回望你已经走过的路。哪些经历值得记住，哪些事情的意义仍在改变？",
    en?"I leave this page open: no particular character is assigned. You can look to your actual choices and actions for the qualities that describe you.":"此刻，我不为你指定一种性格。你可以从自己真实的选择与行为中，寻找最能描述自己的心性。",
-   hasUncertainFeatures?(en?"The mist need not be forced aside. The next page remains yours to write.":"不必强求雾散。下一页依然由你书写。"):(en?"The next page remains yours to write.":"下一页仍由你书写。"))
+   hasUncertainFeatures?(en?"The mist need not be forced aside. You still have the next page to write.":"不必强求雾散。下一页依然由你书写。"):(en?"You still have the next page to write.":"下一页仍由你书写。"))
  };
  const route=data.routes[Number.isInteger(storyRoute)&&storyRoute>=0&&storyRoute<data.routes.length?storyRoute:0];
  // Canonical order prevents source ordering from changing the literary scene.
