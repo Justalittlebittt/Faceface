@@ -177,7 +177,8 @@
     "第八批2026-12-10实际成功打开第二册24、26、28–32、35–42、44号扫描页共16页（从0编号）。25、27、33、34、43、45截图报错，前两页重复尝试仍失败；不计入阅读。卷四神異賦及注文，多数为传统气色、疾病、寿夭、吉凶叙述；仅新增10条可辨的品性/处世历史摘录。其余页未新增不等于无相关信息。41号注文中性情与诚信并列处需复读，不扩大摘录。原文完整条件及独立校勘仍未完成。",
     "第九批2026-12-10实际视觉查看下册33、43、45、46–68号共26个新增扫描页。补回上批3个失败页；25、27、34仍失败，69新失败。卷四56号结束，卷五57号首页，印刷页重置。新增17条历史短摘录，优先记录57–58、61号言语条理、襟怀与困穷时态度的论述；部分历史贬抑与性别化伦理仅保留内部史料。未摘录的页多为传统吉凶、五行形局、僧道相等，不等于无信息。未独立校勘及完整条件转录，未归并底色。",
     "第十批2026-12-10实际通过PDF截图视觉查看下册69–114号全部46个新页，89号初次截图失败后成功重试，69号旧失败页亦恢复。25、27、34两次截图尝试均报错，馆藏原文件链接重新打开仍失败；容器下载因域名解析失败未能取得PDF，三页不计阅读。卷五72号起金鎖賦、73号起銀匙歌、76号起相形氣色賦（新增）；79号至111号主体为传统气色与吉凶、疾病等论述，不硬凑品性条目。新增9条历史摘录，保留70、71号心相与利人论述的传统善恶报应语境，以及111号作者论通变的语境；不将形貌当作人格、能力、健康、命运证据。原书圈点转为句号；非独立校勘。",
-    "第十一批同一编辑视觉复读第一册14个既有扫描页（42、45、46、53、54、62、63、73、79、90、91、95、100、125），纠正两条上下文待核记录，七候选中三条确认字面并新增摘录、一条因古义不明排除、三条仍待核；复读关键篇章13条。保留修订前字段及候选处置记录，非独立校勘。下册25、27、34号PDF截图和500px逐页缩略图均失败，未增加阅读覆盖。"
+    "第十一批同一编辑视觉复读第一册14个既有扫描页（42、45、46、53、54、62、63、73、79、90、91、95、100、125），纠正两条上下文待核记录，七候选中三条确认字面并新增摘录、一条因古义不明排除、三条仍待核；复读关键篇章13条。保留修订前字段及候选处置记录，非独立校勘。下册25、27、34号PDF截图和500px逐页缩略图均失败，未增加阅读覆盖。",
+    "第十二批實際復讀12個掃描頁，整理10組上下文資料，連結21條原有摘錄；三個仍不清晰或語義不適用的候選保留原始資料並排除於當前文學證據，不視為校勘成功。第二冊三缺頁截圖再次失敗，覆蓋不變。"
   ],
   "records": [
     {
@@ -1132,7 +1133,8 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=101",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "literary_reference_disposition": "archive_only"
     },
     {
       "id": "MY1925-T-069",
@@ -1384,7 +1386,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-01",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-087",
@@ -1399,7 +1404,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-02",
+      "literary_reference_disposition": "reference_candidate_not_approved"
     },
     {
       "id": "MY1925-T-088",
@@ -1414,7 +1421,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-02",
+      "literary_reference_disposition": "reference_candidate_not_approved"
     },
     {
       "id": "MY1925-T-089",
@@ -1443,7 +1452,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-03",
+      "literary_reference_disposition": "reference_candidate_not_approved"
     },
     {
       "id": "MY1925-T-091",
@@ -1458,7 +1469,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-04",
+      "literary_reference_disposition": "reference_candidate_not_approved"
     },
     {
       "id": "MY1925-T-092",
@@ -1473,7 +1486,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-04",
+      "literary_reference_disposition": "reference_candidate_not_approved"
     },
     {
       "id": "MY1925-T-093",
@@ -1488,7 +1503,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-04",
+      "literary_reference_disposition": "reference_candidate_not_approved"
     },
     {
       "id": "MY1925-T-094",
@@ -1825,7 +1842,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-05",
+      "literary_reference_disposition": "reference_candidate_not_approved"
     },
     {
       "id": "MY1925-T-118",
@@ -1840,7 +1859,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-05",
+      "literary_reference_disposition": "reference_candidate_not_approved"
     },
     {
       "id": "MY1925-T-119",
@@ -1855,7 +1876,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-05",
+      "literary_reference_disposition": "reference_candidate_not_approved"
     },
     {
       "id": "MY1925-T-120",
@@ -1870,7 +1893,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-06",
+      "literary_reference_disposition": "archive_only"
     },
     {
       "id": "MY1925-T-121",
@@ -1885,7 +1910,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-05",
+      "literary_reference_disposition": "reference_candidate_not_approved"
     },
     {
       "id": "MY1925-T-122",
@@ -1900,7 +1927,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-05",
+      "literary_reference_disposition": "reference_candidate_not_approved"
     },
     {
       "id": "MY1925-T-123",
@@ -1915,7 +1944,9 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent",
+      "context_packet_id": "MY1925-CONTEXT-05",
+      "literary_reference_disposition": "reference_candidate_not_approved"
     },
     {
       "id": "MY1925-T-124",
@@ -1943,7 +1974,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=130",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-07",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-126",
@@ -1957,7 +1991,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=130",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-07",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-127",
@@ -2125,7 +2162,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-08",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-139",
@@ -2139,7 +2179,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-08",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-140",
@@ -2734,7 +2777,10 @@
       "context_note": "卷五第五页，古书形貌条件和伦理评价混写；仅史料。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-09",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-175",
@@ -2751,7 +2797,10 @@
       "context_note": "原注解释遭窘处颜貌温和，后接终必发的旧式命运论述；仅保留历史处世论述。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-09",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-176",
@@ -2802,7 +2851,10 @@
       "context_note": "前文以现世修行、前生作恶解释富贵贫穷，后注谈善恶报应及裴度自赞画像；保留历史思想语境，不认可报应或外貌推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=71",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-10",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-179",
@@ -2974,55 +3026,16 @@
     "excerpt_records": 188,
     "context_pending": 0,
     "remaining_in_this_pdf": 0,
-    "pending_new_candidates": 3,
+    "pending_new_candidates": 0,
     "total_scanned_pages": 268,
     "remaining_across_both_files": 3,
     "first_scan_pages_read": 153,
     "second_scan_pages_read": 112,
-    "remaining_in_second_pdf": 3
+    "remaining_in_second_pdf": 3,
+    "excluded_unresolved_candidates": 3
   },
   "phase1_complete": false,
-  "pending_transcription_candidates": [
-    {
-      "pdf_index": 79,
-      "printed_page": 32,
-      "section": "相鼻·猴鼻",
-      "candidate_reading": "疑慮否吝",
-      "reason": "图题下小字，末字辨认不稳；不据此构建任何主题。",
-      "status": "needs_reread",
-      "scan_file": 1,
-      "previous_status": "needs_reread",
-      "review_note": "79号图题下字形仍有疑义，未录入。",
-      "review_date": "2026-12-10",
-      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=80"
-    },
-    {
-      "pdf_index": 95,
-      "printed_page": 48,
-      "section": "相耳·木耳",
-      "candidate_reading": "好碌碌度",
-      "reason": "图下句有好碌碌度，语义及字形未稳；暂不归类。",
-      "status": "needs_reread",
-      "scan_file": 1,
-      "previous_status": "needs_reread",
-      "review_note": "95号木耳正文复读后字面可辨部分，但断句、含义仍不明确。",
-      "review_date": "2026-12-10",
-      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=96"
-    },
-    {
-      "pdf_index": 100,
-      "printed_page": 1,
-      "section": "論手",
-      "candidate_reading": "性鄙而〔待核〕取",
-      "reason": "性鄙可辨，取字前一字待复核；不扩大摘录。",
-      "status": "needs_reread",
-      "scan_file": 1,
-      "previous_status": "needs_reread",
-      "review_note": "100号页末跨行文字，性鄙后字仍不确定，不扩大旧摘录。",
-      "review_date": "2026-12-10",
-      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=101"
-    }
-  ],
+  "pending_transcription_candidates": [],
   "source_inventory": {
     "physical_scan_files": [
       {
@@ -3490,5 +3503,270 @@
       }
     ],
     "limits": "Original ledger retained; review is not independent. Key passages above rechecked in context but not full diplomatic transcription. Remaining candidates and second scan gaps explicitly excluded from any theme construction until resolved or recorded as inaccessible."
+  },
+  "context_review_batch": {
+    "date": "2026-12-10",
+    "method": "actual screenshot visual reread; same editor; not independent",
+    "pages": {
+      "first": [
+        41,
+        42,
+        45,
+        46,
+        79,
+        95,
+        100,
+        125,
+        129,
+        143
+      ],
+      "second": [
+        61,
+        70
+      ]
+    },
+    "missing_page_attempts": {
+      "scan_file": 2,
+      "pages": [
+        25,
+        27,
+        34
+      ],
+      "result": "PDF screenshot failed again; no coverage added"
+    },
+    "packets": [
+      {
+        "scan_file": 1,
+        "pdf_index": 41,
+        "printed_page": 28,
+        "section": "論神",
+        "text": "器宏則能容而德乃大。識高則能曉而心乃靈。",
+        "context": "前文论神形与器识，后文以器浅识卑及贫富、君子小人作伦理对照。",
+        "disposition": "literary_reference_only",
+        "id": "MY1925-CONTEXT-01",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
+        "record_ids": [
+          "MY1925-T-086"
+        ],
+        "review_method": "same-editor visual reread 2026-12-10; not independent; punctuation normalized"
+      },
+      {
+        "scan_file": 1,
+        "pdf_index": 42,
+        "printed_page": 29,
+        "section": "論神有餘",
+        "text": "言不妄發性不妄躁。喜怒不動其心榮辱不易其操。萬態紛錯於前而心常一。則可謂神有餘也。",
+        "context": "承41页神之有餘，包含姿态、形貌及猛兽、孤峯等比喻，随后有上贵、凶灾不入等传统命运断语；保留修养语句作为文学材料，不作事实判断。臨事剛毅在同段前部。",
+        "disposition": "literary_reference_only",
+        "id": "MY1925-CONTEXT-02",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+        "record_ids": [
+          "MY1925-T-087",
+          "MY1925-T-088"
+        ],
+        "review_method": "same-editor visual reread 2026-12-10; not independent; punctuation normalized"
+      },
+      {
+        "scan_file": 1,
+        "pdf_index": 45,
+        "printed_page": 32,
+        "section": "論氣",
+        "text": "神完則氣寬。神安則氣靜。得失不足以暴其氣。喜怒不足以驚其神。則於德為有容於量為有度。乃重厚有福之人也。",
+        "context": "先论形质和气的关系；末句为传统福报论，不是实证结论。",
+        "disposition": "literary_reference_only",
+        "id": "MY1925-CONTEXT-03",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
+        "record_ids": [
+          "MY1925-T-090"
+        ],
+        "review_method": "same-editor visual reread 2026-12-10; not independent; punctuation normalized"
+      },
+      {
+        "scan_file": 1,
+        "pdf_index": 46,
+        "printed_page": 33,
+        "section": "論氣",
+        "text": "其氣寬可以容物。和可以接物。剛可以制物。清可以表物。正可以理物。不寬則隘。不和則戾。不剛則懦。不清則濁。不正則偏。",
+        "context": "前文用林、工、器、马比喻形神声气，论善养、善御；后文转向气长而舒、和而不暴，并混合伦理等级和福寿论。原句反向对照不可转成照片评价。",
+        "disposition": "literary_reference_only",
+        "id": "MY1925-CONTEXT-04",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+        "record_ids": [
+          "MY1925-T-091",
+          "MY1925-T-092",
+          "MY1925-T-093"
+        ],
+        "review_method": "same-editor visual reread 2026-12-10; not independent; punctuation normalized"
+      },
+      {
+        "scan_file": 1,
+        "pdf_index": 125,
+        "printed_page": 26,
+        "section": "第一法相主神",
+        "text": "藏不晦。藏者不露也。晦者無神也。安不愚。安者不搖動也。愚者不變通也。發不露。發者發揚也。露者輕佻也。和不弱。和者可親。弱者可狎。怒不爭。怒者正氣也。爭者戾氣也。剛不孤。剛者可敬。孤者可惡。",
+        "context": "原题第一法相主神，相神有七。此处按原顺序摘六项，中间第四项清不枯另见下一记录；不得视为一段无删节全文。原书相神修辞和道德评价仅用于历史文学。",
+        "disposition": "literary_reference_only",
+        "id": "MY1925-CONTEXT-05",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+        "record_ids": [
+          "MY1925-T-117",
+          "MY1925-T-118",
+          "MY1925-T-119",
+          "MY1925-T-121",
+          "MY1925-T-122",
+          "MY1925-T-123"
+        ],
+        "review_method": "same-editor visual reread 2026-12-10; not independent; punctuation normalized"
+      },
+      {
+        "scan_file": 1,
+        "pdf_index": 125,
+        "printed_page": 26,
+        "section": "第一法相主神",
+        "text": "清不枯。清者神足也。",
+        "context": "余文涉及枯与死亡的传统判断，不作个人健康或品性材料；此项只存历史档案，未强行转义。",
+        "disposition": "archive_only",
+        "id": "MY1925-CONTEXT-06",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+        "record_ids": [
+          "MY1925-T-120"
+        ],
+        "review_method": "same-editor visual reread 2026-12-10; not independent; punctuation normalized"
+      },
+      {
+        "scan_file": 1,
+        "pdf_index": 129,
+        "printed_page": 30,
+        "section": "達磨祖師相訣秘傳·總訣第一（續）",
+        "text": "俱好。不如心好。",
+        "context": "承前身相论述，下文谈心取相、阴骘纹及佛眼、好义施仁与子孙福报；属于传统宗教伦理和相术思想，不构成现代人格证据。",
+        "disposition": "literary_reference_only",
+        "id": "MY1925-CONTEXT-07",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=130",
+        "record_ids": [
+          "MY1925-T-125",
+          "MY1925-T-126"
+        ],
+        "review_method": "same-editor visual reread 2026-12-10; not independent; punctuation normalized"
+      },
+      {
+        "scan_file": 1,
+        "pdf_index": 143,
+        "printed_page": 44,
+        "section": "達磨祖師相訣秘傳·總訣第五（續）",
+        "text": "吾能自安物不能擾。",
+        "context": "原句接所袭之气、邪气等旧式论述，同页另有喜怒哀懼及色变、五色、疾病、财禄断语；仅以自安句为文学资料，139保留历史情志气色语境、不进入文学品性候选。",
+        "disposition": "mixed_reference",
+        "id": "MY1925-CONTEXT-08",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
+        "record_ids": [
+          "MY1925-T-138",
+          "MY1925-T-139"
+        ],
+        "review_method": "same-editor visual reread 2026-12-10; not independent; punctuation normalized"
+      },
+      {
+        "scan_file": 2,
+        "pdf_index": 61,
+        "printed_page": 5,
+        "section": "卷五正文及注文",
+        "text": "遭窘處顏貌溫和早窮晚發。若處困窮之間。不憂愁而反溫和者。必量寬。終必發。",
+        "context": "前一句为正文，后一句为注文，中间原有（註云）标识；前文另有執拗不良与不良性強之徒的形貌判断，不进入文学品性候选。末句是传统运势断语而非可信预测。",
+        "disposition": "mixed_reference",
+        "id": "MY1925-CONTEXT-09",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
+        "record_ids": [
+          "MY1925-T-174",
+          "MY1925-T-175"
+        ],
+        "review_method": "same-editor visual reread 2026-12-10; not independent; punctuation normalized"
+      },
+      {
+        "scan_file": 2,
+        "pdf_index": 70,
+        "printed_page": 14,
+        "section": "卷五正文及注文",
+        "text": "未觀形貌。先用心相。",
+        "context": "正文前文以现世修行、前生作恶解释贫富，注文涉及作善降祥、作恶降殃及唐裴度自赞画像；仅历史思想资料，不认同贫富由前生善恶决定。",
+        "disposition": "archive_only",
+        "id": "MY1925-CONTEXT-10",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=71",
+        "record_ids": [
+          "MY1925-T-178"
+        ],
+        "review_method": "same-editor visual reread 2026-12-10; not independent; punctuation normalized"
+      }
+    ],
+    "excluded_candidates": [
+      {
+        "pdf_index": 79,
+        "printed_page": 32,
+        "section": "相鼻·猴鼻",
+        "candidate_reading": "疑慮否吝",
+        "reason": "图题下小字，末字辨认不稳；不据此构建任何主题。",
+        "status": "excluded_from_current_literary_evidence",
+        "scan_file": 1,
+        "previous_status": "needs_reread",
+        "review_note": "79号图题下字形仍有疑义，未录入。",
+        "review_date": "2026-12-10",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=80",
+        "reason_for_exclusion": "圖題下疑慮否吝的末字、古義仍不確定；不擴錄。",
+        "revisit_only_if": "same edition clearer scan becomes available"
+      },
+      {
+        "pdf_index": 95,
+        "printed_page": 48,
+        "section": "相耳·木耳",
+        "candidate_reading": "好碌碌度",
+        "reason": "图下句有好碌碌度，语义及字形未稳；暂不归类。",
+        "status": "excluded_from_current_literary_evidence",
+        "scan_file": 1,
+        "previous_status": "needs_reread",
+        "review_note": "95号木耳正文复读后字面可辨部分，但断句、含义仍不明确。",
+        "review_date": "2026-12-10",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=96",
+        "reason_for_exclusion": "原文有面部若好、碌碌度、不然貧苦定虛花的連續條件及吉凶論述；好不是可靠的品性修飾詞，排除。",
+        "revisit_only_if": "same edition clearer scan becomes available"
+      },
+      {
+        "pdf_index": 100,
+        "printed_page": 1,
+        "section": "論手",
+        "candidate_reading": "性鄙而〔待核〕取",
+        "reason": "性鄙可辨，取字前一字待复核；不扩大摘录。",
+        "status": "excluded_from_current_literary_evidence",
+        "scan_file": 1,
+        "previous_status": "needs_reread",
+        "review_note": "100号页末跨行文字，性鄙后字仍不确定，不扩大旧摘录。",
+        "review_date": "2026-12-10",
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=101",
+        "reason_for_exclusion": "原文短厚者性鄙而某取；後字仍不穩，且為手相貶抑條件，排除；原有068短摘錄只存史料。",
+        "revisit_only_if": "same edition clearer scan becomes available"
+      }
+    ],
+    "record_ids": [
+      "MY1925-T-086",
+      "MY1925-T-087",
+      "MY1925-T-088",
+      "MY1925-T-090",
+      "MY1925-T-091",
+      "MY1925-T-092",
+      "MY1925-T-093",
+      "MY1925-T-117",
+      "MY1925-T-118",
+      "MY1925-T-119",
+      "MY1925-T-121",
+      "MY1925-T-122",
+      "MY1925-T-123",
+      "MY1925-T-120",
+      "MY1925-T-125",
+      "MY1925-T-126",
+      "MY1925-T-138",
+      "MY1925-T-139",
+      "MY1925-T-174",
+      "MY1925-T-175",
+      "MY1925-T-178"
+    ],
+    "limits": "Only the linked records have a new context packet. Other records remain historical ledger entries without this level of context review. No literary theme grouping, no photo-personality mapping."
   }
 }
