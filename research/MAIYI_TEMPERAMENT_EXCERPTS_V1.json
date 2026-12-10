@@ -178,7 +178,8 @@
     "第九批2026-12-10实际视觉查看下册33、43、45、46–68号共26个新增扫描页。补回上批3个失败页；25、27、34仍失败，69新失败。卷四56号结束，卷五57号首页，印刷页重置。新增17条历史短摘录，优先记录57–58、61号言语条理、襟怀与困穷时态度的论述；部分历史贬抑与性别化伦理仅保留内部史料。未摘录的页多为传统吉凶、五行形局、僧道相等，不等于无信息。未独立校勘及完整条件转录，未归并底色。",
     "第十批2026-12-10实际通过PDF截图视觉查看下册69–114号全部46个新页，89号初次截图失败后成功重试，69号旧失败页亦恢复。25、27、34两次截图尝试均报错，馆藏原文件链接重新打开仍失败；容器下载因域名解析失败未能取得PDF，三页不计阅读。卷五72号起金鎖賦、73号起銀匙歌、76号起相形氣色賦（新增）；79号至111号主体为传统气色与吉凶、疾病等论述，不硬凑品性条目。新增9条历史摘录，保留70、71号心相与利人论述的传统善恶报应语境，以及111号作者论通变的语境；不将形貌当作人格、能力、健康、命运证据。原书圈点转为句号；非独立校勘。",
     "第十一批同一编辑视觉复读第一册14个既有扫描页（42、45、46、53、54、62、63、73、79、90、91、95、100、125），纠正两条上下文待核记录，七候选中三条确认字面并新增摘录、一条因古义不明排除、三条仍待核；复读关键篇章13条。保留修订前字段及候选处置记录，非独立校勘。下册25、27、34号PDF截图和500px逐页缩略图均失败，未增加阅读覆盖。",
-    "第十二批實際復讀12個掃描頁，整理10組上下文資料，連結21條原有摘錄；三個仍不清晰或語義不適用的候選保留原始資料並排除於當前文學證據，不視為校勘成功。第二冊三缺頁截圖再次失敗，覆蓋不變。"
+    "第十二批實際復讀12個掃描頁，整理10組上下文資料，連結21條原有摘錄；三個仍不清晰或語義不適用的候選保留原始資料並排除於當前文學證據，不視為校勘成功。第二冊三缺頁截圖再次失敗，覆蓋不變。",
+    "第十三批实际视觉复读14页，新增12组上下文，关联19条旧摘录；复核论气、达磨及卷五困穷旧包，修正清不枯释句多出的者字。按直接言语伦理、文学修辞候选与形貌条件史料分别保留，不建立真实人格映射。第二册25、27、34号截图仍失败，不计阅读。"
   ],
   "records": [
     {
@@ -517,7 +518,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-16",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-025",
@@ -531,7 +535,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-16",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-026",
@@ -545,7 +552,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-17",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-027",
@@ -629,7 +639,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=91",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-18",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-033",
@@ -643,7 +656,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=91",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-18",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-034",
@@ -657,7 +673,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=91",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-18",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-035",
@@ -671,7 +690,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=91",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-18",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-036",
@@ -1316,7 +1338,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=38",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-11",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-082",
@@ -1330,7 +1355,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=39",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-12",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-083",
@@ -1344,7 +1372,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=39",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-12",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-084",
@@ -1358,7 +1389,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-13",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-085",
@@ -1372,7 +1406,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-14",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-086",
@@ -1437,7 +1474,10 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "scan_file": 1
+      "scan_file": 1,
+      "context_packet_id": "MY1925-CONTEXT-15",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-090",
@@ -2471,7 +2511,10 @@
       "context_note": "赋文含方正神舒的传统相法用语；仅文学史索引。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=38",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-19",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-157",
@@ -2488,7 +2531,10 @@
       "context_note": "解释方正神舒赋句，后有而吉，保留传统吉凶语境，不作现实推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=38",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-19",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-158",
@@ -2505,7 +2551,10 @@
       "context_note": "注文强调形神相称，后接心身安泰旧式叙述；仅历史文学语汇。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=39",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-20",
+      "literary_reference_disposition": "archive_only",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-159",
@@ -2726,7 +2775,10 @@
       "context_note": "卷五首页，后文将言无统绪与妄无慧并述；原注讨论言语条理，不依据照片判断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-21",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-172",
@@ -2743,7 +2795,10 @@
       "context_note": "卷五第二页，前接容貌温和；注文比喻美玉和春风，非外貌推断依据。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-22",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-173",
@@ -2760,7 +2815,10 @@
       "context_note": "解释同页赋句，保留历史修辞，圈点以句号表示。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
-      "use": "internal historical research only; no personal inference, no executable mapping"
+      "use": "internal historical research only; no personal inference, no executable mapping",
+      "context_packet_id": "MY1925-CONTEXT-22",
+      "literary_reference_disposition": "reference_candidate_not_approved",
+      "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
     },
     {
       "id": "MY1925-T-174",
@@ -3623,8 +3681,8 @@
         "pdf_index": 125,
         "printed_page": 26,
         "section": "第一法相主神",
-        "text": "清不枯。清者神足也。",
-        "context": "余文涉及枯与死亡的传统判断，不作个人健康或品性材料；此项只存历史档案，未强行转义。",
+        "text": "清不枯。清神足也。凡枯者神前死也。",
+        "context": "相神七项中的第四项，原书末句是死亡断语。仅存历史档案，不用于现实人格、健康或命运判断。",
         "disposition": "archive_only",
         "id": "MY1925-CONTEXT-06",
         "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
@@ -3695,6 +3753,193 @@
           "MY1925-T-178"
         ],
         "review_method": "same-editor visual reread 2026-12-10; not independent; punctuation normalized"
+      },
+      {
+        "id": "MY1925-CONTEXT-11",
+        "scan_file": 1,
+        "pdf_index": 37,
+        "printed_page": 24,
+        "section": "五形象說",
+        "text": "故豐厚嚴謹者。不富則貴。淺薄輕燥者。不貧則夭。",
+        "context": "前文按金木水火土叙述形貌，后文转子女之氣；此句混合性状和富贵寿夭推断，不作为独立的文学品性依据。",
+        "disposition": "archive_only",
+        "record_ids": [
+          "MY1925-T-081"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=38",
+        "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-12",
+        "scan_file": 1,
+        "pdf_index": 38,
+        "printed_page": 25,
+        "section": "五形象說（火）",
+        "text": "其性燥急。",
+        "context": "原书火形正文将头身形貌、性燥急、唇色并列，后接四句诗，诗中第三句为舉止全無定；两条不是独立人格依据，存历史档案。",
+        "disposition": "archive_only",
+        "record_ids": [
+          "MY1925-T-082",
+          "MY1925-T-083"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=39",
+        "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-13",
+        "scan_file": 1,
+        "pdf_index": 39,
+        "printed_page": 26,
+        "section": "五形象說（土，續）",
+        "text": "端厚仍深重。安詳若太山。心謀難測度。信義重人間。",
+        "context": "土形诗四句承前页土形形貌叙述；仅作为古代文学修辞，不用土形或照片来判断端厚、信义等真实品性。",
+        "disposition": "reference_candidate_not_approved",
+        "record_ids": [
+          "MY1925-T-084"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
+        "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-14",
+        "scan_file": 1,
+        "pdf_index": 39,
+        "printed_page": 26,
+        "section": "論神",
+        "text": "是知形能養神。託氣而安也。氣不安則神暴而不安。能安其神。其惟君子乎。",
+        "context": "前文形养血、血养气、气养神，后文转神游于眼及传统贵贱断语；仅保留历史修养思想，不是现代心理或生理依据。",
+        "disposition": "reference_candidate_not_approved",
+        "record_ids": [
+          "MY1925-T-085"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
+        "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-15",
+        "scan_file": 1,
+        "pdf_index": 44,
+        "printed_page": 31,
+        "section": "論聲（續）",
+        "text": "夫神定於內。氣和於外。然後可以接物。",
+        "context": "前文大量声相贵贱论述，后文谈言有先后之叙与颜色变化；不确定的相邻字不强录。此段仅作文学修养语境，不建立声貌人格映射。",
+        "disposition": "reference_candidate_not_approved",
+        "record_ids": [
+          "MY1925-T-089"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
+        "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-16",
+        "scan_file": 1,
+        "pdf_index": 84,
+        "printed_page": 37,
+        "section": "相口",
+        "text": "口為言語之門。飲食之具。萬物造化之關。又為心之外戶。賞罰之所出。是非之所會也。端厚不妄誕。謂之口德。誹謗多言。謂之口賊。",
+        "context": "段首明确先定义言语门户，再对照言语伦理；后文转口部形貌和福禄。口德、口贼属于历史语汇，不用于照片诚信判断；不得以口贼评价现实个人。",
+        "disposition": "reference_candidate_not_approved",
+        "record_ids": [
+          "MY1925-T-024",
+          "MY1925-T-025"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
+        "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-17",
+        "scan_file": 1,
+        "pdf_index": 84,
+        "printed_page": 37,
+        "section": "相口（訣曰）",
+        "text": "非特口德。又且性純。",
+        "context": "前有口如牛唇必是賢人，后接口角如弓等传统官位断语；保留上下文，不从口部推断人格。",
+        "disposition": "archive_only",
+        "record_ids": [
+          "MY1925-T-026"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
+        "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-18",
+        "scan_file": 1,
+        "pdf_index": 90,
+        "printed_page": 43,
+        "section": "相唇",
+        "text": "上下俱厚者。忠信之人。上下俱薄者。妄語。",
+        "context": "同页另有上下兩相稱者。言語正直。以及有紋理。多子孫。無紋理。性孤獨。三处非同一连续段落，均是形貌条件及传统伦理或亲缘断语，全部仅存史料。",
+        "disposition": "archive_only",
+        "record_ids": [
+          "MY1925-T-032",
+          "MY1925-T-033",
+          "MY1925-T-034",
+          "MY1925-T-035"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=91",
+        "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-19",
+        "scan_file": 2,
+        "pdf_index": 37,
+        "printed_page": 37,
+        "section": "麻衣先生石室神異賦",
+        "text": "方正神舒終須穩耐。",
+        "context": "注文可辨：面目方正而有神氣者，終必穩重堅耐而吉。赋、注分别保留；原书是形貌与吉凶条件，不可从照片判断稳重，仅词汇史档案。",
+        "disposition": "archive_only",
+        "record_ids": [
+          "MY1925-T-156",
+          "MY1925-T-157"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=38",
+        "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-20",
+        "scan_file": 2,
+        "pdf_index": 38,
+        "printed_page": 38,
+        "section": "麻衣先生石室神異賦",
+        "text": "神稱於形情懷舒暢。",
+        "context": "注文论精神为一身根本、形神相称及心身安泰；非现代心理证据，仅历史档案。",
+        "disposition": "archive_only",
+        "record_ids": [
+          "MY1925-T-158"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=39",
+        "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-21",
+        "scan_file": 2,
+        "pdf_index": 57,
+        "printed_page": 1,
+        "section": "卷五正文及注文（未见另题）",
+        "text": "語言貴乎有倫序。若言無統緒。語多泛濫者。必妄而無慧。",
+        "context": "注文释上句語言多泛為人心事難明，接续下页故許負有云；只保留言语有序的历史文学参考，不把多言与真实智力或人品相连。",
+        "disposition": "reference_candidate_not_approved",
+        "record_ids": [
+          "MY1925-T-171"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+        "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
+      },
+      {
+        "id": "MY1925-CONTEXT-22",
+        "scan_file": 2,
+        "pdf_index": 58,
+        "printed_page": 2,
+        "section": "卷五正文及注文（未见另题）",
+        "text": "容貌溫和。作事襟懷灑落。",
+        "context": "注文以形容如美玉之溫潤、氣宇似春風之柔和作比喻，结以乃襟懷灑落。有德之人也。保留正文注文边界；仅文学比喻候选，不作容貌人格推断。",
+        "disposition": "reference_candidate_not_approved",
+        "record_ids": [
+          "MY1925-T-172",
+          "MY1925-T-173"
+        ],
+        "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
+        "review_method": "same-editor visual reread of original PDF page; 2026-12-10; punctuation normalized; not independent"
       }
     ],
     "excluded_candidates": [
@@ -3765,8 +4010,81 @@
       "MY1925-T-139",
       "MY1925-T-174",
       "MY1925-T-175",
-      "MY1925-T-178"
+      "MY1925-T-178",
+      "MY1925-T-081",
+      "MY1925-T-082",
+      "MY1925-T-083",
+      "MY1925-T-084",
+      "MY1925-T-085",
+      "MY1925-T-089",
+      "MY1925-T-024",
+      "MY1925-T-025",
+      "MY1925-T-026",
+      "MY1925-T-032",
+      "MY1925-T-033",
+      "MY1925-T-034",
+      "MY1925-T-035",
+      "MY1925-T-156",
+      "MY1925-T-157",
+      "MY1925-T-158",
+      "MY1925-T-171",
+      "MY1925-T-172",
+      "MY1925-T-173"
     ],
-    "limits": "Only the linked records have a new context packet. Other records remain historical ledger entries without this level of context review. No literary theme grouping, no photo-personality mapping."
+    "limits": "Only the linked records have a new context packet. Other records remain historical ledger entries without this level of context review. No literary theme grouping, no photo-personality mapping.",
+    "latest_pass": {
+      "date": "2026-12-10",
+      "pages": {
+        "first": [
+          37,
+          38,
+          39,
+          44,
+          45,
+          46,
+          84,
+          90,
+          125
+        ],
+        "second": [
+          37,
+          38,
+          57,
+          58,
+          61
+        ]
+      },
+      "successful_pages": 14,
+      "new_packets": 12,
+      "new_linked_records": 19,
+      "corrections": [
+        {
+          "packet": "MY1925-CONTEXT-06",
+          "before": "清不枯。清者神足也。",
+          "after": "清不枯。清神足也。凡枯者神前死也。",
+          "reason": "原页可辨清神足也，无者字；后句作为历史死亡断语存档，不用作健康或品性依据。"
+        },
+        {
+          "packet": "MY1925-CONTEXT-09",
+          "before": "遭窘處顏貌溫和早窮晚發。若處困窮之間。不憂愁而反溫和者。必量寬。終必發。",
+          "after": "遭窘處顏貌溫和早窮晚發。若處困窮之間。不憂愁而反溫和者。必量寬。終必發。",
+          "reason": "再次核实第二册61号：正文与註云界线明确，末句終必發为传统运势断语。"
+        }
+      ],
+      "missing_pages": [
+        25,
+        27,
+        34
+      ],
+      "missing_page_result": "all three PDF screenshots returned errors; not counted; no further identical retry",
+      "limits": "Only context packet linked records have this level of review. Remaining records are historical index; no approval or theme grouping. Earlier context review retained."
+    },
+    "coverage": {
+      "packets": 22,
+      "linked": 40,
+      "remaining_historical_index": 148,
+      "reference_candidates": 25,
+      "archive_linked": 15
+    }
   }
 }
