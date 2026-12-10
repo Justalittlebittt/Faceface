@@ -1,0 +1,2078 @@
+{
+  "schema": "maiyi-literary-content-v1",
+  "date": "2026-12-10",
+  "status": "phase3_editorial_content_candidates_complete_for_composition_design_not_approved",
+  "sources": {
+    "commit": "1761560b468f09546ba92bbd35fa33ec31f89724",
+    "themes_path": "research/MAIYI_LITERARY_THEMES_V1.json",
+    "themes_blob": "4ad5743b2ed741f420a1f30060679044383fe9db",
+    "ledger_path": "research/MAIYI_TEMPERAMENT_EXCERPTS_V1.json",
+    "ledger_blob": "caf37ed12dbeeb81a72a286b88f85bcd117be65e",
+    "scope": "Read all 189 existing index entries and 26 selected-record references; examined relevant context packets for each field using the stored texts and notes. No new scans or claim of exhaustive full-text search; archive-only records remain excluded. Modern entries document a specific gap and exact related records checked."
+  },
+  "usage": "Internal bilingual content for fictional literary motifs; not a user personality profile. All cards remain runtime-ineligible pending safe composition design and review. Never use face measurements as evidence for real personality.",
+  "cards": [
+    {
+      "id": "T01",
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "以安神、自安和得失喜怒不乱为内在尺度。",
+            "en": "Inner steadiness amid gain, loss and shifting emotions."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-085",
+              "quote": "能安其神",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-14",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40"
+            },
+            {
+              "id": "MY1925-T-090",
+              "quote": "得失不足以暴其氣。喜怒不足以驚其神",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-03",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46"
+            },
+            {
+              "id": "MY1925-T-138",
+              "quote": "吾能自安物不能擾",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-08",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144"
+            }
+          ]
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "面对纷杂变化仍使心有所定。",
+            "en": "Keeping an inner point of orientation amid competing changes."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-088",
+              "quote": "萬態紛錯於前而心常一",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "虚构人物在一场意见纷争后，先整理事情的轻重，再决定何时回应。",
+            "en": "After a disagreement, a fictional character sorts out what matters before deciding when to respond."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-088",
+              "quote": "萬態紛錯於前而心常一",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            },
+            {
+              "id": "MY1925-T-138",
+              "quote": "吾能自安物不能擾",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-08",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144"
+            }
+          ],
+          "gap_review": {
+            "missing": "具体争执后排序和回应时机",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-03",
+              "MY1925-CONTEXT-08",
+              "MY1925-CONTEXT-14",
+              "MY1925-CONTEXT-15"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-048",
+                "excerpt": "性急",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-079",
+                "excerpt": "為人性急",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-108",
+                "excerpt": "性急",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-135",
+                "excerpt": "喜怒不改常也",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-159",
+                "excerpt": "性急難容",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "喜怒与得失不足以扰乱心气。",
+            "en": "Gains, losses and emotions need not unsettle one's composure."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-090",
+              "quote": "得失不足以暴其氣。喜怒不足以驚其神",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-03",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "在虚构转折中，暂缓反应可以留出重新理解局势的空间。",
+            "en": "In a fictional turning point, pausing can leave room to reconsider the situation."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-088",
+              "quote": "喜怒不動其心",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            }
+          ],
+          "gap_review": {
+            "missing": "暂停反应带来重新评估机会",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-03",
+              "MY1925-CONTEXT-05",
+              "MY1925-CONTEXT-08"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-049",
+                "excerpt": "神定不流",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-104",
+                "excerpt": "神靜氣和",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-157",
+                "excerpt": "穩重堅耐",
+                "reason": "archive_only; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "安定不应退化为不肯变通。",
+            "en": "Steadiness must not harden into refusal to adapt."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-118",
+              "quote": "安不愚。安者不搖動也。愚者不變通也",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "虚构人物若只顾维持原有节奏，可能错过需要及时改变的时机。",
+            "en": "A fictional character who clings to an established rhythm may miss the moment for change."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-118",
+              "quote": "愚者不變通也",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ],
+          "gap_review": {
+            "missing": "固守节奏导致错过时机这一情节后果",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-05",
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-03"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-174",
+                "excerpt": "為人執拗不良",
+                "reason": "archive_only; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-182",
+                "excerpt": "性巧能通變",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-185",
+                "excerpt": "圓機之士不泥於文。通變之才自符於古。",
+                "reason": "archive_only; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "with": "T04",
+          "relation": "complement_with_boundary",
+          "text": {
+            "zh": "安定提供判断空间，刚毅提供行动方向；不把冷静写成迟疑，也不把行动写成冲动。",
+            "en": "Steadiness leaves room for judgment; firmness gives action direction. Calm is not indecision, and action is not rashness."
+          },
+          "kind": "editorial_semantic_relation",
+          "evidence": [
+            {
+              "id": "MY1925-T-088",
+              "quote": "萬態紛錯於前而心常一",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            },
+            {
+              "id": "MY1925-T-087",
+              "quote": "臨事剛毅",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            }
+          ]
+        }
+      ],
+      "name": {
+        "zh": "安定自持",
+        "en": "Inner steadiness"
+      },
+      "status": "editorial_content_candidate",
+      "runtime_eligible": false,
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+    },
+    {
+      "id": "T02",
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "器宏能容，气宽容物，度量与分寸并重。",
+            "en": "Breadth makes room for others and is tempered by measure."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-086",
+              "quote": "器宏則能容",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-01",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42"
+            },
+            {
+              "id": "MY1925-T-092",
+              "quote": "其氣寬可以容物",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-04",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+            },
+            {
+              "id": "MY1925-T-090",
+              "quote": "於德為有容於量為有度",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-03",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46"
+            }
+          ]
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "以湖海之量容纳外物，属于古籍中的容量意象。",
+            "en": "The lake and sea evoke the capacity to receive what comes."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-095",
+              "quote": "虛受若重湖",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-23",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48"
+            },
+            {
+              "id": "MY1925-T-096",
+              "quote": "其量如滄海。其器如萬斛之舟",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-24",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "在虚构的共同决策中，为不同意见各留一席，而不是立即要求一致。",
+            "en": "In a fictional shared decision, the character makes room for differing views rather than demanding immediate agreement."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-092",
+              "quote": "其氣寬可以容物",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-04",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+            }
+          ],
+          "gap_review": {
+            "missing": "共同决策中的具体意见处理",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-01",
+              "MY1925-CONTEXT-03",
+              "MY1925-CONTEXT-04",
+              "MY1925-CONTEXT-23",
+              "MY1925-CONTEXT-24"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-014",
+                "excerpt": "天性容人而有量",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-055",
+                "excerpt": "容物容人",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-058",
+                "excerpt": "寬懷德重",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-059",
+                "excerpt": "情寬",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-132",
+                "excerpt": "心軟量寬",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-170",
+                "excerpt": "局量高大",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "宽可以容物，原文直接将宽与容联系。",
+            "en": "Breadth is explicitly associated with making room for what is encountered."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-092",
+              "quote": "其氣寬可以容物",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-04",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "虚构情境中，让不同立场都有表达空间，有助于保留尚未看见的可能性。",
+            "en": "In a fictional scene, allowing different perspectives to be heard can keep overlooked possibilities open."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-086",
+              "quote": "器宏則能容",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-01",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42"
+            }
+          ],
+          "gap_review": {
+            "missing": "不同立场表达对选择空间的影响",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-01",
+              "MY1925-CONTEXT-03",
+              "MY1925-CONTEXT-04",
+              "MY1925-CONTEXT-23",
+              "MY1925-CONTEXT-24"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-055",
+                "excerpt": "容物容人",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-058",
+                "excerpt": "寬懷德重",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-153",
+                "excerpt": "性非寬大",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-169",
+                "excerpt": "作為必不寬",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "宽容同时需要有度；原文并不主张没有边界的容纳。",
+            "en": "Breadth is paired with measure, not limitless accommodation."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-090",
+              "quote": "於德為有容於量為有度",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-03",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "若虚构人物总为别人腾出位置而不保留自己的位置，可能承接超过自身承担范围的事情。",
+            "en": "If a fictional character always makes room for others without keeping room for themselves, they may take on more than they can carry."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-090",
+              "quote": "於德為有容於量為有度",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-03",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46"
+            }
+          ],
+          "gap_review": {
+            "missing": "过度承担这一情节后果",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-01",
+              "MY1925-CONTEXT-03",
+              "MY1925-CONTEXT-04",
+              "MY1925-CONTEXT-24"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-132",
+                "excerpt": "心軟量寬",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-153",
+                "excerpt": "性非寬大",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-169",
+                "excerpt": "作為必不寬",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "with": "T03",
+          "kind": "editorial_semantic_relation",
+          "relation": "distinguish",
+          "text": {
+            "zh": "容纳不同与平和相接是两件事；容量大不必然意味着语气温和。",
+            "en": "Making room for difference and meeting others gently are distinct; breadth does not automatically imply a gentle manner."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-092",
+              "quote": "其氣寬可以容物。和可以接物",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-04",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+            }
+          ]
+        }
+      ],
+      "name": {
+        "zh": "寬容有度",
+        "en": "Breadth and measure"
+      },
+      "status": "editorial_content_candidate",
+      "runtime_eligible": false,
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+    },
+    {
+      "id": "T03",
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "气和而接物，襟怀洒落，温和而不软弱。",
+            "en": "Gentleness in encounter, openness of bearing, and warmth without weakness."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-089",
+              "quote": "氣和於外。然後可以接物",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-15",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45"
+            },
+            {
+              "id": "MY1925-T-172",
+              "quote": "作事襟懷灑落",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-22",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59"
+            },
+            {
+              "id": "MY1925-T-121",
+              "quote": "和不弱",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ]
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "与外物相接而不暴，保持平和。",
+            "en": "Meeting what comes without harshness."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-092",
+              "quote": "和可以接物",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-04",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+            },
+            {
+              "id": "MY1925-T-093",
+              "quote": "和而不暴",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-04",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "虚构人物面对不同意的请求时，用平和的措辞说明异议，而不急于指责。",
+            "en": "When a fictional character disagrees with a request, they state the objection calmly instead of rushing to blame."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-121",
+              "quote": "和不弱",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-093",
+              "quote": "和而不暴",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-04",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+            }
+          ],
+          "gap_review": {
+            "missing": "提出异议的具体言语场景",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-04",
+              "MY1925-CONTEXT-05",
+              "MY1925-CONTEXT-15",
+              "MY1925-CONTEXT-22"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-051",
+                "excerpt": "溫純稟性",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-056",
+                "excerpt": "性直中和",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-147",
+                "excerpt": "舉止輕浮而不穩重",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-149",
+                "excerpt": "好談人過與衆不和",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-165",
+                "excerpt": "稟性溫良",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-166",
+                "excerpt": "氣必和而性良",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "和者可亲，原书将和与易于相亲联系。",
+            "en": "The text associates harmony with approachability."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-121",
+              "quote": "和者可親",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "在虚构争论中，平和的接触方式可以让不同意见继续交换。",
+            "en": "In a fictional disagreement, a gentle manner can allow the exchange of views to continue."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-089",
+              "quote": "氣和於外。然後可以接物",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-15",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45"
+            }
+          ],
+          "gap_review": {
+            "missing": "平和沟通持续交换意见的情节作用",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-04",
+              "MY1925-CONTEXT-05",
+              "MY1925-CONTEXT-15",
+              "MY1925-CONTEXT-22"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-149",
+                "excerpt": "好談人過與衆不和",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-150",
+                "excerpt": "好說是非之人也",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-154",
+                "excerpt": "其性褊急",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-159",
+                "excerpt": "性急難容",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "和不弱，温和的边界是不以软弱代替它。",
+            "en": "Gentleness has a boundary: it must not become weakness."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-121",
+              "quote": "和不弱",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "若虚构人物为维持平和而迟迟不表达必要的拒绝，事情可能被拖到更难处理。",
+            "en": "If a fictional character keeps the peace by postponing a necessary refusal, the situation may grow harder to resolve."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-121",
+              "quote": "和不弱",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ],
+          "gap_review": {
+            "missing": "延迟拒绝及其情节后果",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-04",
+              "MY1925-CONTEXT-05",
+              "MY1925-CONTEXT-15",
+              "MY1925-CONTEXT-22"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-039",
+                "excerpt": "性懦",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-101",
+                "excerpt": "性柔而滯",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-132",
+                "excerpt": "心軟量寬",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "with": "T04",
+          "kind": "editorial_semantic_relation",
+          "relation": "complement_with_boundary",
+          "text": {
+            "zh": "温和可以是表达方式，刚毅可以是立场；既可保留善意，也可作明确决定。",
+            "en": "Gentleness can shape the manner, while firmness shapes the position; goodwill and a clear decision can coexist."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-121",
+              "quote": "和不弱",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-123",
+              "quote": "剛不孤",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-122",
+              "quote": "怒不爭",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ]
+        }
+      ],
+      "name": {
+        "zh": "溫和通達",
+        "en": "Gentleness in encounter"
+      },
+      "status": "editorial_content_candidate",
+      "runtime_eligible": false,
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+    },
+    {
+      "id": "T04",
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "临事刚毅，刚可制物，又以刚不孤、怒不争限定其表现。",
+            "en": "Firmness in action, tempered by the limits of isolation and contention."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-087",
+              "quote": "臨事剛毅",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            },
+            {
+              "id": "MY1925-T-092",
+              "quote": "剛可以制物",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-04",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+            },
+            {
+              "id": "MY1925-T-123",
+              "quote": "剛不孤",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-122",
+              "quote": "怒不爭",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ]
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "临事有刚毅，怒不以争为表现。",
+            "en": "Meeting affairs with firmness without turning anger into contention."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-087",
+              "quote": "臨事剛毅",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            },
+            {
+              "id": "MY1925-T-122",
+              "quote": "怒不爭",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "虚构人物在一项共同任务遇到分歧时，提出明确的下一步，并给他人留下修正方案的机会。",
+            "en": "When a shared fictional task meets disagreement, the character proposes a clear next step while leaving room for others to revise it."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-087",
+              "quote": "臨事剛毅",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            },
+            {
+              "id": "MY1925-T-123",
+              "quote": "剛不孤",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ],
+          "gap_review": {
+            "missing": "共同任务中提出方案与接受修订的具体行为",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-04",
+              "MY1925-CONTEXT-05"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-011",
+                "excerpt": "性剛沉重而無患",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-022",
+                "excerpt": "性且剛義",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-046",
+                "excerpt": "膽志有施為",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-072",
+                "excerpt": "膽氣高強",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-100",
+                "excerpt": "性剛而傾",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-140",
+                "excerpt": "為人剛介心平",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-146",
+                "excerpt": "性燥好勇",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-161",
+                "excerpt": "性嚴莫犯",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-184",
+                "excerpt": "情性多剛",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "刚可以制物，原书肯定刚的应事功能。",
+            "en": "The text connects firmness with the ability to deal with affairs."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-092",
+              "quote": "剛可以制物",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-04",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "在虚构的困难节点，明确选择可以使事情从停滞转向行动。",
+            "en": "At a difficult fictional turning point, a clear choice can move a stalled situation toward action."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-087",
+              "quote": "臨事剛毅",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            }
+          ],
+          "gap_review": {
+            "missing": "选择推动事情进展的情节作用",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-04",
+              "MY1925-CONTEXT-05"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-046",
+                "excerpt": "膽志有施為",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-124",
+                "excerpt": "作事終有進",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-157",
+                "excerpt": "穩重堅耐",
+                "reason": "archive_only; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-161",
+                "excerpt": "性嚴莫犯",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "刚不孤，怒不争：不把孤立或争执写成刚毅本身。",
+            "en": "Firmness is bounded by the cautions against isolation and contention."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-123",
+              "quote": "剛不孤",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-122",
+              "quote": "怒不爭",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "若虚构人物把完成决定看得比检验决定更重要，可能忽视不同意见提供的修正机会。",
+            "en": "If a fictional character values carrying out a decision more than testing it, they may miss opportunities for correction."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-123",
+              "quote": "剛不孤",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-122",
+              "quote": "怒不爭",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ],
+          "gap_review": {
+            "missing": "坚持决定与忽视修正的情节后果",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-04",
+              "MY1925-CONTEXT-05"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-100",
+                "excerpt": "性剛而傾",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-127",
+                "excerpt": "性急心險而不好禮",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-161",
+                "excerpt": "性嚴莫犯",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-174",
+                "excerpt": "為人執拗不良",
+                "reason": "archive_only; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "with": "T01",
+          "kind": "editorial_semantic_relation",
+          "relation": "distinguish",
+          "text": {
+            "zh": "刚毅指向行动，安定指向内在秩序；不能把二者合为一条重复的稳重描述。",
+            "en": "Firmness concerns action, whereas steadiness concerns inner order; they should not collapse into a single description."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-087",
+              "quote": "臨事剛毅",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            },
+            {
+              "id": "MY1925-T-088",
+              "quote": "萬態紛錯於前而心常一",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            }
+          ]
+        }
+      ],
+      "name": {
+        "zh": "剛毅有節",
+        "en": "Firmness with restraint"
+      },
+      "status": "editorial_content_candidate",
+      "runtime_eligible": false,
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+    },
+    {
+      "id": "T05",
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "重信义、守操而正可以理物，属于古代文学的原则与修养主题。",
+            "en": "Faithfulness to principle and upright conduct form an ethical motif of classical literature."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-084",
+              "quote": "信義重人間",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-13",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40"
+            },
+            {
+              "id": "MY1925-T-088",
+              "quote": "榮辱不易其操",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            },
+            {
+              "id": "MY1925-T-092",
+              "quote": "正可以理物",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-04",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+            }
+          ]
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "不因荣辱而改变操守。",
+            "en": "Not changing one's principles merely because of honor or disgrace."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-088",
+              "quote": "榮辱不易其操",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "在虚构的选择中，人物先确认自己愿意遵守的约定，再判断新出现的利益是否改变了选择。",
+            "en": "At a fictional crossroads, the character identifies a commitment before considering whether a new advantage changes the choice."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-084",
+              "quote": "信義重人間",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-13",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40"
+            },
+            {
+              "id": "MY1925-T-088",
+              "quote": "榮辱不易其操",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            }
+          ],
+          "gap_review": {
+            "missing": "利益与承诺冲突的具体选择场景",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-04",
+              "MY1925-CONTEXT-13",
+              "MY1925-CONTEXT-30"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-008",
+                "excerpt": "平生信實又忠良",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-041",
+                "excerpt": "忠直",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-043",
+                "excerpt": "友交忠信",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-044",
+                "excerpt": "忠孝仁廉",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-062",
+                "excerpt": "忠義之士",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-080",
+                "excerpt": "主忠信孝敬",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-099",
+                "excerpt": "德行須全",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-160",
+                "excerpt": "忠節",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-162",
+                "excerpt": "固主誠信",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "正可以理物，集义而生的所养之气体现修养观。",
+            "en": "Uprightness is associated with putting affairs in order; cultivated qi is described in relation to accumulating right conduct."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-092",
+              "quote": "正可以理物",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-04",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+            },
+            {
+              "id": "MY1925-T-189",
+              "quote": "所養之氣。是集義而生之氣也",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-30",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=143"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "在虚构的长期关系中，明示原则可使选择之间保持一致。",
+            "en": "Within a fictional long-term relationship, stating principles can bring consistency to successive choices."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-088",
+              "quote": "榮辱不易其操",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            }
+          ],
+          "gap_review": {
+            "missing": "长期关系中原则表达的一致性作用",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-04",
+              "MY1925-CONTEXT-13",
+              "MY1925-CONTEXT-30"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-008",
+                "excerpt": "平生信實又忠良",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-023",
+                "excerpt": "而有信",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-043",
+                "excerpt": "友交忠信",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-115",
+                "excerpt": "無信義",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-162",
+                "excerpt": "固主誠信",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "当虚构人物把某一种做法误当作原则本身时，可能在情势变化后仍坚持已经不合适的手段。",
+            "en": "When a fictional character mistakes a particular method for the principle itself, they may cling to an unsuitable approach after circumstances change."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-088",
+              "quote": "榮辱不易其操",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            },
+            {
+              "id": "MY1925-T-118",
+              "quote": "安不愚",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ],
+          "gap_review": {
+            "missing": "守原则与固守手段的明确区分及情节后果；安不愚是相邻修养边界，不是守正主题的直接弱点原文",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-04",
+              "MY1925-CONTEXT-05",
+              "MY1925-CONTEXT-13",
+              "MY1925-CONTEXT-30"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-174",
+                "excerpt": "為人執拗不良",
+                "reason": "archive_only; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-182",
+                "excerpt": "性巧能通變",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-185",
+                "excerpt": "圓機之士不泥於文。通變之才自符於古。",
+                "reason": "archive_only; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "with": "T01",
+          "kind": "editorial_semantic_relation",
+          "relation": "distinguish",
+          "text": {
+            "zh": "荣辱不改操守与喜怒不动其心虽同出一段，但一个关乎选择依据，一个关乎内心状态。",
+            "en": "Unchanged principles amid honor or disgrace and composure amid emotion share a passage, but concern different things."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-088",
+              "quote": "喜怒不動其心榮辱不易其操",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            }
+          ]
+        }
+      ],
+      "name": {
+        "zh": "守正重義",
+        "en": "Integrity and principle"
+      },
+      "status": "editorial_content_candidate",
+      "runtime_eligible": false,
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+    },
+    {
+      "id": "T06",
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "端厚不妄诞、言不妄发、语言有伦序，构成言语分寸与条理。",
+            "en": "Care, restraint and order in speech form this literary motif."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-024",
+              "quote": "端厚不妄誕謂之口德",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-16",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85"
+            },
+            {
+              "id": "MY1925-T-088",
+              "quote": "言不妄發",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            },
+            {
+              "id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-21",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+            }
+          ]
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "说话不妄发，表达有次序。",
+            "en": "Speaking without rashness and giving expression an intelligible order."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-088",
+              "quote": "言不妄發",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            },
+            {
+              "id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-21",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "虚构人物解释一件复杂事情时，先说明已知事实，再区分尚未确定的部分。",
+            "en": "When explaining something complex, a fictional character states what is known before distinguishing what remains uncertain."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-21",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+            },
+            {
+              "id": "MY1925-T-024",
+              "quote": "端厚不妄誕謂之口德",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-16",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85"
+            }
+          ],
+          "gap_review": {
+            "missing": "区分事实与不确定信息的现代沟通操作",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-16",
+              "MY1925-CONTEXT-21"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-025",
+                "excerpt": "誹謗多言謂之口賊",
+                "reason": "archive_only; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-027",
+                "excerpt": "信宜真",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-033",
+                "excerpt": "言語正直",
+                "reason": "archive_only; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-034",
+                "excerpt": "妄語",
+                "reason": "archive_only; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-103",
+                "excerpt": "能言能語性英豪",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-134",
+                "excerpt": "默者不多言也",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-149",
+                "excerpt": "好談人過與衆不和",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-150",
+                "excerpt": "好說是非之人也",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-163",
+                "excerpt": "愛說是非無了",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-164",
+                "excerpt": "好說是非之人也",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-187",
+                "excerpt": "言談虛偽",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-188",
+                "excerpt": "好妄談",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "原文将端厚不妄诞称为口德，并强调语言有伦序。",
+            "en": "The text values speech free from reckless invention and speech with order."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-024",
+              "quote": "端厚不妄誕謂之口德",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-16",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85"
+            },
+            {
+              "id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-21",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "在虚构的协作场景中，有次序地表达能使听者更容易找到需要回应的要点。",
+            "en": "In a fictional collaboration, orderly speech can help listeners identify the points they need to respond to."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-21",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+            }
+          ],
+          "gap_review": {
+            "missing": "听者定位回应要点的现代情节作用",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-16",
+              "MY1925-CONTEXT-21"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-001",
+                "excerpt": "所作甚分明",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-033",
+                "excerpt": "言語正直",
+                "reason": "archive_only; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-103",
+                "excerpt": "能言能語性英豪",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-149",
+                "excerpt": "好談人過與衆不和",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-188",
+                "excerpt": "好妄談",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "若虚构人物把措辞的完备当作开口的前提，可能在尚能沟通的时刻保持过久沉默。",
+            "en": "If a fictional character treats perfect wording as a prerequisite for speaking, they may stay silent too long when communication is still possible."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-088",
+              "quote": "言不妄發",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-02",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+            },
+            {
+              "id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-21",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+            }
+          ],
+          "gap_review": {
+            "missing": "追求措辞完整导致延迟表达的过度表现；原书未将慎言等同于沉默",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-16",
+              "MY1925-CONTEXT-21",
+              "MY1925-CONTEXT-05"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-134",
+                "excerpt": "默者不多言也",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-147",
+                "excerpt": "舉止輕浮而不穩重",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-187",
+                "excerpt": "言談虛偽",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-188",
+                "excerpt": "好妄談",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "with": "T07",
+          "kind": "editorial_semantic_relation",
+          "relation": "distinguish",
+          "text": {
+            "zh": "慎言处理言语内容与次序，藏发处理表达是否显露以及程度；不能把慎言直接写成少言。",
+            "en": "Measured speech concerns content and order; concealment and expression concern visibility and degree. Careful speech is not necessarily silence."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-21",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+            },
+            {
+              "id": "MY1925-T-117",
+              "quote": "藏不晦",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-119",
+              "quote": "發不露",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ]
+        }
+      ],
+      "name": {
+        "zh": "慎言有序",
+        "en": "Measured and ordered speech"
+      },
+      "status": "editorial_content_candidate",
+      "runtime_eligible": false,
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+    },
+    {
+      "id": "T07",
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "藏不晦、发不露是原书同一处对显隐适度的对照。",
+            "en": "Concealment without obscurity and expression without ostentation form a paired motif in one passage."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-117",
+              "quote": "藏不晦",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-119",
+              "quote": "發不露",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ]
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "藏者不露，发者发扬；原书保留两种表现。",
+            "en": "The passage distinguishes what is kept from view and what is brought into expression."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-117",
+              "quote": "藏者不露也",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-119",
+              "quote": "發者發揚也",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ]
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "在一个虚构情境中，人物可以选择先独自整理想法，再把需要讨论的部分表达出来。",
+            "en": "In a fictional scene, a character may organize ideas privately before expressing the part that needs discussion."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-117",
+              "quote": "藏不晦",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-119",
+              "quote": "發不露",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ],
+          "gap_review": {
+            "missing": "独自整理与择机表达的现代情节",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-05",
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-16",
+              "MY1925-CONTEXT-21"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-015",
+                "excerpt": "恭且蘊",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-020",
+                "excerpt": "心巧有疑猜",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-042",
+                "excerpt": "心性孤獨",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-047",
+                "excerpt": "性隱僻",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-130",
+                "excerpt": "心疑而志則專",
+                "reason": "archive_only; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-134",
+                "excerpt": "默者不多言也",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-151",
+                "excerpt": "機深而心事難明",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-152",
+                "excerpt": "心機難測",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "虚构情节中，适度显隐可以为尚未成熟的想法保留空间，同时给交流留下入口。",
+            "en": "In a fictional scene, a balance between reserve and expression can leave space for an unfinished idea while keeping dialogue open."
+          },
+          "inspiration": [
+            {
+              "id": "MY1925-T-117",
+              "quote": "藏不晦",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-119",
+              "quote": "發不露",
+              "role": "inspiration_only",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ],
+          "gap_review": {
+            "missing": "显隐平衡的现代情节收益；古籍仅给出相神对照",
+            "reviewed_context_packets": [
+              "MY1925-CONTEXT-05",
+              "MY1925-CONTEXT-02",
+              "MY1925-CONTEXT-16",
+              "MY1925-CONTEXT-21"
+            ],
+            "other_index_hits_excluded": [
+              {
+                "id": "MY1925-T-015",
+                "excerpt": "恭且蘊",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-020",
+                "excerpt": "心巧有疑猜",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-042",
+                "excerpt": "心性孤獨",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-047",
+                "excerpt": "性隱僻",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-130",
+                "excerpt": "心疑而志則專",
+                "reason": "archive_only; not a verified applicable literary passage"
+              },
+              {
+                "id": "MY1925-T-134",
+                "excerpt": "默者不多言也",
+                "reason": "archive_not_selected_for_current_literary_corpus; not a verified applicable literary passage"
+              }
+            ],
+            "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "藏不等于晦，发不等于露；这是原书提出的两条边界，而非心理诊断。",
+            "en": "Concealment is not obscurity, and expression is not ostentation; these are literary boundaries, not diagnoses."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-117",
+              "quote": "藏不晦",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-119",
+              "quote": "發不露",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            }
+          ]
+        }
+      ],
+      "conflict": [
+        {
+          "with": "T06",
+          "kind": "editorial_semantic_relation",
+          "relation": "distinguish",
+          "text": {
+            "zh": "显隐的程度不等同于表达的条理；不由此推导内外向。",
+            "en": "The degree of visibility is distinct from order in speech; neither is an inference about introversion or extraversion."
+          },
+          "evidence": [
+            {
+              "id": "MY1925-T-117",
+              "quote": "藏不晦",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-119",
+              "quote": "發不露",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-05",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+            },
+            {
+              "id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "role": "basis",
+              "context_packet": "MY1925-CONTEXT-21",
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+            }
+          ]
+        }
+      ],
+      "name": {
+        "zh": "藏發有度",
+        "en": "Balance of concealment and expression"
+      },
+      "status": "provisional_research_only",
+      "runtime_eligible": false,
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+    }
+  ],
+  "stats": {
+    "themes": 7,
+    "working": 6,
+    "provisional": 1,
+    "fields": 35,
+    "entries": 52,
+    "historical_paraphrases": 25,
+    "modern_extensions": 20,
+    "editorial_relations": 7
+  },
+  "validation": {
+    "bilingual_nonempty": true,
+    "all_five_fields_present": true,
+    "quote_substring_and_record_packet_links": true,
+    "modern_gap_packet_ids_valid": true,
+    "archive_entries_not_used_as_evidence": true,
+    "theme_ids_and_relationship_targets_valid": true,
+    "independent_review": false,
+    "runtime_test": false,
+    "report_gate_passed": false
+  }
+}
