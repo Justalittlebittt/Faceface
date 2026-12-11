@@ -1,14 +1,15 @@
 {
   "schema": "maiyi-literary-content-v1",
   "date": "2026-12-10",
-  "status": "phase3_editorial_content_candidates_complete_for_composition_design_not_approved",
+  "status": "provisional_editorial_content_candidates_source_gate_blocked",
   "sources": {
     "commit": "1761560b468f09546ba92bbd35fa33ec31f89724",
     "themes_path": "research/MAIYI_LITERARY_THEMES_V1.json",
     "themes_blob": "4ad5743b2ed741f420a1f30060679044383fe9db",
     "ledger_path": "research/MAIYI_TEMPERAMENT_EXCERPTS_V1.json",
     "ledger_blob": "caf37ed12dbeeb81a72a286b88f85bcd117be65e",
-    "scope": "Read all 189 existing index entries and 26 selected-record references; examined relevant context packets for each field using the stored texts and notes. No new scans or claim of exhaustive full-text search; archive-only records remain excluded. Modern entries document a specific gap and exact related records checked."
+    "scope": "Read all 189 existing index entries and 26 selected-record references; examined relevant context packets for each field using the stored texts and notes. No new scans or claim of exhaustive full-text search; archive-only records remain excluded. Modern entries document a specific gap and exact related records checked.",
+    "source_verification": "unsubstantiated"
   },
   "usage": "Internal bilingual content for fictional literary motifs; not a user personality profile. All cards remain runtime-ineligible pending safe composition design and review. Never use face measurements as evidence for real personality.",
   "cards": [
@@ -27,23 +28,27 @@
               "quote": "能安其神",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-14",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-090",
               "quote": "得失不足以暴其氣。喜怒不足以驚其神",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-03",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-138",
               "quote": "吾能自安物不能擾",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-08",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "behavior": [
@@ -59,9 +64,11 @@
               "quote": "萬態紛錯於前而心常一",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -75,14 +82,16 @@
               "quote": "萬態紛錯於前而心常一",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-138",
               "quote": "吾能自安物不能擾",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-08",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -122,7 +131,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "strength": [
@@ -138,9 +148,11 @@
               "quote": "得失不足以暴其氣。喜怒不足以驚其神",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-03",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -154,7 +166,8 @@
               "quote": "喜怒不動其心",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -183,7 +196,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "weakness": [
@@ -199,9 +213,11 @@
               "quote": "安不愚。安者不搖動也。愚者不變通也",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -215,7 +231,8 @@
               "quote": "愚者不變通也",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -243,7 +260,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "conflict": [
@@ -261,16 +279,19 @@
               "quote": "萬態紛錯於前而心常一",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-087",
               "quote": "臨事剛毅",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "name": {
@@ -279,7 +300,8 @@
       },
       "status": "editorial_content_candidate",
       "runtime_eligible": false,
-      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability.",
+      "source_gate_passed": false
     },
     {
       "id": "T02",
@@ -296,23 +318,27 @@
               "quote": "器宏則能容",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-01",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-092",
               "quote": "其氣寬可以容物",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-090",
               "quote": "於德為有容於量為有度",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-03",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "behavior": [
@@ -328,16 +354,19 @@
               "quote": "虛受若重湖",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-23",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-096",
               "quote": "其量如滄海。其器如萬斛之舟",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-24",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=11"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=11",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -351,7 +380,8 @@
               "quote": "其氣寬可以容物",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-04",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -396,7 +426,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "strength": [
@@ -412,9 +443,11 @@
               "quote": "其氣寬可以容物",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -428,7 +461,8 @@
               "quote": "器宏則能容",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-01",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -463,7 +497,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "weakness": [
@@ -479,9 +514,11 @@
               "quote": "於德為有容於量為有度",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-03",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -495,7 +532,8 @@
               "quote": "於德為有容於量為有度",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-03",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -524,7 +562,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "conflict": [
@@ -542,9 +581,11 @@
               "quote": "其氣寬可以容物。和可以接物",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "name": {
@@ -553,7 +594,8 @@
       },
       "status": "editorial_content_candidate",
       "runtime_eligible": false,
-      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability.",
+      "source_gate_passed": false
     },
     {
       "id": "T03",
@@ -570,23 +612,27 @@
               "quote": "氣和於外。然後可以接物",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-15",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-172",
               "quote": "作事襟懷灑落",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-22",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-121",
               "quote": "和不弱",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "behavior": [
@@ -602,16 +648,19 @@
               "quote": "和可以接物",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-093",
               "quote": "和而不暴",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -625,14 +674,16 @@
               "quote": "和不弱",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-093",
               "quote": "和而不暴",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-04",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -676,7 +727,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "strength": [
@@ -692,9 +744,11 @@
               "quote": "和者可親",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -708,7 +762,8 @@
               "quote": "氣和於外。然後可以接物",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-15",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -742,7 +797,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "weakness": [
@@ -758,9 +814,11 @@
               "quote": "和不弱",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -774,7 +832,8 @@
               "quote": "和不弱",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -803,7 +862,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "conflict": [
@@ -821,23 +881,27 @@
               "quote": "和不弱",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-123",
               "quote": "剛不孤",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-122",
               "quote": "怒不爭",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "name": {
@@ -846,7 +910,8 @@
       },
       "status": "editorial_content_candidate",
       "runtime_eligible": false,
-      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability.",
+      "source_gate_passed": false
     },
     {
       "id": "T04",
@@ -863,30 +928,35 @@
               "quote": "臨事剛毅",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-092",
               "quote": "剛可以制物",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-123",
               "quote": "剛不孤",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-122",
               "quote": "怒不爭",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "behavior": [
@@ -902,16 +972,19 @@
               "quote": "臨事剛毅",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-122",
               "quote": "怒不爭",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -925,14 +998,16 @@
               "quote": "臨事剛毅",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-123",
               "quote": "剛不孤",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -990,7 +1065,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "strength": [
@@ -1006,9 +1082,11 @@
               "quote": "剛可以制物",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -1022,7 +1100,8 @@
               "quote": "臨事剛毅",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -1055,7 +1134,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "weakness": [
@@ -1071,16 +1151,19 @@
               "quote": "剛不孤",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-122",
               "quote": "怒不爭",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -1094,14 +1177,16 @@
               "quote": "剛不孤",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-122",
               "quote": "怒不爭",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -1134,7 +1219,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "conflict": [
@@ -1152,16 +1238,19 @@
               "quote": "臨事剛毅",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-088",
               "quote": "萬態紛錯於前而心常一",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "name": {
@@ -1170,7 +1259,8 @@
       },
       "status": "editorial_content_candidate",
       "runtime_eligible": false,
-      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability.",
+      "source_gate_passed": false
     },
     {
       "id": "T05",
@@ -1187,23 +1277,27 @@
               "quote": "信義重人間",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-13",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-088",
               "quote": "榮辱不易其操",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-092",
               "quote": "正可以理物",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "behavior": [
@@ -1219,9 +1313,11 @@
               "quote": "榮辱不易其操",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -1235,14 +1331,16 @@
               "quote": "信義重人間",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-13",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-088",
               "quote": "榮辱不易其操",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -1301,7 +1399,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "strength": [
@@ -1317,16 +1416,19 @@
               "quote": "正可以理物",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-189",
               "quote": "所養之氣。是集義而生之氣也",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-30",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=143"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=143",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -1340,7 +1442,8 @@
               "quote": "榮辱不易其操",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -1379,7 +1482,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "weakness": [
@@ -1395,14 +1499,16 @@
               "quote": "榮辱不易其操",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-118",
               "quote": "安不愚",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -1432,7 +1538,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "conflict": [
@@ -1450,9 +1557,11 @@
               "quote": "喜怒不動其心榮辱不易其操",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "name": {
@@ -1461,7 +1570,8 @@
       },
       "status": "editorial_content_candidate",
       "runtime_eligible": false,
-      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability.",
+      "source_gate_passed": false
     },
     {
       "id": "T06",
@@ -1478,23 +1588,27 @@
               "quote": "端厚不妄誕謂之口德",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-16",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-088",
               "quote": "言不妄發",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-171",
               "quote": "語言貴乎有倫序",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-21",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "behavior": [
@@ -1510,16 +1624,19 @@
               "quote": "言不妄發",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-171",
               "quote": "語言貴乎有倫序",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-21",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -1533,14 +1650,16 @@
               "quote": "語言貴乎有倫序",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-21",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-024",
               "quote": "端厚不妄誕謂之口德",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-16",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -1613,7 +1732,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "strength": [
@@ -1629,16 +1749,19 @@
               "quote": "端厚不妄誕謂之口德",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-16",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-171",
               "quote": "語言貴乎有倫序",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-21",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -1652,7 +1775,8 @@
               "quote": "語言貴乎有倫序",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-21",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -1690,7 +1814,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "weakness": [
@@ -1706,14 +1831,16 @@
               "quote": "言不妄發",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-171",
               "quote": "語言貴乎有倫序",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-21",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -1747,7 +1874,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "conflict": [
@@ -1765,23 +1893,27 @@
               "quote": "語言貴乎有倫序",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-21",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-117",
               "quote": "藏不晦",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-119",
               "quote": "發不露",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "name": {
@@ -1790,7 +1922,8 @@
       },
       "status": "editorial_content_candidate",
       "runtime_eligible": false,
-      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability.",
+      "source_gate_passed": false
     },
     {
       "id": "T07",
@@ -1807,16 +1940,19 @@
               "quote": "藏不晦",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-119",
               "quote": "發不露",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "behavior": [
@@ -1832,16 +1968,19 @@
               "quote": "藏者不露也",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-119",
               "quote": "發者發揚也",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         },
         {
           "kind": "modern_fictional_extension",
@@ -1855,14 +1994,16 @@
               "quote": "藏不晦",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-119",
               "quote": "發不露",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -1916,7 +2057,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "strength": [
@@ -1932,14 +2074,16 @@
               "quote": "藏不晦",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-119",
               "quote": "發不露",
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
           ],
           "gap_review": {
@@ -1983,7 +2127,8 @@
               }
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book."
-          }
+          },
+          "source_verification": "unsubstantiated"
         }
       ],
       "weakness": [
@@ -1999,16 +2144,19 @@
               "quote": "藏不晦",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-119",
               "quote": "發不露",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "conflict": [
@@ -2026,23 +2174,27 @@
               "quote": "藏不晦",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-119",
               "quote": "發不露",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+              "source_verification": "unsubstantiated"
             },
             {
               "id": "MY1925-T-171",
               "quote": "語言貴乎有倫序",
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-21",
-              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58"
+              "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+              "source_verification": "unsubstantiated"
             }
-          ]
+          ],
+          "source_verification": "unsubstantiated"
         }
       ],
       "name": {
@@ -2051,7 +2203,8 @@
       },
       "status": "provisional_research_only",
       "runtime_eligible": false,
-      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability."
+      "usage": "Fictional literary material only; never evaluate a person's traits from appearance or assert biography, future, health or ability.",
+      "source_gate_passed": false
     }
   ],
   "stats": {
@@ -2073,6 +2226,17 @@
     "theme_ids_and_relationship_targets_valid": true,
     "independent_review": false,
     "runtime_test": false,
-    "report_gate_passed": false
+    "report_gate_passed": false,
+    "original_scan_verified": false,
+    "source_gate_passed": false
+  },
+  "provenance_audit": {
+    "date": "2026-12-11",
+    "status": "source_verification_unsubstantiated",
+    "basis": "Prior completion and visual reread claims lack retrievable original-page evidence in the available audit. This revision did not inspect original scans. Candidate text and locators are preserved, not confirmed or rejected.",
+    "verified_page_count": null,
+    "verified_excerpt_count": null,
+    "source_gate_passed": false,
+    "legacy_fields": "Previously recorded page inventories, reviews and counts are historical bookkeeping, not verified evidence. All selected records require actual original-page confirmation before a verified historical claim."
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema": "maiyi-literary-theme-research-v1",
   "date": "2026-12-10",
-  "stage": "phase2_editorial_grouping_complete_for_phase3",
+  "stage": "provisional_editorial_grouping_of_unverified_candidate_text",
   "input": {
     "ledger_path": "research/MAIYI_TEMPERAMENT_EXCERPTS_V1.json",
     "ledger_commit": "035a69be349c53dc33caa4827867bd008c69b33f",
@@ -35,7 +35,8 @@
       "MY1925-T-189"
     ],
     "source_edition": "项目登记1925年文明书局秦慎安校勘本",
-    "excluded": "all other records and isolated readings; no new source verification in this batch"
+    "excluded": "all other records and isolated readings; no new source verification in this batch",
+    "source_verification": "unsubstantiated"
   },
   "method": "Use literal semantic clauses from selected evidence; group by the object of discussion (inner state, capacity, encounter, action, principle, speech, expression); keep parallel clauses distinct; retain imagery, context and limits; commentary sharing a passage does not count as independent corroboration. Names are modern editorial labels, not a classification claimed by the historical book.",
   "themes": [
@@ -58,7 +59,8 @@
           "section": "論神",
           "printed_page": 26,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-088",
@@ -71,7 +73,8 @@
           "section": "論神有餘（續）",
           "printed_page": 29,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-088",
@@ -84,7 +87,8 @@
           "section": "論神有餘（續）",
           "printed_page": 29,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-090",
@@ -97,7 +101,8 @@
           "section": "論氣",
           "printed_page": 32,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-138",
@@ -110,7 +115,8 @@
           "section": "達磨祖師相訣秘傳·總訣第五（續）",
           "printed_page": 44,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-089",
@@ -123,7 +129,8 @@
           "section": "論聲（續）",
           "printed_page": 31,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-084",
@@ -136,7 +143,8 @@
           "section": "五形象說（土，續）",
           "printed_page": 26,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-118",
@@ -149,7 +157,8 @@
           "section": "達磨祖師相訣秘傳·第一法相主神",
           "printed_page": 26,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-175",
@@ -163,11 +172,13 @@
           "section": "卷五正文及注文（未见另题）",
           "printed_page": 5,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         }
       ],
       "context_count": 7,
-      "evidence_record_count": 8
+      "evidence_record_count": 8,
+      "source_gate_passed": false
     },
     {
       "id": "T02",
@@ -188,7 +199,8 @@
           "section": "論神（續）",
           "printed_page": 28,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-090",
@@ -201,7 +213,8 @@
           "section": "論氣",
           "printed_page": 32,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-092",
@@ -214,7 +227,8 @@
           "section": "論氣（續）",
           "printed_page": 33,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-095",
@@ -227,7 +241,8 @@
           "section": "論氣（詩）",
           "printed_page": 34,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-096",
@@ -240,7 +255,8 @@
           "section": "觀人八法·二曰厚",
           "printed_page": 9,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=11",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-175",
@@ -254,11 +270,13 @@
           "section": "卷五正文及注文（未见另题）",
           "printed_page": 5,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         }
       ],
       "context_count": 5,
-      "evidence_record_count": 6
+      "evidence_record_count": 6,
+      "source_gate_passed": false
     },
     {
       "id": "T03",
@@ -279,7 +297,8 @@
           "section": "論聲（續）",
           "printed_page": 31,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-092",
@@ -292,7 +311,8 @@
           "section": "論氣（續）",
           "printed_page": 33,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-093",
@@ -305,7 +325,8 @@
           "section": "論氣（續）",
           "printed_page": 33,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-121",
@@ -318,7 +339,8 @@
           "section": "達磨祖師相訣秘傳·第一法相主神",
           "printed_page": 26,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-172",
@@ -332,7 +354,8 @@
           "section": "卷五正文及注文（未见另题）",
           "printed_page": 2,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-173",
@@ -346,11 +369,13 @@
           "section": "卷五正文及注文（未见另题）",
           "printed_page": 2,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         }
       ],
       "context_count": 4,
-      "evidence_record_count": 6
+      "evidence_record_count": 6,
+      "source_gate_passed": false
     },
     {
       "id": "T04",
@@ -371,7 +396,8 @@
           "section": "論神有餘（續）",
           "printed_page": 29,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-092",
@@ -384,7 +410,8 @@
           "section": "論氣（續）",
           "printed_page": 33,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-123",
@@ -397,7 +424,8 @@
           "section": "達磨祖師相訣秘傳·第一法相主神",
           "printed_page": 26,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-122",
@@ -410,7 +438,8 @@
           "section": "達磨祖師相訣秘傳·第一法相主神",
           "printed_page": 26,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-121",
@@ -423,11 +452,13 @@
           "section": "達磨祖師相訣秘傳·第一法相主神",
           "printed_page": 26,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         }
       ],
       "context_count": 3,
-      "evidence_record_count": 5
+      "evidence_record_count": 5,
+      "source_gate_passed": false
     },
     {
       "id": "T05",
@@ -448,7 +479,8 @@
           "section": "五形象說（土，續）",
           "printed_page": 26,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-088",
@@ -461,7 +493,8 @@
           "section": "論神有餘（續）",
           "printed_page": 29,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-092",
@@ -474,7 +507,8 @@
           "section": "論氣（續）",
           "printed_page": 33,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-189",
@@ -488,11 +522,13 @@
           "section": "達磨祖師相訣秘傳·總訣第五（續）",
           "printed_page": 43,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=143",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         }
       ],
       "context_count": 4,
-      "evidence_record_count": 4
+      "evidence_record_count": 4,
+      "source_gate_passed": false
     },
     {
       "id": "T06",
@@ -513,7 +549,8 @@
           "section": "相口",
           "printed_page": 37,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-088",
@@ -526,7 +563,8 @@
           "section": "論神有餘（續）",
           "printed_page": 29,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-171",
@@ -540,11 +578,13 @@
           "section": "卷五正文及注文（未见另题）",
           "printed_page": 1,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         }
       ],
       "context_count": 3,
-      "evidence_record_count": 3
+      "evidence_record_count": 3,
+      "source_gate_passed": false
     },
     {
       "id": "T07",
@@ -565,7 +605,8 @@
           "section": "達磨祖師相訣秘傳·第一法相主神",
           "printed_page": 26,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         },
         {
           "record_id": "MY1925-T-119",
@@ -578,11 +619,13 @@
           "section": "達磨祖師相訣秘傳·第一法相主神",
           "printed_page": 26,
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-          "source_review": "same_editor_scan_reread_2026-12-10_not_independent"
+          "source_review": "unverified_in_current_audit",
+          "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent"
         }
       ],
       "context_count": 1,
-      "evidence_record_count": 2
+      "evidence_record_count": 2,
+      "source_gate_passed": false
     }
   ],
   "cross_cutting": [
@@ -915,7 +958,17 @@
     "photo_mapping": false,
     "behavior_expansion": false,
     "runtime_implementation": false,
-    "note": "Internal study of fictional literary motifs only. No person is assessed from appearance; no personal traits, history or future inferred. No behavioral fields, advantages/weaknesses, scoring or report content constructed here."
+    "note": "Internal study of fictional literary motifs only. No person is assessed from appearance; no personal traits, history or future inferred. No behavioral fields, advantages/weaknesses, scoring or report content constructed here.",
+    "source_gate_passed": false
   },
-  "next": "Phase 3: per theme inspect source passages and search the existing historical ledger for specific missing fields before any explicitly labeled modern literary supplementation; do not revive unverified or historical disparaging passages as personal judgments."
+  "next": "Original scan confirmation before verified literary content; existing groupings are provisional.",
+  "provenance_audit": {
+    "date": "2026-12-11",
+    "status": "source_verification_unsubstantiated",
+    "basis": "Prior completion and visual reread claims lack retrievable original-page evidence in the available audit. This revision did not inspect original scans. Candidate text and locators are preserved, not confirmed or rejected.",
+    "verified_page_count": null,
+    "verified_excerpt_count": null,
+    "source_gate_passed": false,
+    "legacy_fields": "Previously recorded page inventories, reviews and counts are historical bookkeeping, not verified evidence. All selected records require actual original-page confirmation before a verified historical claim."
+  }
 }
