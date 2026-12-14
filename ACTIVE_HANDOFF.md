@@ -1,13 +1,11 @@
 # Faceface 当前交接
-2026-12-14 / REPORT_QUALITY。产品及验收标准：product/REPORT_CONTRACT.md；本页是唯一当前任务入口。
+2026-12-14 / REPORT_QUALITY。产品及验收标准：product/REPORT_CONTRACT.md；本页为唯一当前任务入口。
 ## 已验证成果及证据
-- README 历史 M16.13 与旧 Current top priority 已明确标为历史，保留全部旧内容。AGENTS 明确唯一入口。
-- 本轮 GitHub main 递归树未发现 PDF 或 44091 原件（truncated=false）；仓库 release 列表为空；Actions 69 个现存产物列表无原始 PDF 产物，历史 run 44678730350 的 artifact 列表为空。历史 research/M16_25_REAL_ORIGINAL_DURABLE_PRIVATE_WORKSPACE_EVIDENCE.json 明确原件在临时 runner，关闭后不保留；.github/workflows/cangjie-durable-private-batch.yml 记录原始下载 URL 和预期 SHA-256 466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649。该值只是历史登记值，本轮未重新计算。
-- 本轮 /mnt/data 及 /home/oai/share 文件检查未发现原件。项目/Library 文件搜索发现 luckclub 的23页电子版而非所需原始扫描；不可替代。用户持久本地工作区连接尝试返回 NOT_FOUND：Tunnel-client has not been seen for 300 seconds；本轮无法检查其实际目录。
-- 原始馆藏登记路径：https://commons.wikimedia.org/wiki/File:NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf 。PDF 直接下载 https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf：容器下载失败，curl 明确返回 exit 6 Could not resolve host: upload.wikimedia.org。web 调用未取得可复查文件字节或原图返回证据，不计作打开原页成功。
+用户上传第一册原始PDF，实际计算 SHA-256 466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649，与历史固定 NLC44091 校验完全一致；3920791字节、153页。封面见《麻衣相法》上册、上海文明书局印行；1925年版本由既有馆藏登记及原件固定哈希确认，未另行找到带年份的版权页。实际打开 PDF 第47页（零基46，印刷33，卷一论气续），从留存包重新提取后亦成功渲染该页。附件预览显示150页不是文件实际页数。
+已稳定留存于用户个人文件库 /Faceface-NLC44091-466adfaba96b-exact.zip（library_file_id libfile_9a4bd404c5c48191ae929f6aab0e6e02；backing file_id file_0000000038d4820bb6416ac4e94e985a）。ZIP回读 SHA-256 325360232b8cde6367e51acb1541d63347d5cdd74009e3031d95e22a118d89f2；解压 NLC44091-volume1.pdf 再算原件校验值、字节数及页数全部一致。原件不依赖馆藏实时访问或临时运行器。首次直接PDF留存/错误打包副本字节变化已查明并标记非原件，不得使用。复查及恢复方式见 research/MAIYI_VOLUME1_ORIGINAL_RETENTION_2026-12-14.json。
 ## 当前阻碍
-没有取得可留存的1925文明书局第一册原始 PDF 字节，不能完成版本、153页、SHA-256 或实际原图核验。历史校验值与页数不是本轮验收证据。未改V3、相机、白雾、布局、代码、验收目标或门禁；未查第二册已确认页。未新增工作流或扩大检索。
+第一册原件获取阻碍已解除。古籍心性专题提取尚未完成，既有195条候选不能因原件取得而视为全部核实；独立校勘、内容结构、双语实际报告验收和发布门禁仍未完成。未修改V3、相机、白雾、布局、运行代码、门禁或审批；不重复第二册已确认页。
 ## 唯一下一项交付
-取得并稳定留存第一册原始 PDF（用户上传原件或恢复持久工作区连接并提供原件路径）；核对版本、页数、实算 SHA-256，实际打开至少一张相关原图，记录可复查保存位置与证据。之后仍按契约顺序专项提取→归并→卡片→双语动态报告→实际报告验收。
+从上述已校验原件完成第一册与心性、性情、品行、处世直接相关的专题提取，按原页保留原文、必要上下文及页码，复用可靠既有材料但不将旧未证实阅图声明当证据；将原文与现代文学引申分开，记录真实检索范围与剩余缺口。仅围绕报告所需内容，非全书校勘工程。
 ## 停止条件
-上述已查路径无原件时停止，不循环重试、不补写计划冒充交付。收到原件或恢复可读持久工作区后才恢复本项。当前源门禁及用户验收未通过。
+本项交付为可复查的原书心性专题提取成果及明确缺口；无法读取留存原件或原文不能判读时，明确阻碍，不补写、不虚报，不循环重做已确认材料。完成后按契约归并底色、卡片、双语动态报告、实际生成样例验收的顺序推进，不提前上线。

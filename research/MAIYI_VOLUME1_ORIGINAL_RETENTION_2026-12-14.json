@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-14",
+  "source_id": "nlc-44091",
+  "edition": {
+    "catalogue": "1925年文明书局版（既有馆藏登记及仓库版本基准）",
+    "actual_cover": "麻衣相法 上冊 上海文明書局印行",
+    "edition_verification": "Exact original byte hash matches the historically pinned NLC44091 scan in .github/workflows/cangjie-durable-private-batch.yml; cover and publisher visually inspected; date and collation attribution derive from existing catalogue metadata, not a separately read dated colophon."
+  },
+  "original": {
+    "uploaded_name": "NLC416-12jh002690-44091_麻衣相法_第1卷.pdf",
+    "uploaded_file_id": "file_000000007a188211b385dd1c6d00a5df",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf",
+    "bytes": 3920791,
+    "pdf_pages": 153,
+    "sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649",
+    "expected_sha256_match": true,
+    "observed_preview_limit": 150
+  },
+  "retained_archive": {
+    "library_path": "/Faceface-NLC44091-466adfaba96b-exact.zip",
+    "library_file_id": "libfile_9a4bd404c5c48191ae929f6aab0e6e02",
+    "file_id": "file_0000000038d4820bb6416ac4e94e985a",
+    "bytes": 3823437,
+    "sha256": "325360232b8cde6367e51acb1541d63347d5cdd74009e3031d95e22a118d89f2",
+    "member": "NLC44091-volume1.pdf",
+    "storage": "user personal persistent Library; not public GitHub binary",
+    "roundtrip_verified": true,
+    "roundtrip_result": "ZIP byte count and SHA-256 match; CRC clean; extracted member 3920791 bytes, original SHA-256 identical and fitz page count 153; page index 46 rendered successfully from restored archive",
+    "recovery": "Locate exact library filename or library_file_id, materialize backing file with raw_file, extract member, verify SHA-256 before use. Do not re-export original as PDF before archival."
+  },
+  "actual_visual_check": {
+    "pdf_page": 47,
+    "pdf_index": 46,
+    "printed_page": 33,
+    "section": "卷一《論氣》續",
+    "evidence_file_id": "file_000000002da882068971f3c34921928e",
+    "restored_render_file_id": "file_00000000a174820ba3ec131f69644656",
+    "observed": "Original page rendered and opened visually: 君子則善養其材善御其德；其氣寬可以容物和可以接物剛可以制物清可以表物正可以理物. This is a targeted readability check, not full-page transcription or whole-book source review.",
+    "other_actual_visual_observations": "Cover identifies 上海文明書局印行; PDF page 150 ends 卷三; page 151 is 上海文明書局 advertisement, page 153 shows emblem. Actual parser counts 153 pages; 150-page preview is truncated display."
+  },
+  "repacked_copies": {
+    "sha256": "8c2a53e4fbdb08e748344fc88d6c702868f4c9dd893cd0a17c408683f1d95d72",
+    "bytes": 3954877,
+    "pages": 153,
+    "reason": "PDF export/copy processing changed bytes; an initial ZIP was constructed from that repacked copy rather than original. Both rejected as pinned original and renamed in Library to Faceface-NLC44091-repacked-NOT-original.pdf and .zip. The accepted archive was built directly from the original uploaded bytes."
+  },
+  "scope": "Only original acquisition/retention completed. Earlier source-review assertions not retroactively validated. No second-volume reread, new excerpt extraction, V3/runtime/camera/fog/layout/gate changes, independent review or product acceptance."
+}
