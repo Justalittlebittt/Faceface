@@ -36,7 +36,7 @@
     ],
     "source_edition": "项目登记1925年文明书局秦慎安校勘本",
     "excluded": "all other records and isolated readings; no new source verification in this batch",
-    "source_verification": "partial_actual_page_short_span_only"
+    "source_verification": "actual_bounded_core_short_span_matches_only"
   },
   "method": "Use literal semantic clauses from selected evidence; group by the object of discussion (inner state, capacity, encounter, action, principle, speech, expression); keep parallel clauses distinct; retain imagery, context and limits; commentary sharing a passage does not count as independent corroboration. Names are modern editorial labels, not a classification claimed by the historical book.",
   "themes": [
@@ -62,7 +62,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-088",
@@ -78,7 +78,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-088",
@@ -94,7 +94,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-090",
@@ -110,7 +110,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-138",
@@ -126,7 +126,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-089",
@@ -142,7 +142,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-084",
@@ -158,7 +158,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-118",
@@ -174,7 +174,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-175",
@@ -191,23 +191,23 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         }
       ],
       "context_count": 7,
       "evidence_record_count": 8,
       "source_gate_passed": false,
       "source_contrast_review": {
-        "review_path": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json",
-        "direct": [
-          "MY1925-T-118",
+        "review_path": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
+        "record_ids": [
+          "MY1925-T-085",
           "MY1925-T-088",
+          "MY1925-T-090",
+          "MY1925-T-118",
+          "MY1925-T-138",
           "MY1925-T-094"
         ],
-        "context_only": [
-          "MY1925-T-185"
-        ],
-        "status": "provisional_previous_editorial_review_not_currently_verified"
+        "status": "provisional"
       }
     },
     {
@@ -232,7 +232,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-090",
@@ -248,7 +248,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-092",
@@ -264,7 +264,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-095",
@@ -280,7 +280,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-096",
@@ -296,7 +296,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-175",
@@ -313,22 +313,23 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         }
       ],
       "context_count": 5,
       "evidence_record_count": 6,
       "source_gate_passed": false,
       "source_contrast_review": {
-        "review_path": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json",
-        "direct": [
+        "review_path": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
+        "record_ids": [
           "MY1925-T-086",
           "MY1925-T-090",
+          "MY1925-T-092",
           "MY1925-T-190",
+          "MY1925-T-095",
           "MY1925-T-194"
         ],
-        "context_only": [],
-        "status": "provisional_previous_editorial_review_not_currently_verified"
+        "status": "provisional"
       }
     },
     {
@@ -353,7 +354,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-092",
@@ -369,7 +370,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-093",
@@ -385,7 +386,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-121",
@@ -401,7 +402,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-172",
@@ -418,7 +419,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-173",
@@ -435,24 +436,22 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         }
       ],
       "context_count": 4,
       "evidence_record_count": 6,
       "source_gate_passed": false,
       "source_contrast_review": {
-        "review_path": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json",
-        "direct": [
+        "review_path": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
+        "record_ids": [
+          "MY1925-T-089",
+          "MY1925-T-092",
           "MY1925-T-093",
           "MY1925-T-121",
           "MY1925-T-190"
         ],
-        "context_only": [
-          "MY1925-T-101",
-          "MY1925-T-193"
-        ],
-        "status": "provisional_previous_editorial_review_not_currently_verified"
+        "status": "provisional"
       }
     },
     {
@@ -477,7 +476,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-092",
@@ -493,7 +492,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-123",
@@ -509,7 +508,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-122",
@@ -525,7 +524,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-121",
@@ -541,26 +540,22 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         }
       ],
       "context_count": 3,
       "evidence_record_count": 5,
       "source_gate_passed": false,
       "source_contrast_review": {
-        "review_path": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json",
-        "direct": [
+        "review_path": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
+        "record_ids": [
           "MY1925-T-087",
+          "MY1925-T-092",
           "MY1925-T-122",
           "MY1925-T-123",
           "MY1925-T-190"
         ],
-        "context_only": [
-          "MY1925-T-100",
-          "MY1925-T-174",
-          "MY1925-T-193"
-        ],
-        "status": "provisional_previous_editorial_review_not_currently_verified"
+        "status": "provisional"
       }
     },
     {
@@ -585,7 +580,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-088",
@@ -601,7 +596,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-092",
@@ -617,7 +612,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-189",
@@ -634,28 +629,22 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         }
       ],
       "context_count": 4,
       "evidence_record_count": 4,
       "source_gate_passed": false,
       "source_contrast_review": {
-        "review_path": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json",
-        "direct": [
+        "review_path": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
+        "record_ids": [
           "MY1925-T-084",
           "MY1925-T-088",
           "MY1925-T-092",
           "MY1925-T-189",
           "MY1925-T-190"
         ],
-        "context_only": [
-          "MY1925-T-126",
-          "MY1925-T-178",
-          "MY1925-T-179",
-          "MY1925-T-185"
-        ],
-        "status": "provisional_previous_editorial_review_not_currently_verified"
+        "status": "provisional"
       }
     },
     {
@@ -680,7 +669,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-088",
@@ -696,7 +685,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-171",
@@ -713,15 +702,15 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         }
       ],
       "context_count": 3,
       "evidence_record_count": 3,
       "source_gate_passed": false,
       "source_contrast_review": {
-        "review_path": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json",
-        "direct": [
+        "review_path": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
+        "record_ids": [
           "MY1925-T-024",
           "MY1925-T-025",
           "MY1925-T-088",
@@ -729,13 +718,7 @@
           "MY1925-T-191",
           "MY1925-T-192"
         ],
-        "context_only": [
-          "MY1925-T-134",
-          "MY1925-T-187",
-          "MY1925-T-188",
-          "MY1925-T-195"
-        ],
-        "status": "provisional_previous_editorial_review_not_currently_verified"
+        "status": "provisional"
       }
     },
     {
@@ -760,7 +743,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         },
         {
           "record_id": "MY1925-T-119",
@@ -776,7 +759,7 @@
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
           "source_verification": "current_actual_page_short_span_only",
-          "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
+          "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
         }
       ],
       "context_count": 1,
@@ -1120,11 +1103,17 @@
   "next": "Original scan confirmation before verified literary content; existing groupings are provisional.",
   "provenance_audit": {
     "date": "2026-12-14",
-    "status": "partial_actual_returned_page_evidence",
-    "basis": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
-    "verified_page_count": 32,
-    "verified_excerpt_count": 58,
+    "status": "actual_bounded_core_evidence_index",
+    "basis": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
+    "verified_page_count": 16,
+    "verified_excerpt_count": 39,
     "source_gate_passed": false,
-    "legacy_fields": "Previously recorded page inventories, reviews and counts are historical bookkeeping, not verified evidence. All selected records require actual original-page confirmation before a verified historical claim."
+    "legacy_fields": "Earlier asserted coverage not counted without actual evidence; use current core evidence index for the 16 pages. Do not repeatedly reset it.",
+    "prior_declared_review": {
+      "path": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
+      "pages": 32,
+      "spans": 58,
+      "status": "not_combined_as_current_verified_evidence"
+    }
   }
 }
