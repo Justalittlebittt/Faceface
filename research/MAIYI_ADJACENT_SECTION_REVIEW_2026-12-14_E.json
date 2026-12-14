@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-14",
+  "scope": "Only newly targeted page images actually returned by web during this turn; no repeated pages from D's declared scope. First scan 153 pages. Page indices zero-based.",
+  "source_files": [
+    {
+      "file": 1,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf",
+      "observed_page_count": 153,
+      "opened_ref": "turn332796view0"
+    }
+  ],
+  "pages": [
+    {
+      "file": 1,
+      "pdf_index": 124,
+      "pdf_page": 125,
+      "printed_locator": "卷三印刷25页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=125",
+      "returned_screenshot_ref": "turn396499view0",
+      "context": "论足纹末；116号主性鄙慳确在十螺纹条件句中；达磨祖师相诀秘传从本页末起。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 127,
+      "pdf_page": 128,
+      "printed_locator": "卷三印刷28页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=128",
+      "returned_screenshot_ref": "turn396499view1",
+      "context": "第四法末与第五法择交在眼等传统形貌判辞；最防流丽思、似是却为非一段依传统相法展开，不拆为一般人格规律。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 132,
+      "pdf_page": 133,
+      "printed_locator": "卷三印刷33页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=133",
+      "returned_screenshot_ref": "turn396499view2",
+      "context": "总诀第三续，眉间、天仓、眉目、体形及富贵寿夭的传统断语。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 135,
+      "pdf_page": 136,
+      "printed_locator": "卷三印刷36页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=136",
+      "returned_screenshot_ref": "turn396499view3",
+      "context": "总诀第三续，五行形局、气色及传统吉凶；安定而活动不枯处在土形神气论中，非独立人格论。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 137,
+      "pdf_page": 138,
+      "printed_locator": "卷三印刷38页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=138",
+      "returned_screenshot_ref": "turn396499view4",
+      "context": "总诀第三末与第四专论女相开头；神色三疑及心形神役的语句与传统疾病、伦理解释连写。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 140,
+      "pdf_page": 141,
+      "printed_locator": "卷三印刷41页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=141",
+      "returned_screenshot_ref": "turn396499view5",
+      "context": "第四女相末有考德及不贪嗜欲等历史伦理内容；随后总诀第五骨、肉、行相。性别伦理和古代命运断语不用于个人评价。",
+      "disposition": "context_sensitive_archive",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 141,
+      "pdf_page": 142,
+      "printed_locator": "卷三印刷42页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=142",
+      "returned_screenshot_ref": "turn396499view6",
+      "context": "总诀第五续，相坐、举止、喜怒、言语等与传统吉凶断语连写，言语欲言而不足、无头尾语义不宜当作慎言过度的直接论证；未逐字校勘整段。",
+      "disposition": "context_sensitive_archive",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 144,
+      "pdf_page": 145,
+      "printed_locator": "卷三印刷45页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=145",
+      "returned_screenshot_ref": "turn932157view0",
+      "context": "总诀第五后段，五行气色、疾病及灾福历史断语。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 145,
+      "pdf_page": 146,
+      "printed_locator": "卷三印刷46页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=146",
+      "returned_screenshot_ref": "turn932157view1",
+      "context": "十二宫尅应诀命宫、财帛、兄弟，传统吉凶歌诀。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 146,
+      "pdf_page": 147,
+      "printed_locator": "卷三印刷47页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=147",
+      "returned_screenshot_ref": "turn932157view2",
+      "context": "十二宫尅应诀兄弟、父母、男女、奴仆，传统家族命运歌诀。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 147,
+      "pdf_page": 148,
+      "printed_locator": "卷三印刷48页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=148",
+      "returned_screenshot_ref": "turn932157view3",
+      "context": "十二宫尅应诀奴仆、妻妾、疾厄、迁移，传统吉凶歌诀。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 148,
+      "pdf_page": 149,
+      "printed_locator": "卷三印刷49页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=149",
+      "returned_screenshot_ref": "turn932157view4",
+      "context": "十二宫尅应诀迁移、官禄、福德、相貌，传统官禄财寿歌诀。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 149,
+      "pdf_page": 150,
+      "printed_locator": "卷三印刷50页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=150",
+      "returned_screenshot_ref": "turn932157view5",
+      "context": "十二宫尅应诀末及结偈，作者相法学习方法论，卷三终。",
+      "disposition": "historical_methodology",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 8,
+      "pdf_page": 9,
+      "printed_locator": "卷首图印刷7页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=9",
+      "returned_screenshot_ref": "turn957029view0",
+      "context": "论痕纹图，非心性专论。",
+      "disposition": "diagram_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 9,
+      "pdf_page": 10,
+      "printed_locator": "卷首图印刷8页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=10",
+      "returned_screenshot_ref": "turn957029view1",
+      "context": "玉枕及女人面痣图；不提取独立心性论述。",
+      "disposition": "diagram_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 11,
+      "pdf_page": 12,
+      "printed_locator": "卷首图印刷10页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=12",
+      "returned_screenshot_ref": "turn957029view2",
+      "context": "观人八法之清、古，清而不厚等词处于形神取象语境，非独立现代人格论。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 12,
+      "pdf_page": 13,
+      "printed_locator": "卷首图印刷11页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=13",
+      "returned_screenshot_ref": "turn957029view3",
+      "context": "观人八法之孤、薄，以体貌举止及古代贫寿断语为主。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 13,
+      "pdf_page": 14,
+      "printed_locator": "卷首图印刷12页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=14",
+      "returned_screenshot_ref": "turn957029view4",
+      "context": "观人八法之恶、俗，历史形貌贬抑分类，不作为个人评价。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 35,
+      "pdf_page": 36,
+      "printed_locator": "卷一印刷22页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=36",
+      "returned_screenshot_ref": "turn695136view0",
+      "context": "三停、四学堂、八学堂的传统相法，忠信、孝敬、聪明及多狂妄等与形貌条件相连。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 36,
+      "pdf_page": 37,
+      "printed_locator": "卷一印刷23页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=37",
+      "returned_screenshot_ref": "turn695136view1",
+      "context": "八学堂末、人面总论及五行形歌，主要部位形态说明。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 37,
+      "pdf_page": 38,
+      "printed_locator": "卷一印刷24页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=38",
+      "returned_screenshot_ref": "turn695136view2",
+      "context": "五行色与五形象说开端，刚毅、机果、严谨、轻燥等依传统五行形局而说。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    },
+    {
+      "file": 1,
+      "pdf_index": 38,
+      "pdf_page": 39,
+      "printed_locator": "卷一印刷25页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=39",
+      "returned_screenshot_ref": "turn695136view3",
+      "context": "五形象说金木水火土，火形性燥急附形貌条件，不独立升级为性格命题。",
+      "disposition": "historical_condition_only",
+      "status": "actual_web_screenshot_returned_and_examined_current_turn"
+    }
+  ],
+  "records": [
+    {
+      "id": "MY1925-T-116",
+      "excerpt": "主性鄙慳",
+      "condition": "十螺紋",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=125",
+      "returned_screenshot_ref": "turn396499view0",
+      "disposition": "historical conditional statement only; not eligible for literary personality mapping",
+      "status": "visible_short_span_match"
+    }
+  ],
+  "findings": [
+    "All 13 adjacent volume-three pages in the last handoff were examined; the late pages are dominated by complexion and twelve-palace divination, not independent temperament essays.",
+    "The five-shape text and eight observation diagrams include appearance-conditioned moral descriptors; retained at section level, not promoted to runtime themes.",
+    "No new independent literary temperament category justified in this targeted batch. Specific passages in pp.140–141 are context-sensitive and do not establish the modern consequences claimed in drafts."
+  ],
+  "counts": {
+    "actual_pages_this_turn": 22,
+    "new_pages_relative_to_D_declared_scope": 22,
+    "volume3_adjacent_pages": 13,
+    "other_pages": 9,
+    "matched_existing_short_spans": 1,
+    "new_excerpts": 0,
+    "new_themes": 0
+  },
+  "prior_record_status": "The D audit's prior declared 32 page/58 short-span review is preserved as historical record; its actual tool-returned images are not available in the current visible evidence, so it is not combined as verified coverage. No retroactive confirmation and no repeated reading of that declared scope in this turn.",
+  "limits": "No exhaustive transcription, no independent review; other index entries on these pages were not individually matched in this batch. No inference of personality/fate from appearance. Screenshot result refs and stable page links retained; image copies not downloaded.",
+  "source_gate_passed": false,
+  "full_book_extraction_complete": false,
+  "independent_review": false
+}

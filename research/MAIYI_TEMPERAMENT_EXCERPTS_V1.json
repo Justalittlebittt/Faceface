@@ -31,7 +31,8 @@
     "2026-12-14：两册PDF均实际打开，18页截图已实见；26核心候选+8其他旧短句及3条新短句核对，旧12-11原页声明由本轮实际证据取代。非全书校勘。",
     "2026-12-14 B：本轮两册实际返回26张可见截图，确认短句49条，新增3条；逐页定位及返回引用见research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json。先前无返回证据的阅图声明不计入独立核验。",
     "2026-12-14 C：本轮真实返回28页图；其中23页为卷四/五的新目标、5页为高价值证据纠偏，原有36条卷四/五短句和17条核心短句定位。先前阅图声明无法从现有工具证据核实，不累计；未新增底色或摘录。",
-    "2026-12-14 D：本轮真实返回32页图；卷一39–47连续范围已读，重点卷三/五；已登记58条短句实见定位，核心26/26。原页链接和返回引用见research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json；旧不可复查阅图声明不累计，当前未完成整书。"
+    "2026-12-14 D：本轮真实返回32页图；卷一39–47连续范围已读，重点卷三/五；已登记58条短句实见定位，核心26/26。原页链接和返回引用见research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json；旧不可复查阅图声明不累计，当前未完成整书。",
+    "2026-12-14 E：实际web返回22张不同原页图，D交接中的卷三13张相邻页全部查阅；另卷首5页、卷一4页。116号短句定位；其余按章节范围处置，无新增摘录或文学主题。D旧登记保留但不合并为本轮已核验计数。"
   ],
   "records": [
     {
@@ -2250,11 +2251,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=125",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "current_actual_page_short_span_match_not_independent",
       "source_gate_passed": false,
-      "legacy_unverified_source_review": "unverified_in_current_audit"
+      "legacy_unverified_source_review": "unverified_in_current_audit",
+      "targeted_review": "research/MAIYI_ADJACENT_SECTION_REVIEW_2026-12-14_E.json"
     },
     {
       "id": "MY1925-T-117",
@@ -3979,8 +3981,8 @@
     "second_scan_pages_read": null,
     "remaining_in_second_pdf": null,
     "excluded_unresolved_candidates": 3,
-    "verified_pages": 32,
-    "verified_excerpts": 58
+    "verified_pages": 22,
+    "verified_excerpts": 1
   },
   "phase1_complete": false,
   "pending_transcription_candidates": [],
@@ -5273,12 +5275,18 @@
   },
   "provenance_audit": {
     "date": "2026-12-14",
-    "status": "partial_actual_returned_page_evidence",
-    "basis": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
-    "verified_page_count": 32,
-    "verified_excerpt_count": 58,
+    "status": "current_batch_actual_page_review_previous_claims_separate",
+    "basis": "research/MAIYI_ADJACENT_SECTION_REVIEW_2026-12-14_E.json",
+    "verified_page_count": 22,
+    "verified_excerpt_count": 1,
     "source_gate_passed": false,
-    "legacy_fields": "Previously recorded page inventories, reviews and counts are historical bookkeeping, not verified evidence. All selected records require actual original-page confirmation before a verified historical claim."
+    "legacy_fields": "Previously recorded page inventories, reviews and counts are historical bookkeeping, not verified evidence. All selected records require actual original-page confirmation before a verified historical claim.",
+    "prior_declared_review": {
+      "path": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
+      "pages": 32,
+      "spans": 58,
+      "status": "not_combined_as_current_verified_evidence"
+    }
   },
   "legacy_unverified_completion_scope": {
     "date": "2026-12-10",
@@ -5488,11 +5496,10 @@
   ],
   "legacy_unverified_unreviewed_pages_zero_based": [],
   "current_targeted_review": {
-    "path": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
+    "path": "research/MAIYI_ADJACENT_SECTION_REVIEW_2026-12-14_E.json",
     "date": "2026-12-14",
-    "reviewed_pages": 32,
-    "matched_short_spans": 58,
-    "core_candidate_matches": 26,
+    "reviewed_pages": 22,
+    "matched_short_spans": 1,
     "independent_review": false,
     "phase1_complete": false
   }
