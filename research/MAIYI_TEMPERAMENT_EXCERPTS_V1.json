@@ -34,7 +34,8 @@
     "2026-12-14 D：本轮真实返回32页图；卷一39–47连续范围已读，重点卷三/五；已登记58条短句实见定位，核心26/26。原页链接和返回引用见research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json；旧不可复查阅图声明不累计，当前未完成整书。",
     "2026-12-14 E：实际web返回22张不同原页图，D交接中的卷三13张相邻页全部查阅；另卷首5页、卷一4页。116号短句定位；其余按章节范围处置，无新增摘录或文学主题。D旧登记保留但不合并为本轮已核验计数。",
     "2026-12-14：本轮真正取得两册PDF及16张实际返回截图，核对26条核心候选与13条同页既有短句。固定证据索引 research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json；旧未证实阅图声明不累计，已完成本次目标核验不因后续缺少会话图片而清零。",
-    "2026-12-14：真实工具返回下册15页，原页核对6条、纠正191号無益为無趣；第一册直连与馆藏原文件点击失败。先前原页核验声称未由可用实际工具返回证实，不累计；本次记录固定保留。"
+    "2026-12-14：真实工具返回下册15页，原页核对6条、纠正191号無益为無趣；第一册直连与馆藏原文件点击失败。先前原页核验声称未由可用实际工具返回证实，不累计；本次记录固定保留。",
+    "2026-12-14：从已保存精确原件本地读取16页，形成28个按章节保留上下文的原文段，新增196–199四条，非底色归并。此次核验依据为实际本地原始字节及已打开图像；不将以前的阅图声明自动升级。"
   ],
   "records": [
     {
@@ -512,11 +513,14 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-16",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S17",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-025",
@@ -533,11 +537,14 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-16",
       "literary_reference_disposition": "archive_only",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S17",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-026",
@@ -1715,11 +1722,14 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-13",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S02",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-085",
@@ -1736,11 +1746,14 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-14",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S03",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-086",
@@ -1757,11 +1770,14 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-01",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S04",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-087",
@@ -1776,13 +1792,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-02",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S05",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-088",
@@ -1797,13 +1816,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-02",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S05",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-089",
@@ -1820,11 +1842,14 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-15",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S07",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-090",
@@ -1839,13 +1864,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-03",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S10",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-091",
@@ -1860,13 +1888,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-04",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S11",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-092",
@@ -1881,13 +1912,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-04",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S12",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-093",
@@ -1902,13 +1936,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-04",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S13",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-094",
@@ -1925,11 +1962,14 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-23",
       "literary_reference_disposition": "archive_only",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S15",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-095",
@@ -1946,11 +1986,14 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-23",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S16",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-096",
@@ -1967,11 +2010,14 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-24",
       "literary_reference_disposition": "historical_context_or_condition_only",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S01",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-097",
@@ -2389,13 +2435,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-05",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S18",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-118",
@@ -2410,13 +2459,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-05",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S19",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-119",
@@ -2431,13 +2483,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-05",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S20",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-120",
@@ -2452,13 +2507,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-06",
       "literary_reference_disposition": "archive_only",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S21",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-121",
@@ -2473,13 +2531,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-05",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S22",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-122",
@@ -2494,13 +2555,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-05",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S23",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-123",
@@ -2515,13 +2579,16 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "context_packet_id": "MY1925-CONTEXT-05",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S24",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-124",
@@ -2559,11 +2626,14 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-07",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S25",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-126",
@@ -2832,11 +2902,14 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-08",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S27",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-139",
@@ -2853,11 +2926,14 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-08",
       "literary_reference_disposition": "historical_context_or_condition_only",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S28",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-140",
@@ -4039,11 +4115,14 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-30",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S27",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-190",
@@ -4057,12 +4136,15 @@
       "context_note": "紧接寬可以容物、和可以接物、剛可以制物、清可以表物、正可以理物。古书继以君子小人及气色论断；仅记录正反语义，不能视为现实人格测量。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "source_gate_passed": false,
       "literary_reference_disposition": "new_internal_candidate_not_approved",
       "use": "historical source only; no personal inference",
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S12",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-191",
@@ -4120,12 +4202,15 @@
       "context_note": "原段连续讨论声的清越、柔刚、圆长；此句属于声音评价及古代相法取象，不是独立人格命题。仅作文化史，不可从声音或相貌推断性格。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "literary_reference_disposition": "historical_context_or_condition_only",
       "source_gate_passed": false,
       "use": "historical context only; no personal inference",
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S09",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-194",
@@ -4139,13 +4224,16 @@
       "context_note": "紧随器宏則能容而德乃大、識高則能曉而心乃靈；后接财与君子小人的传统伦理对比。仅记录反面思想，不能作为现实人格评判。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "literary_reference_disposition": "internal_historical_candidate_not_approved",
       "source_gate_passed": false,
       "use": "historical context only; no personal inference",
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
       "legacy_unverified_source_review": "current_visual_short_span_match_not_independent",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S04",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     },
     {
       "id": "MY1925-T-195",
@@ -4159,18 +4247,97 @@
       "context_note": "原段论神定於內、氣和於外、然后接物，后以气神不安和声失先后次序为反面；传统声音相法语境，不用音貌判定人格。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "literary_reference_disposition": "historical_context_or_condition_only",
       "source_gate_passed": false,
       "use": "historical context only; no personal inference",
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
       "legacy_unverified_source_review": "current_visual_short_span_match_not_independent",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_id": "V1-S08",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
+    },
+    {
+      "id": "MY1925-T-196",
+      "scan_file": 1,
+      "pdf_index": 44,
+      "printed_page": 31,
+      "volume": "卷一",
+      "section": "論聲續",
+      "excerpt": "苟神不安而氣不和。則其聲失先後之敘。",
+      "literal_topic": "言语次序的反面论述",
+      "context_note": "正反表达顺序在论声中明确相接；不引申为谨慎必然迟缓。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
+      "source_gate_passed": false,
+      "literary_reference_disposition": "internal_source_candidate_not_approved",
+      "source_extract_id": "V1-S08",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
+    },
+    {
+      "id": "MY1925-T-197",
+      "scan_file": 1,
+      "pdf_index": 46,
+      "printed_page": 33,
+      "volume": "卷一",
+      "section": "論氣續",
+      "excerpt": "孟子不願萬鍾之祿。能養氣者也。",
+      "literal_topic": "利益面前的修养例证",
+      "context_note": "论气末以孟子和争利时怒形于色对照；这是明确处世情境，不是现代编造，但不用于预测现实行为。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
+      "source_gate_passed": false,
+      "literary_reference_disposition": "internal_source_candidate_not_approved",
+      "source_extract_id": "V1-S14",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
+    },
+    {
+      "id": "MY1925-T-198",
+      "scan_file": 1,
+      "pdf_index": 46,
+      "printed_page": 33,
+      "volume": "卷一",
+      "section": "論氣續",
+      "excerpt": "爭可欲之利。悻悻然戾其色。而暴其氣者。亦何論哉。",
+      "literal_topic": "争利时的怒色及气暴",
+      "context_note": "论气末以孟子和争利时怒形于色对照；这是明确处世情境，不是现代编造，但不用于预测现实行为。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
+      "source_gate_passed": false,
+      "literary_reference_disposition": "internal_source_candidate_not_approved",
+      "source_extract_id": "V1-S14",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
+    },
+    {
+      "id": "MY1925-T-199",
+      "scan_file": 1,
+      "pdf_index": 141,
+      "printed_page": 42,
+      "volume": "卷三",
+      "section": "總訣第五續",
+      "excerpt": "有話欲言而言不足。有頭無尾。",
+      "literal_topic": "表达不足的历史描述",
+      "context_note": "总诀第五续；原页小字注不盡言也；前为无痰常吐、先富后贫，后有疾言及传统破产等断语。保留表达不足的文字，不因形貌、说话方式断定命运，也不把此处改作谨慎导致表达不足的因果。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=142",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
+      "source_gate_passed": false,
+      "literary_reference_disposition": "internal_source_candidate_not_approved",
+      "source_extract_id": "V1-S26",
+      "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
     }
   ],
   "counts": {
     "pages_read": null,
-    "excerpt_records": 195,
+    "excerpt_records": 199,
     "context_pending": null,
     "remaining_in_this_pdf": null,
     "pending_new_candidates": null,
@@ -5701,5 +5868,36 @@
     "matched_short_spans": 6,
     "independent_review": false,
     "phase1_complete": false
+  },
+  "local_original_source_extraction": {
+    "path": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+    "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649",
+    "actual_high_resolution_pages": [
+      10,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      84,
+      125,
+      129,
+      141,
+      142,
+      143
+    ],
+    "matched_short_spans": 34,
+    "new_excerpt_ids": [
+      "MY1925-T-196",
+      "MY1925-T-197",
+      "MY1925-T-198",
+      "MY1925-T-199"
+    ],
+    "independent_review": false,
+    "scope_complete": false
   }
 }

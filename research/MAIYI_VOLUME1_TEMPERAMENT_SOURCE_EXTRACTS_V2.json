@@ -1,0 +1,778 @@
+{
+  "schema": "faceface-volume1-source-extraction-v2",
+  "date": "2026-12-14",
+  "source": {
+    "archive_library_file_id": "libfile_9a4bd404c5c48191ae929f6aab0e6e02",
+    "archive_sha256": "325360232b8cde6367e51acb1541d63347d5cdd74009e3031d95e22a118d89f2",
+    "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649",
+    "original_bytes": 3920791,
+    "pdf_pages": 153,
+    "actual_local_archive_crc_test": "pass",
+    "original_hash_and_pages_recomputed": true,
+    "method": "PyMuPDF renders from exact original ZIP member NLC44091-volume1.pdf; selected 16 images explicitly opened in current turn. Full images reproducible from original by page locator; no dependency on web screenshot refs."
+  },
+  "pages": [
+    {
+      "pdf_page": 11,
+      "pdf_index": 10,
+      "printed_page": 9,
+      "section": "卷首·觀人八法",
+      "render_file_id": "file_0000000045fc81fab8381a369168848c",
+      "context": "厚相图说；身体形貌、福禄与容量比喻并存。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 40,
+      "pdf_index": 39,
+      "printed_page": 26,
+      "section": "卷一·五形象說末／論形／論神",
+      "render_file_id": "file_00000000dcd882a7b74f66e389b7638d",
+      "context": "土形诗后为形神论；保存原有物象及修养语境。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 41,
+      "pdf_index": 40,
+      "printed_page": 27,
+      "section": "卷一·論神續",
+      "render_file_id": "file_00000000f334821196be0c438db6b353",
+      "context": "梦境、形神清浊及古代贵贱寿命论；不据此断言个人事实。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 42,
+      "pdf_index": 41,
+      "printed_page": 28,
+      "section": "卷一·論神續／論形有餘／論神有餘",
+      "render_file_id": "file_000000004be882119ee4cebf2b804855",
+      "context": "内藏、器识的对照；后转传统形体条件。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 43,
+      "pdf_index": 42,
+      "printed_page": 29,
+      "section": "卷一·論神有餘續／論形不足",
+      "render_file_id": "file_000000002030820b827b7caed906a715",
+      "context": "临事、言语、喜怒荣辱与心定；后接贵贱祸福。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 44,
+      "pdf_index": 43,
+      "printed_page": 30,
+      "section": "卷一·論神不足／論聲",
+      "render_file_id": "file_0000000012c082129719183a9057b221",
+      "context": "神不足的古代症状解释及声音论；不作医疗或心理判断。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 45,
+      "pdf_index": 44,
+      "printed_page": 31,
+      "section": "卷一·論聲續",
+      "render_file_id": "file_00000000e7fc820b8fa53164b5db0d43",
+      "context": "声相论中明确描述接物、言语先后以及辞色。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 46,
+      "pdf_index": 45,
+      "printed_page": 32,
+      "section": "卷一·論聲末／論氣",
+      "render_file_id": "file_0000000030348211af637c5394bf0237",
+      "context": "右半为声相，左半为神气、得失喜怒与容度。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 47,
+      "pdf_index": 46,
+      "printed_page": 33,
+      "section": "卷一·論氣續",
+      "render_file_id": "file_000000000ee881f89119ff82116b0b27",
+      "context": "修养、宽和刚清正及其反面、孟子与争利例；夹杂古代气色福寿论。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 48,
+      "pdf_index": 47,
+      "printed_page": 34,
+      "section": "卷一·論氣詩",
+      "render_file_id": "file_000000003cf0820b8dcaf3124112f4be",
+      "context": "急躁、宽舒及虚受的诗句，包含传统祸福叙述。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 85,
+      "pdf_index": 84,
+      "printed_page": 37,
+      "section": "卷二·相口",
+      "render_file_id": "file_000000003a50820bbf2ad50b16bfc5d6",
+      "context": "口德与口贼的对举；其余口形条件不可作为性格判断。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 126,
+      "pdf_index": 125,
+      "printed_page": 26,
+      "section": "卷三·第一法相主神",
+      "render_file_id": "file_00000000c0fc82129f179c14b24c21ff",
+      "context": "七项相神边界，逐列完整；后为相眼。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 130,
+      "pdf_index": 129,
+      "printed_page": 30,
+      "section": "卷三·總訣第一續",
+      "render_file_id": "file_000000007568820b9f4b820516bbc097",
+      "context": "心好与佛教心相语境；后文眼形、五行及福禄条件。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 142,
+      "pdf_index": 141,
+      "printed_page": 42,
+      "section": "卷三·總訣第五續",
+      "render_file_id": "file_00000000a1e8821292fd3123f78df667",
+      "context": "有话欲言而言不足、有头无尾以及情绪和举止断语；原文为传统相法。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 143,
+      "pdf_index": 142,
+      "printed_page": 43,
+      "section": "卷三·總訣第五續",
+      "render_file_id": "file_000000001d64820b911ef8c43bf2e424",
+      "context": "自然、所养、所袭之气；集义句跨下页。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    },
+    {
+      "pdf_page": 144,
+      "pdf_index": 143,
+      "printed_page": 44,
+      "section": "卷三·總訣第五續",
+      "render_file_id": "file_00000000a8188212b5f6c0a1f72f81ed",
+      "context": "集义句续、自安及喜怒哀惧；古代气色疾病等断语不采。",
+      "inspection": "actual_local_high_resolution_image_opened"
+    }
+  ],
+  "passages": [
+    {
+      "id": "V1-S01",
+      "quote": "其量如滄海。其器如萬斛之舟。引之不來。而搖之不動也。",
+      "legacy_record_ids": [
+        "MY1925-T-096"
+      ],
+      "locations": [
+        {
+          "pdf_page": 11,
+          "pdf_index": 10,
+          "printed_page": 9,
+          "section": "卷首·觀人八法",
+          "render_file_id": "file_0000000045fc81fab8381a369168848c"
+        }
+      ],
+      "context": "承二曰厚的体貌敦重与福禄断语；此处保存书中容量及不动意象。",
+      "classification": "historical_condition_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S02",
+      "quote": "端厚仍深重。安詳若太山。心謀難測度。信義重人間。",
+      "legacy_record_ids": [
+        "MY1925-T-084"
+      ],
+      "locations": [
+        {
+          "pdf_page": 40,
+          "pdf_index": 39,
+          "printed_page": 26,
+          "section": "卷一·五形象說末／論形／論神",
+          "render_file_id": "file_00000000dcd882a7b74f66e389b7638d"
+        }
+      ],
+      "context": "五形象说土形诗尾，不能将土形作为性格证据。",
+      "classification": "historical_condition_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S03",
+      "quote": "是知形能養神。託氣而安也。氣不安則神暴而不安。能安其神。其惟君子乎。",
+      "legacy_record_ids": [
+        "MY1925-T-085"
+      ],
+      "locations": [
+        {
+          "pdf_page": 40,
+          "pdf_index": 39,
+          "printed_page": 26,
+          "section": "卷一·五形象說末／論形／論神",
+          "render_file_id": "file_00000000dcd882a7b74f66e389b7638d"
+        }
+      ],
+      "context": "论神由形、血、气、神依存的古代理论引出安神；后接眼与贵贱，不采这些推断。",
+      "classification": "cultivation_text",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S04",
+      "quote": "器宏則能容而德乃大。識高則能曉而心乃靈。器淺識卑。雖有餘資則君子未免為小人也。",
+      "legacy_record_ids": [
+        "MY1925-T-086",
+        "MY1925-T-194"
+      ],
+      "locations": [
+        {
+          "pdf_page": 42,
+          "pdf_index": 41,
+          "printed_page": 28,
+          "section": "卷一·論神續／論形有餘／論神有餘",
+          "render_file_id": "file_000000004be882119ee4cebf2b804855"
+        }
+      ],
+      "context": "原文接又須相人器識；同时区分器量与见识，历史君子小人规范不用于真实个人评价。",
+      "classification": "cultivation_text",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S05",
+      "quote": "臨事剛毅。如猛獸之步深山。處衆迢遙似丹鳳而翔雲路。其坐也如界石不動。其臥也如棲鶴不搖。其行也洋洋然如平水之流。其立也昂昂然如孤峯之聳。言不妄發。性不妄躁。喜怒不動其心。榮辱不易其操。萬態紛錯於前而心常一。",
+      "legacy_record_ids": [
+        "MY1925-T-087",
+        "MY1925-T-088"
+      ],
+      "locations": [
+        {
+          "pdf_page": 43,
+          "pdf_index": 42,
+          "printed_page": 29,
+          "section": "卷一·論神有餘續／論形不足",
+          "render_file_id": "file_000000002030820b827b7caed906a715"
+        }
+      ],
+      "context": "论神有余从形貌及举止取象转入处事言语和心定理想，原段下接神有余与祸福断语。诗性动物和山水意象仅作为内部历史材料。",
+      "classification": "cultivation_text",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S06",
+      "quote": "緩而烈。急而和。長而有力。勇而有節。",
+      "legacy_record_ids": [],
+      "locations": [
+        {
+          "pdf_page": 44,
+          "pdf_index": 43,
+          "printed_page": 30,
+          "section": "卷一·論神不足／論聲",
+          "render_file_id": "file_0000000012c082129719183a9057b221"
+        }
+      ],
+      "context": "论声段，紧接清而圆、坚而亮及钟鼓等声音比喻。不能从声音或相貌推断实际人格，也不能把勇而有节孤立当成一般心理结论。",
+      "classification": "historical_condition_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S07",
+      "quote": "夫神定於內。氣和於外。然後可以接物。",
+      "legacy_record_ids": [
+        "MY1925-T-089"
+      ],
+      "locations": [
+        {
+          "pdf_page": 45,
+          "pdf_index": 44,
+          "printed_page": 31,
+          "section": "卷一·論聲續",
+          "render_file_id": "file_00000000e7fc820b8fa53164b5db0d43"
+        }
+      ],
+      "context": "论声段后接辩难之言语先后和辞色不变，古代神气与表达关系，不是经验证的人格或心理学命题。",
+      "classification": "cultivation_text_in_voice_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S08",
+      "quote": "言有先後之敘。而色亦不變也。苟神不安而氣不和。則其聲失先後之敘。辭色撓矣。",
+      "legacy_record_ids": [
+        "MY1925-T-195",
+        "MY1925-T-196"
+      ],
+      "locations": [
+        {
+          "pdf_page": 45,
+          "pdf_index": 44,
+          "printed_page": 31,
+          "section": "卷一·論聲續",
+          "render_file_id": "file_00000000e7fc820b8fa53164b5db0d43"
+        }
+      ],
+      "context": "正反表达顺序在论声中明确相接；不引申为谨慎必然迟缓。",
+      "classification": "cultivation_text_in_voice_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S09",
+      "quote": "太柔則怯。太剛則折。",
+      "legacy_record_ids": [
+        "MY1925-T-193"
+      ],
+      "locations": [
+        {
+          "pdf_page": 46,
+          "pdf_index": 45,
+          "printed_page": 32,
+          "section": "卷一·論聲末／論氣",
+          "render_file_id": "file_0000000030348211af637c5394bf0237"
+        }
+      ],
+      "context": "论声末，前为声大无形及声清越，后为隔山相闻、圆长不缺等声相；仅历史语境。",
+      "classification": "historical_condition_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S10",
+      "quote": "神完則氣寬。神安則氣靜。得失不足以暴其氣。喜怒不足以驚其神。則於德為有容。於量為有度。",
+      "legacy_record_ids": [
+        "MY1925-T-090"
+      ],
+      "locations": [
+        {
+          "pdf_page": 46,
+          "pdf_index": 45,
+          "printed_page": 32,
+          "section": "卷一·論聲末／論氣",
+          "render_file_id": "file_0000000030348211af637c5394bf0237"
+        }
+      ],
+      "context": "论气以形质和气的古代理论引出得失、喜怒、容度，后接古代福禄。",
+      "classification": "cultivation_text",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S11",
+      "quote": "君子則善養其材。善御其德。又善治其器。善御其馬。小人反是。",
+      "legacy_record_ids": [
+        "MY1925-T-091"
+      ],
+      "locations": [
+        {
+          "pdf_page": 47,
+          "pdf_index": 46,
+          "printed_page": 33,
+          "section": "卷一·論氣續",
+          "render_file_id": "file_000000000ee881f89119ff82116b0b27"
+        }
+      ],
+      "context": "上文以神、声、气分别类比土、器、马；历史伦理修养用语。",
+      "classification": "cultivation_text",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S12",
+      "quote": "其氣寬可以容物。和可以接物。剛可以制物。清可以表物。正可以理物。不寬則隘。不和則戾。不剛則懦。不清則濁。不正則偏。",
+      "legacy_record_ids": [
+        "MY1925-T-092",
+        "MY1925-T-190"
+      ],
+      "locations": [
+        {
+          "pdf_page": 47,
+          "pdf_index": 46,
+          "printed_page": 33,
+          "section": "卷一·論氣續",
+          "render_file_id": "file_000000000ee881f89119ff82116b0b27"
+        }
+      ],
+      "context": "正反对举同段连续，后接视气色判断君子小人；只记录历史品性思想，不采相法判断。",
+      "classification": "cultivation_text",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S13",
+      "quote": "氣長而舒。和而不暴。",
+      "legacy_record_ids": [
+        "MY1925-T-093"
+      ],
+      "locations": [
+        {
+          "pdf_page": 47,
+          "pdf_index": 46,
+          "printed_page": 33,
+          "section": "卷一·論氣續",
+          "render_file_id": "file_000000000ee881f89119ff82116b0b27"
+        }
+      ],
+      "context": "后接福寿及呼吸、气色的古代论述，不采用命运或健康结论。",
+      "classification": "cultivation_text_in_qi_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S14",
+      "quote": "孟子不願萬鍾之祿。能養氣者也。爭可欲之利。悻悻然戾其色。而暴其氣者。亦何論哉。",
+      "legacy_record_ids": [
+        "MY1925-T-197",
+        "MY1925-T-198"
+      ],
+      "locations": [
+        {
+          "pdf_page": 47,
+          "pdf_index": 46,
+          "printed_page": 33,
+          "section": "卷一·論氣續",
+          "render_file_id": "file_000000000ee881f89119ff82116b0b27"
+        }
+      ],
+      "context": "论气末以孟子和争利时怒形于色对照；这是明确处世情境，不是现代编造，但不用于预测现实行为。",
+      "classification": "cultivation_text",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S15",
+      "quote": "小人多急躁。君子則寬舒。",
+      "legacy_record_ids": [
+        "MY1925-T-094"
+      ],
+      "locations": [
+        {
+          "pdf_page": 48,
+          "pdf_index": 47,
+          "printed_page": 34,
+          "section": "卷一·論氣詩",
+          "render_file_id": "file_000000003cf0820b8dcaf3124112f4be"
+        }
+      ],
+      "context": "论气诗，紧接暴戾灾相及、深沉福有余；传统价值对照而非现实因果。",
+      "classification": "cultivation_text",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S16",
+      "quote": "虛受若重湖。",
+      "legacy_record_ids": [
+        "MY1925-T-095"
+      ],
+      "locations": [
+        {
+          "pdf_page": 48,
+          "pdf_index": 47,
+          "printed_page": 34,
+          "section": "卷一·論氣詩",
+          "render_file_id": "file_000000003cf0820b8dcaf3124112f4be"
+        }
+      ],
+      "context": "论气诗末，前句誰知公輔量；容量比喻。",
+      "classification": "cultivation_text",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S17",
+      "quote": "端厚不妄誕謂之口德。誹謗多言謂之口賊。",
+      "legacy_record_ids": [
+        "MY1925-T-024",
+        "MY1925-T-025"
+      ],
+      "locations": [
+        {
+          "pdf_page": 85,
+          "pdf_index": 84,
+          "printed_page": 37,
+          "section": "卷二·相口",
+          "render_file_id": "file_000000003a50820bbf2ad50b16bfc5d6"
+        }
+      ],
+      "context": "相口首段称口为言语之门、心之外户；后面转口部形貌与福禄。此处为语言品行对举，不取形貌规则。",
+      "classification": "cultivation_text_in_mouth_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S18",
+      "quote": "藏不晦。藏者不露也。晦者無神也。",
+      "legacy_record_ids": [
+        "MY1925-T-117"
+      ],
+      "locations": [
+        {
+          "pdf_page": 126,
+          "pdf_index": 125,
+          "printed_page": 26,
+          "section": "卷三·第一法相主神",
+          "render_file_id": "file_00000000c0fc82129f179c14b24c21ff"
+        }
+      ],
+      "context": "第一法相主神七项之一。原书定义藏与晦。",
+      "classification": "cultivation_text_in_shen_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S19",
+      "quote": "安不愚。安者不搖動也。愚者不變通也。",
+      "legacy_record_ids": [
+        "MY1925-T-118"
+      ],
+      "locations": [
+        {
+          "pdf_page": 126,
+          "pdf_index": 125,
+          "printed_page": 26,
+          "section": "卷三·第一法相主神",
+          "render_file_id": "file_00000000c0fc82129f179c14b24c21ff"
+        }
+      ],
+      "context": "第一法相主神第二项。原文明确区分不摇动和不变通。",
+      "classification": "cultivation_text_in_shen_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S20",
+      "quote": "發不露。發者發揚也。露者輕佻也。",
+      "legacy_record_ids": [
+        "MY1925-T-119"
+      ],
+      "locations": [
+        {
+          "pdf_page": 126,
+          "pdf_index": 125,
+          "printed_page": 26,
+          "section": "卷三·第一法相主神",
+          "render_file_id": "file_00000000c0fc82129f179c14b24c21ff"
+        }
+      ],
+      "context": "第一法相主神第三项。原文区分发扬与轻佻。",
+      "classification": "cultivation_text_in_shen_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S21",
+      "quote": "清不枯。清者神足也。",
+      "legacy_record_ids": [
+        "MY1925-T-120"
+      ],
+      "locations": [
+        {
+          "pdf_page": 126,
+          "pdf_index": 125,
+          "printed_page": 26,
+          "section": "卷三·第一法相主神",
+          "render_file_id": "file_00000000c0fc82129f179c14b24c21ff"
+        }
+      ],
+      "context": "第一法相主神第四项，后句涉及传统神气与生死语义，本轮仅转录已清晰确认部分，不作现代心理解释。",
+      "classification": "historical_condition_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S22",
+      "quote": "和不弱。和者可親。弱者可狎。",
+      "legacy_record_ids": [
+        "MY1925-T-121"
+      ],
+      "locations": [
+        {
+          "pdf_page": 126,
+          "pdf_index": 125,
+          "printed_page": 26,
+          "section": "卷三·第一法相主神",
+          "render_file_id": "file_00000000c0fc82129f179c14b24c21ff"
+        }
+      ],
+      "context": "第一法相主神第五项，保留原书的可亲、可狎之别。",
+      "classification": "cultivation_text_in_shen_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S23",
+      "quote": "怒不爭。怒者正氣也。爭者戾氣也。",
+      "legacy_record_ids": [
+        "MY1925-T-122"
+      ],
+      "locations": [
+        {
+          "pdf_page": 126,
+          "pdf_index": 125,
+          "printed_page": 26,
+          "section": "卷三·第一法相主神",
+          "render_file_id": "file_00000000c0fc82129f179c14b24c21ff"
+        }
+      ],
+      "context": "第一法相主神第六项，正气与戾气为原书规范语汇。",
+      "classification": "cultivation_text_in_shen_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S24",
+      "quote": "剛不孤。剛者可敬。孤者可惡。",
+      "legacy_record_ids": [
+        "MY1925-T-123"
+      ],
+      "locations": [
+        {
+          "pdf_page": 126,
+          "pdf_index": 125,
+          "printed_page": 26,
+          "section": "卷三·第一法相主神",
+          "render_file_id": "file_00000000c0fc82129f179c14b24c21ff"
+        }
+      ],
+      "context": "第一法相主神第七项，历史价值规范，不将孤立或性格标签作为个人评价。",
+      "classification": "cultivation_text_in_shen_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S25",
+      "quote": "俱好不如心好。故曰若心取相即有相。無心相隨心滅耳。",
+      "legacy_record_ids": [
+        "MY1925-T-125"
+      ],
+      "locations": [
+        {
+          "pdf_page": 130,
+          "pdf_index": 129,
+          "printed_page": 30,
+          "section": "卷三·總訣第一續",
+          "render_file_id": "file_000000007568820b9f4b820516bbc097"
+        }
+      ],
+      "context": "总诀第一续，佛教心相和相术观念。原文后接阴骘纹等传统相法。",
+      "classification": "historical_methodology_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S26",
+      "quote": "有話欲言而言不足。有頭無尾。",
+      "legacy_record_ids": [
+        "MY1925-T-199"
+      ],
+      "locations": [
+        {
+          "pdf_page": 142,
+          "pdf_index": 141,
+          "printed_page": 42,
+          "section": "卷三·總訣第五續",
+          "render_file_id": "file_00000000a1e8821292fd3123f78df667"
+        }
+      ],
+      "context": "总诀第五续；原页小字注不盡言也；前为无痰常吐、先富后贫，后有疾言及传统破产等断语。保留表达不足的文字，不因形貌、说话方式断定命运，也不把此处改作谨慎导致表达不足的因果。",
+      "classification": "historical_condition_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S27",
+      "quote": "所養之氣。是集義而生之氣也。吾能自安。物不能擾。",
+      "legacy_record_ids": [
+        "MY1925-T-189",
+        "MY1925-T-138"
+      ],
+      "locations": [
+        {
+          "pdf_page": 143,
+          "pdf_index": 142,
+          "printed_page": 43,
+          "section": "卷三·總訣第五續",
+          "render_file_id": "file_000000001d64820b911ef8c43bf2e424"
+        },
+        {
+          "pdf_page": 144,
+          "pdf_index": 143,
+          "printed_page": 44,
+          "section": "卷三·總訣第五續",
+          "render_file_id": "file_00000000a8188212b5f6c0a1f72f81ed"
+        }
+      ],
+      "context": "所养之气在自然、所养、所袭三气的古代理论中；前半跨页，后接邪气所袭等说法。",
+      "classification": "cultivation_text",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V1-S28",
+      "quote": "世之人喜怒哀懼。一至於心。則色斯變矣。",
+      "legacy_record_ids": [
+        "MY1925-T-139"
+      ],
+      "locations": [
+        {
+          "pdf_page": 144,
+          "pdf_index": 143,
+          "printed_page": 44,
+          "section": "卷三·總訣第五續",
+          "render_file_id": "file_00000000a8188212b5f6c0a1f72f81ed"
+        }
+      ],
+      "context": "原书气色论述中的情绪与颜色；紧接疾病死生断语，不能转为真实的情绪识别或诊断。",
+      "classification": "historical_condition_context",
+      "verification": "same_editor_visual_transcription_from_hash_matched_original; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    }
+  ],
+  "counts": {
+    "opened_high_resolution_pages": 16,
+    "source_passages": 28,
+    "new_ledger_records": 4,
+    "linked_short_spans": 34
+  },
+  "scope": {
+    "completed": "Continuous PDF pages 40–48 (卷一论神、论神有余/不足、论声、论气) plus selected separate chapters/sections: p11,85,126,130,142–144.",
+    "not_completed": "Other 137 pages have not received high-resolution targeted reading in this batch. The prior conversation attachment previews supply chapter headings but not an exhaustive character-level audit. The full first-volume temperament extraction is not yet asserted complete. Earlier unsubstantiated source reviews do not count. Second volume untouched.",
+    "remaining_high_value_question": "Check other direct general temperament or conduct passages in the original, with targeted reading of the adjacent section not already covered, and review whether relevant traditional conditioned descriptions add unique historical vocabulary; exclude unrelated diagrams and divination without claiming absence in unread pages.",
+    "unresolved": "Original scan's final three pages are publisher/back matter from retention check. Independent review pending. Source quotations are not empirical claims; modern behavior hypotheses and creative interpretations must be separate. No theme assignment."
+  },
+  "exceptions": [],
+  "independent_review": false,
+  "full_book_extraction_complete": false,
+  "source_gate_passed": false
+}
