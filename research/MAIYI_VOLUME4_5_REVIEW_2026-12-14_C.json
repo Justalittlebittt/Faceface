@@ -1059,5 +1059,7 @@
   "source_gate_passed": false,
   "independent_review": false,
   "full_book_extraction_complete": false,
-  "limitations": "Current screenshot refs are tool-result identifiers for this session, page URLs are reproducible locators. No durable image copies, no exhaustive page transcription. Untouched pages and records remain unverified, not absent."
+  "limitations": "Current screenshot refs are tool-result identifiers for this session, page URLs are reproducible locators. No durable image copies, no exhaustive page transcription. Untouched pages and records remain unverified, not absent.",
+  "provenance_status": "previous_asserted_image_review_not_recoverable_in_available_evidence_do_not_aggregate",
+  "superseded_for_active_counts_by": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
 }

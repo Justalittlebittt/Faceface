@@ -1,0 +1,1315 @@
+{
+  "date": "2026-12-14",
+  "scope": "Actual PDF screenshot results in this turn; continuous first-volume PDF indices 39–47 plus selected volume-three and volume-five passages. Earlier screenshot assertions without available returned images not counted. No full-book completion.",
+  "source_files": [
+    {
+      "file": 1,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf",
+      "observed_page_count": 153,
+      "opened_ref": "turn378248view0"
+    },
+    {
+      "file": 2,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf",
+      "observed_page_count": 115,
+      "opened_ref": "turn407319view0"
+    }
+  ],
+  "pages": [
+    {
+      "file": 1,
+      "pdf_index": 39,
+      "pdf_page": 40,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
+      "returned_screenshot_ref": "turn624906view0",
+      "record_ids": [
+        "MY1925-T-084",
+        "MY1925-T-085"
+      ],
+      "context": "五形诗结束；论形、论神开始。安神论述与古代形神、贵贱解释相连。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 40,
+      "pdf_page": 41,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=41",
+      "returned_screenshot_ref": "turn624906view1",
+      "record_ids": [],
+      "context": "论神续，主要梦境、神清浊、形神和贵贱；不采历史寿夭推断。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 41,
+      "pdf_page": 42,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
+      "returned_screenshot_ref": "turn624906view2",
+      "record_ids": [
+        "MY1925-T-086",
+        "MY1925-T-194"
+      ],
+      "context": "器宏能容与识高能晓并列；器浅识卑为合并反面。论形有余以下为形貌条件。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 42,
+      "pdf_page": 43,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+      "returned_screenshot_ref": "turn599661view0",
+      "record_ids": [
+        "MY1925-T-087",
+        "MY1925-T-088"
+      ],
+      "context": "论神有余续：处事、言语、喜怒、荣辱、心定并列；后接古代祸福说。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 43,
+      "pdf_page": 44,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=44",
+      "returned_screenshot_ref": "turn624906view3",
+      "record_ids": [],
+      "context": "论神不足及论声开头，多古代疾病、地位和声音取象；不抽为人格判断。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 44,
+      "pdf_page": 45,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
+      "returned_screenshot_ref": "turn624906view4",
+      "record_ids": [
+        "MY1925-T-089",
+        "MY1925-T-195"
+      ],
+      "context": "论声续：内神外气与接物、辩难言语先后为文化论述，周围声音贵贱断语不用于人。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 45,
+      "pdf_page": 46,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
+      "returned_screenshot_ref": "turn599661view1",
+      "record_ids": [
+        "MY1925-T-090",
+        "MY1925-T-193"
+      ],
+      "context": "论声末与论气始；太柔太刚是声相语境，得失喜怒容度在论气段。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 46,
+      "pdf_page": 47,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+      "returned_screenshot_ref": "turn599661view2",
+      "record_ids": [
+        "MY1925-T-091",
+        "MY1925-T-092",
+        "MY1925-T-093",
+        "MY1925-T-190"
+      ],
+      "context": "论气：养材御德，宽和刚清正及相反不足；后含传统气色福寿说。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 47,
+      "pdf_page": 48,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
+      "returned_screenshot_ref": "turn624906view5",
+      "record_ids": [
+        "MY1925-T-094",
+        "MY1925-T-095"
+      ],
+      "context": "论气末诗：急躁与宽舒、虚受若重湖；君子小人和祸福语境仅历史资料。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 125,
+      "pdf_page": 126,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+      "returned_screenshot_ref": "turn599661view3",
+      "record_ids": [
+        "MY1925-T-117",
+        "MY1925-T-118",
+        "MY1925-T-119",
+        "MY1925-T-120",
+        "MY1925-T-121",
+        "MY1925-T-122",
+        "MY1925-T-123"
+      ],
+      "context": "第一法相主神的七项对举完整可见，清不枯之解释涉及传统神气，不独立推导心理特质。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 128,
+      "pdf_page": 129,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=129",
+      "returned_screenshot_ref": "turn599661view4",
+      "record_ids": [],
+      "context": "总诀第一，佛教相与无相语境；页末接下页，非现代人格论。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 129,
+      "pdf_page": 130,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=130",
+      "returned_screenshot_ref": "turn599661view5",
+      "record_ids": [
+        "MY1925-T-125",
+        "MY1925-T-126"
+      ],
+      "context": "承前心好之论，后转入五行、眼部条件与仁义、富贵历史断语。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 142,
+      "pdf_page": 143,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=143",
+      "returned_screenshot_ref": "turn599661view6",
+      "record_ids": [
+        "MY1925-T-189"
+      ],
+      "context": "总诀第五：自然、所养、所袭三气；189跨页。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 143,
+      "pdf_page": 144,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
+      "returned_screenshot_ref": "turn599661view7",
+      "record_ids": [
+        "MY1925-T-138",
+        "MY1925-T-139",
+        "MY1925-T-189"
+      ],
+      "context": "189接前页句末，随后自安及所存、所养论述；喜怒哀惧与传统气色论断并存。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 130,
+      "pdf_page": 131,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=131",
+      "returned_screenshot_ref": "turn407319view1",
+      "record_ids": [],
+      "context": "总诀第二主要相貌及历史吉凶断语。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 131,
+      "pdf_page": 132,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=132",
+      "returned_screenshot_ref": "turn407319view2",
+      "record_ids": [
+        "MY1925-T-127"
+      ],
+      "context": "总诀第三：两眼相斗条件与性急心险不好礼相连。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 133,
+      "pdf_page": 134,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=134",
+      "returned_screenshot_ref": "turn407319view3",
+      "record_ids": [
+        "MY1925-T-128",
+        "MY1925-T-129"
+      ],
+      "context": "开怀动作、频频回顾等形态动作条件下的性燥、多疑。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 134,
+      "pdf_page": 135,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=135",
+      "returned_screenshot_ref": "turn407319view4",
+      "record_ids": [
+        "MY1925-T-130",
+        "MY1925-T-131"
+      ],
+      "context": "眼不对人、眼慈等传统条件下的心疑与轻财；非独立性格论述。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 136,
+      "pdf_page": 137,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=137",
+      "returned_screenshot_ref": "turn407319view5",
+      "record_ids": [
+        "MY1925-T-132"
+      ],
+      "context": "心软量宽与准头圆满及财裕断语并列。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 139,
+      "pdf_page": 140,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
+      "returned_screenshot_ref": "turn407319view6",
+      "record_ids": [
+        "MY1925-T-135",
+        "MY1925-T-136",
+        "MY1925-T-137"
+      ],
+      "context": "女相及性别化行为伦理；不转化为现实个人评价。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 84,
+      "pdf_page": 85,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
+      "returned_screenshot_ref": "turn924838view4",
+      "record_ids": [
+        "MY1925-T-024",
+        "MY1925-T-025",
+        "MY1925-T-026"
+      ],
+      "context": "相口：端厚不妄诞、诽谤多言对举；性纯一词紧接口如牛唇等形貌断语，归档。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 10,
+      "pdf_page": 11,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=11",
+      "returned_screenshot_ref": "turn924838view5",
+      "record_ids": [
+        "MY1925-T-096"
+      ],
+      "context": "观人八法厚相图说以海舟比喻量器，并有体貌福禄历史说。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 126,
+      "pdf_page": 127,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=127",
+      "returned_screenshot_ref": "turn924838view6",
+      "record_ids": [
+        "MY1925-T-124"
+      ],
+      "context": "第四法人面分十分：眼正心亦正作事终有进，形貌条件史料。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 138,
+      "pdf_page": 139,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=139",
+      "returned_screenshot_ref": "turn924838view7",
+      "record_ids": [
+        "MY1925-T-133",
+        "MY1925-T-134"
+      ],
+      "context": "女相专论中知耻慎重、默者不多言为性别化规范。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 1,
+      "pdf_index": 91,
+      "pdf_page": 92,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=92",
+      "returned_screenshot_ref": "turn665497view3",
+      "record_ids": [
+        "MY1925-T-187",
+        "MY1925-T-188"
+      ],
+      "context": "相舌：言谈虚伪、好妄谈与舌形舌色条件连写，史料归档。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 2,
+      "pdf_index": 57,
+      "pdf_page": 58,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+      "returned_screenshot_ref": "turn924838view0",
+      "record_ids": [
+        "MY1925-T-171",
+        "MY1925-T-191"
+      ],
+      "context": "卷五第一页：正文言语多泛，注文论伦序、无统绪泛滥；贫富断语不采。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 2,
+      "pdf_index": 58,
+      "pdf_page": 59,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
+      "returned_screenshot_ref": "turn924838view1",
+      "record_ids": [
+        "MY1925-T-172",
+        "MY1925-T-173",
+        "MY1925-T-192"
+      ],
+      "context": "右侧注文语言泛泛作事多乱；另段正文容貌温和作事襟怀洒落及对应注文，不将体貌条件作真实性格判断。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 2,
+      "pdf_index": 73,
+      "pdf_page": 74,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=74",
+      "returned_screenshot_ref": "turn924838view2",
+      "record_ids": [
+        "MY1925-T-181",
+        "MY1925-T-182"
+      ],
+      "context": "金锁赋续及银匙歌交界；多学又聪俊、性巧能通变与眉形条件连写，史料。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 2,
+      "pdf_index": 111,
+      "pdf_page": 112,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=112",
+      "returned_screenshot_ref": "turn924838view3",
+      "record_ids": [
+        "MY1925-T-185"
+      ],
+      "context": "书末圆机、不泥于文、通变是作者相术学习方法论，非守信性格结论。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 2,
+      "pdf_index": 61,
+      "pdf_page": 62,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
+      "returned_screenshot_ref": "turn665497view0",
+      "record_ids": [
+        "MY1925-T-174",
+        "MY1925-T-175"
+      ],
+      "context": "卷五：执拗不良附眼部相法；困穷温和量宽为注文并附古代命运说。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 2,
+      "pdf_index": 70,
+      "pdf_page": 71,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=71",
+      "returned_screenshot_ref": "turn665497view1",
+      "record_ids": [
+        "MY1925-T-178"
+      ],
+      "context": "未观形貌先用心相，置于前生善恶报应的传统语境。",
+      "status": "actual_visible_image_returned_and_read"
+    },
+    {
+      "file": 2,
+      "pdf_index": 71,
+      "pdf_page": 72,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=72",
+      "returned_screenshot_ref": "turn665497view2",
+      "record_ids": [
+        "MY1925-T-179"
+      ],
+      "context": "学相者其术有益于人，讨论相术与报应，不推断个人德性。",
+      "status": "actual_visible_image_returned_and_read"
+    }
+  ],
+  "records": [
+    {
+      "id": "MY1925-T-084",
+      "excerpt": "端厚仍深重。安詳若太山。心謀難測度。信義重人間。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 39,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
+          "returned_screenshot_ref": "turn624906view0"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-085",
+      "excerpt": "氣不安則神暴而不安。能安其神。其惟君子乎。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 39,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
+          "returned_screenshot_ref": "turn624906view0"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-086",
+      "excerpt": "器宏則能容而德乃大。識高則能曉而心乃靈。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 41,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
+          "returned_screenshot_ref": "turn624906view2"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-194",
+      "excerpt": "器淺識卑",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 41,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
+          "returned_screenshot_ref": "turn624906view2"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-087",
+      "excerpt": "臨事剛毅",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 42,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+          "returned_screenshot_ref": "turn599661view0"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-088",
+      "excerpt": "言不妄發性不妄躁。喜怒不動其心榮辱不易其操。萬態紛錯於前而心常一。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 42,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
+          "returned_screenshot_ref": "turn599661view0"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-089",
+      "excerpt": "夫神定於內。氣和於外。然後可以接物",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 44,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
+          "returned_screenshot_ref": "turn624906view4"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-195",
+      "excerpt": "言有先後之敘",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 44,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
+          "returned_screenshot_ref": "turn624906view4"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-090",
+      "excerpt": "得失不足以暴其氣。喜怒不足以驚其神。則於德為有容於量為有度。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 45,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
+          "returned_screenshot_ref": "turn599661view1"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-193",
+      "excerpt": "太柔則怯。太剛則折。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 45,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
+          "returned_screenshot_ref": "turn599661view1"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-091",
+      "excerpt": "君子則善養其材。善御其德。又善治其器。善御其馬。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 46,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+          "returned_screenshot_ref": "turn599661view2"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-092",
+      "excerpt": "其氣寬可以容物。和可以接物。剛可以制物。清可以表物。正可以理物。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 46,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+          "returned_screenshot_ref": "turn599661view2"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-093",
+      "excerpt": "氣長而舒。和而不暴。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 46,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+          "returned_screenshot_ref": "turn599661view2"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-190",
+      "excerpt": "不寬則隘。不和則戾。不剛則懦。不清則濁。不正則偏。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 46,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
+          "returned_screenshot_ref": "turn599661view2"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-094",
+      "excerpt": "小人多急躁。君子則寬舒。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 47,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
+          "returned_screenshot_ref": "turn624906view5"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-095",
+      "excerpt": "虛受若重湖",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 47,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
+          "returned_screenshot_ref": "turn624906view5"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-117",
+      "excerpt": "藏不晦。藏者不露也。晦者無神也。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 125,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "returned_screenshot_ref": "turn599661view3"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-118",
+      "excerpt": "安不愚。安者不搖動也。愚者不變通也。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 125,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "returned_screenshot_ref": "turn599661view3"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-119",
+      "excerpt": "發不露。發者發揚也。露者輕佻也。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 125,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "returned_screenshot_ref": "turn599661view3"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-120",
+      "excerpt": "清不枯",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 125,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "returned_screenshot_ref": "turn599661view3"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-121",
+      "excerpt": "和不弱。和者可親。弱者可狎。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 125,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "returned_screenshot_ref": "turn599661view3"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-122",
+      "excerpt": "怒不爭。怒者正氣也。爭者戾氣也。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 125,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "returned_screenshot_ref": "turn599661view3"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-123",
+      "excerpt": "剛不孤。剛者可敬。孤者可惡。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 125,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
+          "returned_screenshot_ref": "turn599661view3"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-125",
+      "excerpt": "俱好不如心好",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 129,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=130",
+          "returned_screenshot_ref": "turn599661view5"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-126",
+      "excerpt": "好義施仁",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 129,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=130",
+          "returned_screenshot_ref": "turn599661view5"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-189",
+      "excerpt": "所養之氣。是集義而生之氣也。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 142,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=143",
+          "returned_screenshot_ref": "turn599661view6"
+        },
+        {
+          "file": 1,
+          "pdf_index": 143,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
+          "returned_screenshot_ref": "turn599661view7"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-138",
+      "excerpt": "吾能自安物不能擾",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 143,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
+          "returned_screenshot_ref": "turn599661view7"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-139",
+      "excerpt": "世之人喜怒哀懼一至於心則色斯變矣",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 143,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
+          "returned_screenshot_ref": "turn599661view7"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-127",
+      "excerpt": "性急心險而不好禮",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 131,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=132",
+          "returned_screenshot_ref": "turn407319view2"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-128",
+      "excerpt": "性燥而難與同樂",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 133,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=134",
+          "returned_screenshot_ref": "turn407319view3"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-129",
+      "excerpt": "多疑而莫與同憂",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 133,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=134",
+          "returned_screenshot_ref": "turn407319view3"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-130",
+      "excerpt": "心疑而志則專",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 134,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=135",
+          "returned_screenshot_ref": "turn407319view4"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-131",
+      "excerpt": "眼慈者輕財",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 134,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=135",
+          "returned_screenshot_ref": "turn407319view4"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-132",
+      "excerpt": "心軟量寬",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 136,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=137",
+          "returned_screenshot_ref": "turn407319view5"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-135",
+      "excerpt": "喜怒不改常也",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 139,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
+          "returned_screenshot_ref": "turn407319view6"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-136",
+      "excerpt": "得意則向人傾倒",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 139,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
+          "returned_screenshot_ref": "turn407319view6"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-137",
+      "excerpt": "失意則向人懷怨",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 139,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
+          "returned_screenshot_ref": "turn407319view6"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-024",
+      "excerpt": "端厚不妄誕謂之口德",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 84,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
+          "returned_screenshot_ref": "turn924838view4"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-025",
+      "excerpt": "誹謗多言謂之口賊",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 84,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
+          "returned_screenshot_ref": "turn924838view4"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-026",
+      "excerpt": "又且性純",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 84,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
+          "returned_screenshot_ref": "turn924838view4"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-096",
+      "excerpt": "其量如滄海。其器如萬斛之舟。",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 10,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=11",
+          "returned_screenshot_ref": "turn924838view5"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-124",
+      "excerpt": "作事終有進",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 126,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=127",
+          "returned_screenshot_ref": "turn924838view6"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-133",
+      "excerpt": "知恥慎重也",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 138,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=139",
+          "returned_screenshot_ref": "turn924838view7"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-134",
+      "excerpt": "默者不多言也",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 138,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=139",
+          "returned_screenshot_ref": "turn924838view7"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-187",
+      "excerpt": "言談虛偽",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 91,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=92",
+          "returned_screenshot_ref": "turn665497view3"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-188",
+      "excerpt": "好妄談",
+      "locations": [
+        {
+          "file": 1,
+          "pdf_index": 91,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=92",
+          "returned_screenshot_ref": "turn665497view3"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-171",
+      "excerpt": "語言貴乎有倫序",
+      "locations": [
+        {
+          "file": 2,
+          "pdf_index": 57,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+          "returned_screenshot_ref": "turn924838view0"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-191",
+      "excerpt": "若言無統緒。語多泛濫者。必妄而無益。",
+      "locations": [
+        {
+          "file": 2,
+          "pdf_index": 57,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+          "returned_screenshot_ref": "turn924838view0"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-172",
+      "excerpt": "作事襟懷灑落",
+      "locations": [
+        {
+          "file": 2,
+          "pdf_index": 58,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
+          "returned_screenshot_ref": "turn924838view1"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-173",
+      "excerpt": "乃襟懷灑落。有德之人也。",
+      "locations": [
+        {
+          "file": 2,
+          "pdf_index": 58,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
+          "returned_screenshot_ref": "turn924838view1"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-192",
+      "excerpt": "語言泛泛。作事多亂。",
+      "locations": [
+        {
+          "file": 2,
+          "pdf_index": 58,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
+          "returned_screenshot_ref": "turn924838view1"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "literary_cultivation_reference_candidate_not_approved"
+    },
+    {
+      "id": "MY1925-T-181",
+      "excerpt": "多學又聰俊",
+      "locations": [
+        {
+          "file": 2,
+          "pdf_index": 73,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=74",
+          "returned_screenshot_ref": "turn924838view2"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-182",
+      "excerpt": "性巧能通變",
+      "locations": [
+        {
+          "file": 2,
+          "pdf_index": 73,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=74",
+          "returned_screenshot_ref": "turn924838view2"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-185",
+      "excerpt": "圓機之士不泥於文。通變之才自符於古。",
+      "locations": [
+        {
+          "file": 2,
+          "pdf_index": 111,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=112",
+          "returned_screenshot_ref": "turn924838view3"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-174",
+      "excerpt": "為人執拗不良",
+      "locations": [
+        {
+          "file": 2,
+          "pdf_index": 61,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
+          "returned_screenshot_ref": "turn665497view0"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-175",
+      "excerpt": "若處困窮之間不憂愁而反溫和者。必量寬。",
+      "locations": [
+        {
+          "file": 2,
+          "pdf_index": 61,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
+          "returned_screenshot_ref": "turn665497view0"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-178",
+      "excerpt": "未觀形貌。先用心相。",
+      "locations": [
+        {
+          "file": 2,
+          "pdf_index": 70,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=71",
+          "returned_screenshot_ref": "turn665497view1"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    },
+    {
+      "id": "MY1925-T-179",
+      "excerpt": "其術有益於人。其報亦及乎己。",
+      "locations": [
+        {
+          "file": 2,
+          "pdf_index": 71,
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=72",
+          "returned_screenshot_ref": "turn665497view2"
+        }
+      ],
+      "status": "short_span_matched_punctuation_normalized_not_independent",
+      "disposition": "historical_context_only_or_context_sensitive_not_personal_inference"
+    }
+  ],
+  "findings": [
+    {
+      "topic": "器量与见识",
+      "record_ids": [
+        "MY1925-T-086",
+        "MY1925-T-194"
+      ],
+      "source": "卷一印刷28页",
+      "finding": "器宏能容与识高能晓并列，器浅识卑为反面。已有主题库的见识/清相关跨主题观察值得保留；不是新底色批准。"
+    },
+    {
+      "topic": "清与枯",
+      "record_ids": [
+        "MY1925-T-120",
+        "MY1925-T-092",
+        "MY1925-T-190"
+      ],
+      "source": "卷三印刷26页、卷一印刷33页",
+      "finding": "清不枯与清可以表物、不清则浊均可定位；神气语境较强，暂不定义现代心理性格。"
+    },
+    {
+      "topic": "安与修养",
+      "record_ids": [
+        "MY1925-T-118",
+        "MY1925-T-138",
+        "MY1925-T-189"
+      ],
+      "source": "卷三印刷26、43–44页",
+      "finding": "安不愚与集义、自安形成可区分的修养论证；所存所养句另有邪气语境，不能当医学或人格结论。"
+    },
+    {
+      "topic": "多疑与通变",
+      "record_ids": [
+        "MY1925-T-129",
+        "MY1925-T-130",
+        "MY1925-T-181",
+        "MY1925-T-182",
+        "MY1925-T-185"
+      ],
+      "finding": "多疑与动作条件同段；多学聪俊、性巧通变与眉形相法相连；不泥于文属于作者研习方法，均不据外貌判断人格。"
+    },
+    {
+      "topic": "慎言",
+      "record_ids": [
+        "MY1925-T-024",
+        "MY1925-T-025",
+        "MY1925-T-088",
+        "MY1925-T-171",
+        "MY1925-T-191",
+        "MY1925-T-192"
+      ],
+      "finding": "直接正反言语主题可定位，古书没有在这些句中说慎言者必定沉默或延误沟通。现代情节仍候选。"
+    }
+  ],
+  "counts": {
+    "actual_images": 32,
+    "volume1_images": 25,
+    "volume2_images": 7,
+    "matched_existing_spans": 58,
+    "core_candidate_matches": 26,
+    "core_candidate_count": 26,
+    "new_records": 0
+  },
+  "previous_review": "Earlier C record preserved as historical bookkeeping. Its claimed screenshot results are not independently recoverable from available conversation evidence; do not aggregate its counts as verified.",
+  "source_gate_passed": false,
+  "independent_review": false,
+  "full_book_extraction_complete": false,
+  "limits": "Same-editor visual short-span matching only; punctuation and traditional orthographic variants may be normalized. No image copies retained; exact original PDF page locators recorded. Other pages not inspected in this turn; no whole-book absence claims."
+}

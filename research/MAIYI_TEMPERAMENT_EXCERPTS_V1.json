@@ -30,7 +30,8 @@
     "2026-12-11：撤回此前扫描完整及复读校勘完成结论；原记录作为候选保留，原页证据待建立。",
     "2026-12-14：两册PDF均实际打开，18页截图已实见；26核心候选+8其他旧短句及3条新短句核对，旧12-11原页声明由本轮实际证据取代。非全书校勘。",
     "2026-12-14 B：本轮两册实际返回26张可见截图，确认短句49条，新增3条；逐页定位及返回引用见research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json。先前无返回证据的阅图声明不计入独立核验。",
-    "2026-12-14 C：本轮真实返回28页图；其中23页为卷四/五的新目标、5页为高价值证据纠偏，原有36条卷四/五短句和17条核心短句定位。先前阅图声明无法从现有工具证据核实，不累计；未新增底色或摘录。"
+    "2026-12-14 C：本轮真实返回28页图；其中23页为卷四/五的新目标、5页为高价值证据纠偏，原有36条卷四/五短句和17条核心短句定位。先前阅图声明无法从现有工具证据核实，不累计；未新增底色或摘录。",
+    "2026-12-14 D：本轮真实返回32页图；卷一39–47连续范围已读，重点卷三/五；已登记58条短句实见定位，核心26/26。原页链接和返回引用见research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json；旧不可复查阅图声明不累计，当前未完成整书。"
   ],
   "records": [
     {
@@ -485,10 +486,10 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-16",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-025",
@@ -505,10 +506,10 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-16",
       "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-026",
@@ -524,11 +525,11 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-17",
-      "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-027",
@@ -1628,10 +1629,10 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-13",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-085",
@@ -1648,10 +1649,10 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-14",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-086",
@@ -1668,10 +1669,10 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-01",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-087",
@@ -1686,12 +1687,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-02",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-088",
@@ -1706,12 +1707,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-02",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-089",
@@ -1728,10 +1729,10 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-15",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-090",
@@ -1746,12 +1747,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-03",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-091",
@@ -1766,12 +1767,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-04",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-092",
@@ -1786,12 +1787,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-04",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-093",
@@ -1806,12 +1807,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-04",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-094",
@@ -1828,10 +1829,10 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-23",
       "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-095",
@@ -1848,10 +1849,10 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-23",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-096",
@@ -1867,11 +1868,11 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-24",
-      "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-097",
@@ -2268,12 +2269,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-05",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-118",
@@ -2288,12 +2289,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-05",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-119",
@@ -2308,12 +2309,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-05",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-120",
@@ -2328,12 +2329,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-06",
       "literary_reference_disposition": "archive_only",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-121",
@@ -2348,12 +2349,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-05",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-122",
@@ -2368,12 +2369,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-05",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-123",
@@ -2388,12 +2389,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "context_packet_id": "MY1925-CONTEXT-05",
       "literary_reference_disposition": "reference_candidate_not_approved",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-124",
@@ -2408,11 +2409,11 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=127",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
       "legacy_unverified_source_review": "current_visual_short_span_match_not_independent"
     },
     {
@@ -2430,10 +2431,10 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-07",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-126",
@@ -2449,11 +2450,11 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-07",
-      "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-127",
@@ -2468,11 +2469,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=132",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
-      "legacy_unverified_source_review": "unverified_in_current_audit"
+      "legacy_unverified_source_review": "unverified_in_current_audit",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-128",
@@ -2488,10 +2490,11 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-25",
-      "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-      "source_gate_passed": false
+      "source_gate_passed": false,
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-129",
@@ -2507,10 +2510,11 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-25",
-      "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-      "source_gate_passed": false
+      "source_gate_passed": false,
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-130",
@@ -2526,10 +2530,11 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-26",
-      "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-      "source_gate_passed": false
+      "source_gate_passed": false,
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-131",
@@ -2545,10 +2550,11 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-26",
-      "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-      "source_gate_passed": false
+      "source_gate_passed": false,
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-132",
@@ -2563,11 +2569,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=137",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
-      "legacy_unverified_source_review": "unverified_in_current_audit"
+      "legacy_unverified_source_review": "unverified_in_current_audit",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-133",
@@ -2582,11 +2589,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=139",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
-      "legacy_unverified_source_review": "unverified_in_current_audit"
+      "legacy_unverified_source_review": "unverified_in_current_audit",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-134",
@@ -2601,11 +2609,11 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=139",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
       "legacy_unverified_source_review": "current_visual_short_span_match_not_independent"
     },
     {
@@ -2621,11 +2629,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
-      "legacy_unverified_source_review": "unverified_in_current_audit"
+      "legacy_unverified_source_review": "unverified_in_current_audit",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-136",
@@ -2640,11 +2649,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
-      "legacy_unverified_source_review": "unverified_in_current_audit"
+      "legacy_unverified_source_review": "unverified_in_current_audit",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-137",
@@ -2659,11 +2669,12 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=140",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "scan_file": 1,
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
-      "legacy_unverified_source_review": "unverified_in_current_audit"
+      "legacy_unverified_source_review": "unverified_in_current_audit",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-138",
@@ -2680,10 +2691,10 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-08",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-139",
@@ -2700,10 +2711,10 @@
       "scan_file": 1,
       "context_packet_id": "MY1925-CONTEXT-08",
       "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-140",
@@ -2723,9 +2734,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-141",
@@ -2745,9 +2757,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-142",
@@ -2767,9 +2780,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-143",
@@ -2789,9 +2803,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-144",
@@ -2811,9 +2826,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-145",
@@ -2833,9 +2849,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-146",
@@ -2855,9 +2872,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-147",
@@ -2877,9 +2895,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-148",
@@ -2899,9 +2918,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-149",
@@ -2921,9 +2941,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-150",
@@ -2943,9 +2964,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-151",
@@ -2965,9 +2987,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-152",
@@ -2987,9 +3010,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-153",
@@ -3009,9 +3033,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-154",
@@ -3031,9 +3056,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-155",
@@ -3053,9 +3079,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-156",
@@ -3075,7 +3102,7 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-19",
       "literary_reference_disposition": "archive_historical_conditional_only",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
@@ -3098,7 +3125,7 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-19",
       "literary_reference_disposition": "archive_historical_conditional_only",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
@@ -3121,7 +3148,7 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-20",
       "literary_reference_disposition": "archive_historical_conditional_only",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
@@ -3144,9 +3171,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-160",
@@ -3166,9 +3194,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-161",
@@ -3188,9 +3217,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-162",
@@ -3210,9 +3240,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-163",
@@ -3232,9 +3263,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-164",
@@ -3254,9 +3286,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-165",
@@ -3276,9 +3309,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-166",
@@ -3298,9 +3332,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-167",
@@ -3320,9 +3355,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-168",
@@ -3342,9 +3378,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-169",
@@ -3364,9 +3401,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-170",
@@ -3386,9 +3424,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-171",
@@ -3408,10 +3447,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-21",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-172",
@@ -3430,11 +3469,11 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-22",
-      "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-173",
@@ -3453,11 +3492,11 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-22",
-      "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-174",
@@ -3476,11 +3515,11 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-09",
-      "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-175",
@@ -3499,11 +3538,11 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-09",
-      "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-176",
@@ -3523,9 +3562,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-177",
@@ -3545,9 +3585,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-178",
@@ -3566,11 +3607,11 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=71",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-10",
-      "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-179",
@@ -3589,11 +3630,11 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=72",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-27",
-      "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-180",
@@ -3613,7 +3654,7 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-28",
       "literary_reference_disposition": "archive_historical_conditional_only",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
@@ -3634,11 +3675,12 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=74",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
-      "legacy_unverified_source_review": "unverified_in_current_audit"
+      "legacy_unverified_source_review": "unverified_in_current_audit",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-182",
@@ -3656,11 +3698,11 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=74",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
       "legacy_unverified_source_review": "current_visual_short_span_match_not_independent"
     },
     {
@@ -3681,9 +3723,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-184",
@@ -3703,9 +3746,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "not_confirmed_in_current_available_page_evidence",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+      "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent"
     },
     {
       "id": "MY1925-T-185",
@@ -3724,11 +3768,11 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=112",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-29",
-      "literary_reference_disposition": "archive_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-186",
@@ -3760,14 +3804,14 @@
       "literal_topic": "历史贬抑语汇",
       "context_note": "90号末明确题为相舌；91号正文可辨该短语。 原文与旧式身体相法同现，仅内部历史资料，不评价照片持有者。",
       "status": "historical_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=92",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-188",
@@ -3780,14 +3824,14 @@
       "literal_topic": "历史言语伦理",
       "context_note": "91号正文左侧跨行句读可辨。 原文与旧式身体相法同现，仅内部历史资料，不评价照片持有者。",
       "status": "historical_only",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=92",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "literary_reference_disposition": "archive_not_selected_for_current_literary_corpus",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-189",
@@ -3806,10 +3850,10 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-30",
       "literary_reference_disposition": "reference_candidate_not_approved",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-190",
@@ -3823,11 +3867,11 @@
       "context_note": "紧接寬可以容物、和可以接物、剛可以制物、清可以表物、正可以理物。古书继以君子小人及气色论断；仅记录正反语义，不能视为现实人格测量。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
       "literary_reference_disposition": "new_internal_candidate_not_approved",
       "use": "historical source only; no personal inference",
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-191",
@@ -3841,11 +3885,11 @@
       "context_note": "承接注文語言貴乎有倫序；末接古代贫富推断，后者不采。此处批评无条理的表达，不是说沉默或谨慎必然造成迟滞。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
       "literary_reference_disposition": "new_internal_candidate_not_approved",
       "use": "historical source only; no personal inference",
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-192",
@@ -3859,11 +3903,11 @@
       "context_note": "承前页注文，后接其心事豈易明哉，再转容貌温和作事襟懷灑落正文。仅历史修辞关系，不转成现实能力推断。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "source_gate_passed": false,
       "literary_reference_disposition": "new_internal_candidate_not_approved",
       "use": "historical source only; no personal inference",
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
       "legacy_unverified_source_review": "current_visual_short_span_match_not_independent"
     },
     {
@@ -3878,11 +3922,11 @@
       "context_note": "原段连续讨论声的清越、柔刚、圆长；此句属于声音评价及古代相法取象，不是独立人格命题。仅作文化史，不可从声音或相貌推断性格。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
-      "source_review": "actual_returned_page_short_span_match_not_independent",
-      "literary_reference_disposition": "archive_historical_conditional_only",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "source_gate_passed": false,
       "use": "historical context only; no personal inference",
-      "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json"
     },
     {
       "id": "MY1925-T-194",
@@ -3896,11 +3940,11 @@
       "context_note": "紧随器宏則能容而德乃大、識高則能曉而心乃靈；后接财与君子小人的传统伦理对比。仅记录反面思想，不能作为现实人格评判。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
       "literary_reference_disposition": "internal_historical_candidate_not_approved",
       "source_gate_passed": false,
       "use": "historical context only; no personal inference",
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
       "legacy_unverified_source_review": "current_visual_short_span_match_not_independent"
     },
     {
@@ -3915,11 +3959,11 @@
       "context_note": "原段论神定於內、氣和於外、然后接物，后以气神不安和声失先后次序为反面；传统声音相法语境，不用音貌判定人格。",
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
-      "source_review": "not_confirmed_in_current_available_page_evidence",
-      "literary_reference_disposition": "internal_historical_candidate_not_approved",
+      "source_review": "actual_returned_image_short_span_match_not_independent",
+      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "source_gate_passed": false,
       "use": "historical context only; no personal inference",
-      "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json",
+      "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
       "legacy_unverified_source_review": "current_visual_short_span_match_not_independent"
     }
   ],
@@ -3935,8 +3979,8 @@
     "second_scan_pages_read": null,
     "remaining_in_second_pdf": null,
     "excluded_unresolved_candidates": 3,
-    "verified_pages": 28,
-    "verified_excerpts": 53
+    "verified_pages": 32,
+    "verified_excerpts": 58
   },
   "phase1_complete": false,
   "pending_transcription_candidates": [],
@@ -5230,9 +5274,9 @@
   "provenance_audit": {
     "date": "2026-12-14",
     "status": "partial_actual_returned_page_evidence",
-    "basis": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
-    "verified_page_count": 28,
-    "verified_excerpt_count": 53,
+    "basis": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
+    "verified_page_count": 32,
+    "verified_excerpt_count": 58,
     "source_gate_passed": false,
     "legacy_fields": "Previously recorded page inventories, reviews and counts are historical bookkeeping, not verified evidence. All selected records require actual original-page confirmation before a verified historical claim."
   },
@@ -5444,10 +5488,11 @@
   ],
   "legacy_unverified_unreviewed_pages_zero_based": [],
   "current_targeted_review": {
-    "path": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+    "path": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
     "date": "2026-12-14",
-    "reviewed_pages": 28,
-    "matched_short_spans": 53,
+    "reviewed_pages": 32,
+    "matched_short_spans": 58,
+    "core_candidate_matches": 26,
     "independent_review": false,
     "phase1_complete": false
   }
