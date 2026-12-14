@@ -36,7 +36,7 @@
     ],
     "source_edition": "项目登记1925年文明书局秦慎安校勘本",
     "excluded": "all other records and isolated readings; no new source verification in this batch",
-    "source_verification": "partial_short_span_matches_only"
+    "source_verification": "partial_actual_page_short_span_only"
   },
   "method": "Use literal semantic clauses from selected evidence; group by the object of discussion (inner state, capacity, encounter, action, principle, speech, expression); keep parallel clauses distinct; retain imagery, context and limits; commentary sharing a passage does not count as independent corroboration. Names are modern editorial labels, not a classification claimed by the historical book.",
   "themes": [
@@ -61,7 +61,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         },
         {
@@ -77,8 +77,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-088",
@@ -93,8 +93,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-090",
@@ -109,8 +109,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-138",
@@ -125,7 +125,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         },
         {
@@ -141,7 +141,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         },
         {
@@ -157,7 +157,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         },
         {
@@ -173,8 +173,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-175",
@@ -190,7 +190,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         }
       ],
@@ -207,7 +207,7 @@
         "context_only": [
           "MY1925-T-185"
         ],
-        "status": "provisional"
+        "status": "provisional_previous_editorial_review_not_currently_verified"
       }
     },
     {
@@ -231,7 +231,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         },
         {
@@ -247,8 +247,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-092",
@@ -263,8 +263,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-095",
@@ -279,7 +279,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         },
         {
@@ -295,7 +295,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=11",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         },
         {
@@ -312,7 +312,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         }
       ],
@@ -328,7 +328,7 @@
           "MY1925-T-194"
         ],
         "context_only": [],
-        "status": "provisional"
+        "status": "provisional_previous_editorial_review_not_currently_verified"
       }
     },
     {
@@ -352,7 +352,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         },
         {
@@ -368,8 +368,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-093",
@@ -384,8 +384,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-121",
@@ -400,8 +400,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-172",
@@ -417,7 +417,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         },
         {
@@ -434,7 +434,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         }
       ],
@@ -452,7 +452,7 @@
           "MY1925-T-101",
           "MY1925-T-193"
         ],
-        "status": "provisional"
+        "status": "provisional_previous_editorial_review_not_currently_verified"
       }
     },
     {
@@ -476,8 +476,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-092",
@@ -492,8 +492,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-123",
@@ -508,8 +508,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-122",
@@ -524,8 +524,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-121",
@@ -540,8 +540,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         }
       ],
       "context_count": 3,
@@ -560,7 +560,7 @@
           "MY1925-T-174",
           "MY1925-T-193"
         ],
-        "status": "provisional"
+        "status": "provisional_previous_editorial_review_not_currently_verified"
       }
     },
     {
@@ -584,7 +584,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         },
         {
@@ -600,8 +600,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-092",
@@ -616,8 +616,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-189",
@@ -633,7 +633,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=143",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         }
       ],
@@ -655,7 +655,7 @@
           "MY1925-T-179",
           "MY1925-T-185"
         ],
-        "status": "provisional"
+        "status": "provisional_previous_editorial_review_not_currently_verified"
       }
     },
     {
@@ -679,7 +679,7 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
+          "source_verification": "not_confirmed_in_current_available_page_evidence",
           "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
         },
         {
@@ -695,8 +695,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-171",
@@ -712,8 +712,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         }
       ],
       "context_count": 3,
@@ -735,7 +735,7 @@
           "MY1925-T-188",
           "MY1925-T-195"
         ],
-        "status": "provisional"
+        "status": "provisional_previous_editorial_review_not_currently_verified"
       }
     },
     {
@@ -759,8 +759,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         },
         {
           "record_id": "MY1925-T-119",
@@ -775,8 +775,8 @@
           "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
           "source_review": "unverified_in_current_audit",
           "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
-          "source_verification": "short_span_confirmed_current_page_only",
-          "targeted_review": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
+          "source_verification": "current_actual_page_short_span_only",
+          "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
         }
       ],
       "context_count": 1,
@@ -1120,10 +1120,10 @@
   "next": "Original scan confirmation before verified literary content; existing groupings are provisional.",
   "provenance_audit": {
     "date": "2026-12-14",
-    "status": "partial_current_tool_evidenced_visual_review",
-    "basis": "Actual 26 returned page screenshots, refs and page locators in research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json; no reliance on prior unsupported visual assertions.",
-    "verified_page_count": 26,
-    "verified_excerpt_count": 49,
+    "status": "partial_actual_returned_page_evidence",
+    "basis": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
+    "verified_page_count": 28,
+    "verified_excerpt_count": 53,
     "source_gate_passed": false,
     "legacy_fields": "Previously recorded page inventories, reviews and counts are historical bookkeeping, not verified evidence. All selected records require actual original-page confirmation before a verified historical claim."
   }

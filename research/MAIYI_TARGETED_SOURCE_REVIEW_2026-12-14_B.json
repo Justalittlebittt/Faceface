@@ -1125,5 +1125,7 @@
   "independent_review": false,
   "full_book_extraction_complete": false,
   "source_gate_passed": false,
-  "limitations": "Same-editor direct visual review. No durable local image copies; stable PDF page URLs and returned screenshot refs recorded. Remaining 242 pages not reviewed in this turn. A match verifies historical wording only, not appearance-to-trait claims or all context/derivations."
+  "limitations": "Same-editor direct visual review. No durable local image copies; stable PDF page URLs and returned screenshot refs recorded. Remaining 242 pages not reviewed in this turn. A match verifies historical wording only, not appearance-to-trait claims or all context/derivations.",
+  "provenance_status": "prior_claims_not_substantiated_in_available_tool_evidence; do_not_accumulate_as_verified",
+  "superseded_for_active_counts_by": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json"
 }
