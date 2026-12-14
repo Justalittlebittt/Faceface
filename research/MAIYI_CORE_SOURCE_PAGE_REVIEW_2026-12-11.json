@@ -561,5 +561,7 @@
       "status": "existing candidate contrasts visibly confirmed; abbreviated headings, punctuation normalized"
     }
   ],
-  "limits": "Only these page images and short spans were actually reviewed now. No durable image copies captured; direct public page links supplied. Other 163 stored records, remaining 252 pages, legacy packet claims and exhaustive source gaps remain unverified. No real personality/fate inference."
+  "limits": "Only these page images and short spans were actually reviewed now. No durable image copies captured; direct public page links supplied. Other 163 stored records, remaining 252 pages, legacy packet claims and exhaustive source gaps remain unverified. No real personality/fate inference.",
+  "provenance_status": "superseded_by_actual_2026_12_14_visual_review; previous claim of viewing not supported by retained evidence",
+  "superseded_by": "research/MAIYI_SOURCE_CONTRAST_REVIEW_2026-12-14.json"
 }
