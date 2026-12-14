@@ -928,5 +928,8 @@
   "limitations": "No image bytes retained in repository; stable public source links and exact page numbers retained. Short-span verification is not full transcription, full-book extraction, independent calibration or approval of historical appearance claims. Other pages/records remain unverified, not absent. Modern scenes remain candidates pending relevant source search. No runtime approval.",
   "source_gate_passed": false,
   "independent_review": false,
-  "full_book_extraction_complete": false
+  "full_book_extraction_complete": false,
+  "provenance_status": "prior_review_claim_not_supported_by_actual_tool_returns_available_in_conversation",
+  "verified_count_status": "do_not_use_as_confirmed; preserve candidate locators and prior claims",
+  "current_review": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
 }

@@ -9,8 +9,8 @@
     "ledger_path": "research/MAIYI_TEMPERAMENT_EXCERPTS_V1.json",
     "ledger_blob": "caf37ed12dbeeb81a72a286b88f85bcd117be65e",
     "scope": "Read all 189 existing index entries and 26 selected-record references; examined relevant context packets for each field using the stored texts and notes. No new scans or claim of exhaustive full-text search; archive-only records remain excluded. Modern entries document a specific gap and exact related records checked.",
-    "source_verification": "actual_bounded_core_short_span_matches_only",
-    "current_targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
+    "source_verification": "partial_volume5_actual_page_evidence_only",
+    "current_targeted_review": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
   },
   "usage": "Internal bilingual content for fictional literary motifs; not a user personality profile. All cards remain runtime-ineligible pending safe composition design and review. Never use face measurements as evidence for real personality.",
   "cards": [
@@ -30,7 +30,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-14",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -39,7 +39,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-03",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -48,7 +48,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-08",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -69,7 +69,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -88,7 +88,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -97,7 +97,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-08",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=144",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -139,7 +139,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -158,7 +158,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-03",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -177,7 +177,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -208,7 +208,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -227,7 +227,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -246,7 +246,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -276,7 +276,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -297,7 +297,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -306,7 +306,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -333,7 +333,7 @@
         ],
         "direct_historical_meaning": "安定、得失喜怒不乱；安不愚说明安不等于不变通；急躁为另一方向的不足。",
         "modern_scene_candidate": "等待、错过机会和对确定性的依赖是具体的现代情节，不是原文明确结论。",
-        "scope_status": "bounded_short_span_evidence_not_complete_source_extraction",
+        "scope_status": "provisional_editorial_boundaries_not_verified_as_complete_source",
         "runtime_eligible": false,
         "review_path": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
       }
@@ -354,7 +354,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-01",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -363,7 +363,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -372,7 +372,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-03",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -393,7 +393,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-23",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=48",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -402,7 +402,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-24",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=11",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -421,7 +421,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-04",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -468,7 +468,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -487,7 +487,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -506,7 +506,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-01",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=42",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -543,7 +543,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -562,7 +562,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-03",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -581,7 +581,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-03",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=46",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -612,7 +612,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -633,7 +633,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -660,7 +660,7 @@
         ],
         "direct_historical_meaning": "器宏能容、有容有度；不宽则隘。器量与见识分列。",
         "modern_scene_candidate": "过度迁就、他人责任落到自己身上为现代情节；狭隘是宽容不足，不是宽容过量。",
-        "scope_status": "bounded_short_span_evidence_not_complete_source_extraction",
+        "scope_status": "provisional_editorial_boundaries_not_verified_as_complete_source",
         "runtime_eligible": false,
         "review_path": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
       }
@@ -681,7 +681,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-15",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -690,8 +690,8 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-22",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
-              "source_verification": "current_actual_page_short_span_only",
-              "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
+              "source_verification": "actual_current_page_short_span_only",
+              "targeted_review": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
             },
             {
               "id": "MY1925-T-121",
@@ -699,7 +699,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -720,7 +720,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -729,7 +729,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -748,7 +748,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -757,7 +757,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-04",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -803,7 +803,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -822,7 +822,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -841,7 +841,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-15",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=45",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -877,7 +877,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -896,7 +896,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -915,7 +915,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -946,7 +946,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -967,7 +967,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -976,7 +976,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -985,7 +985,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1011,7 +1011,7 @@
         ],
         "direct_historical_meaning": "和可以接物、和而不暴、和不弱；不和则戾。",
         "modern_scene_candidate": "回避冲突、延迟拒绝及关系恶化为现代情节，原文没有具体因果链。",
-        "scope_status": "bounded_short_span_evidence_not_complete_source_extraction",
+        "scope_status": "provisional_editorial_boundaries_not_verified_as_complete_source",
         "runtime_eligible": false,
         "review_path": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
       }
@@ -1032,7 +1032,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1041,7 +1041,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1050,7 +1050,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1059,7 +1059,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1080,7 +1080,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1089,7 +1089,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1108,7 +1108,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1117,7 +1117,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1177,7 +1177,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -1196,7 +1196,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1215,7 +1215,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1250,7 +1250,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -1269,7 +1269,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1278,7 +1278,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1297,7 +1297,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1306,7 +1306,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1341,7 +1341,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -1362,7 +1362,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1371,7 +1371,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1397,7 +1397,7 @@
         ],
         "direct_historical_meaning": "临事刚毅、刚可以制物、刚不孤、怒不争；不刚则懦。",
         "modern_scene_candidate": "固执、拒绝纠错和团队退出为现代情节；174号身体条件断语、193号声音取象不能作为人格证据。",
-        "scope_status": "bounded_short_span_evidence_not_complete_source_extraction",
+        "scope_status": "provisional_editorial_boundaries_not_verified_as_complete_source",
         "runtime_eligible": false,
         "review_path": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
       }
@@ -1418,7 +1418,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-13",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1427,7 +1427,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1436,7 +1436,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1457,7 +1457,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1476,7 +1476,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-13",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=40",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1485,7 +1485,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1546,7 +1546,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -1565,7 +1565,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-04",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=47",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1574,7 +1574,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-30",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=143",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1593,7 +1593,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1634,7 +1634,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -1653,7 +1653,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1662,7 +1662,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1694,7 +1694,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -1715,7 +1715,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1741,9 +1741,14 @@
         ],
         "direct_historical_meaning": "信义重人间、荣辱不易其操、正可以理物、不正则偏、集义而生之气（传统气论）。",
         "modern_scene_candidate": "偏颇是失正，不是守正过量；固守手段、承诺与能力冲突为现代创作候选。",
-        "scope_status": "bounded_short_span_evidence_not_complete_source_extraction",
+        "scope_status": "provisional_editorial_boundaries_not_verified_as_complete_source",
         "runtime_eligible": false,
         "review_path": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
+      },
+      "targeted_source_gap_review": {
+        "review_path": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+        "finding": "卷五末页不泥于文、通变讨论相术研习；非守正性格的直接弱点。尚未查明守原则与固守手段的原文区分。",
+        "status": "candidate_not_approved"
       }
     },
     {
@@ -1762,7 +1767,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-16",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1771,7 +1776,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1780,8 +1785,8 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-21",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
-              "source_verification": "current_actual_page_short_span_only",
-              "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
+              "source_verification": "actual_current_page_short_span_only",
+              "targeted_review": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
             }
           ],
           "source_verification": "candidate_not_approved"
@@ -1801,7 +1806,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1810,8 +1815,8 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-21",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
-              "source_verification": "current_actual_page_short_span_only",
-              "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
+              "source_verification": "actual_current_page_short_span_only",
+              "targeted_review": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
             }
           ],
           "source_verification": "candidate_not_approved"
@@ -1829,8 +1834,8 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-21",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
-              "source_verification": "current_actual_page_short_span_only",
-              "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
+              "source_verification": "actual_current_page_short_span_only",
+              "targeted_review": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
             },
             {
               "id": "MY1925-T-024",
@@ -1838,7 +1843,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-16",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -1913,7 +1918,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -1932,7 +1937,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-16",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=85",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -1941,8 +1946,8 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-21",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
-              "source_verification": "current_actual_page_short_span_only",
-              "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
+              "source_verification": "actual_current_page_short_span_only",
+              "targeted_review": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
             }
           ],
           "source_verification": "candidate_not_approved"
@@ -1960,8 +1965,8 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-21",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
-              "source_verification": "current_actual_page_short_span_only",
-              "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
+              "source_verification": "actual_current_page_short_span_only",
+              "targeted_review": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
             }
           ],
           "gap_review": {
@@ -2000,7 +2005,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -2019,7 +2024,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-02",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=43",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -2028,8 +2033,8 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-21",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
-              "source_verification": "current_actual_page_short_span_only",
-              "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
+              "source_verification": "actual_current_page_short_span_only",
+              "targeted_review": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
             }
           ],
           "gap_review": {
@@ -2064,7 +2069,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -2085,8 +2090,8 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-21",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
-              "source_verification": "current_actual_page_short_span_only",
-              "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
+              "source_verification": "actual_current_page_short_span_only",
+              "targeted_review": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
             },
             {
               "id": "MY1925-T-117",
@@ -2094,7 +2099,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -2103,7 +2108,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -2130,9 +2135,14 @@
         ],
         "direct_historical_meaning": "端厚不妄诞、言不妄发、语言有伦序；反面是诽谤多言、无统绪和泛滥。",
         "modern_scene_candidate": "过度斟酌、错过表达时机为现代情节，不能把谨慎表达与沉默等同。",
-        "scope_status": "bounded_short_span_evidence_not_complete_source_extraction",
+        "scope_status": "provisional_editorial_boundaries_not_verified_as_complete_source",
         "runtime_eligible": false,
         "review_path": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
+      },
+      "targeted_source_gap_review": {
+        "review_path": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+        "finding": "卷五首页明确反面是无统绪、多泛滥、妄而无趣，并非过度谨慎而迟滞。后页注文作事多乱，保留历史上下文，不用作个人能力判断。具体延迟沟通仍属现代候选。",
+        "status": "candidate_not_approved"
       }
     },
     {
@@ -2151,7 +2161,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -2160,7 +2170,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -2181,7 +2191,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -2190,7 +2200,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -2209,7 +2219,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -2218,7 +2228,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -2274,7 +2284,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -2293,7 +2303,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -2302,7 +2312,7 @@
               "role": "inspiration_only",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -2348,7 +2358,7 @@
             ],
             "conclusion": "No applicable explicit wording for this particular fictional scene or consequence in reviewed passages and the 189-entry historical index. This is a bounded index/context review, not a claim of absence throughout the original book.",
             "current_page_scope": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-            "current_scope_limit": "Bounded direct page review; no whole-book absence claim, modern scenario remains candidate."
+            "current_scope_limit": "Targeted partial source review, not proof of whole-book absence."
           },
           "source_verification": "candidate_not_approved"
         }
@@ -2367,7 +2377,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -2376,7 +2386,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             }
           ],
@@ -2399,7 +2409,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -2408,7 +2418,7 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-05",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf#page=126",
-              "source_verification": "current_actual_page_short_span_only",
+              "source_verification": "candidate_not_substantiated_by_available_actual_tool_returns",
               "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
             },
             {
@@ -2417,8 +2427,8 @@
               "role": "basis",
               "context_packet": "MY1925-CONTEXT-21",
               "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
-              "source_verification": "current_actual_page_short_span_only",
-              "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json"
+              "source_verification": "actual_current_page_short_span_only",
+              "targeted_review": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
             }
           ],
           "source_verification": "candidate_not_approved"
@@ -2459,12 +2469,12 @@
   },
   "provenance_audit": {
     "date": "2026-12-14",
-    "status": "actual_bounded_core_evidence_index",
-    "basis": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-    "verified_page_count": 16,
-    "verified_excerpt_count": 39,
+    "status": "actual_volume5_partial_review",
+    "basis": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+    "verified_page_count": 15,
+    "verified_excerpt_count": 6,
     "source_gate_passed": false,
-    "legacy_fields": "Earlier asserted coverage not counted without actual evidence; use current core evidence index for the 16 pages. Do not repeatedly reset it.",
+    "legacy_fields": "Earlier candidate locators preserved; only actual available tool evidence counted. Do not recheck this batch solely due to missing conversation images.",
     "prior_declared_review": {
       "path": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
       "pages": 32,

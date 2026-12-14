@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-14",
+  "scope": "Actual web tool results in this turn only. New targets second scan 59,60,62–66,68,75–78; targeted verification of 57,58,111 for specific language and author-methodology passages because earlier assertions lack demonstrable original images. 15 distinct pages, 12 new targets relative to prior declared scope, 3 targeted integrity checks. No source-wide completion.",
+  "source_files": [
+    {
+      "file": 1,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NLC416-12jh002690-44091_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC1%E5%8D%B7.pdf",
+      "status": "PDF inaccessible via web open and original-file click; metadata accessible",
+      "actual_refs": [
+        "turn379295view0",
+        "turn194081view0",
+        "turn163223view0",
+        "turn127734view0"
+      ]
+    },
+    {
+      "file": 2,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf",
+      "status": "actual PDF returned 115 pages",
+      "actual_ref": "turn379295view1"
+    }
+  ],
+  "pages": [
+    {
+      "file": 2,
+      "pdf_index": 57,
+      "pdf_page": 58,
+      "printed_page": "卷五印刷1页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+      "actual_screenshot_ref": "turn163223view1",
+      "context": "正文言语多泛为人心事难明；左末注文论言语伦序、无统绪、泛滥；末接古代贫富断语，非真实人格证据。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 58,
+      "pdf_page": 59,
+      "printed_page": "卷五印刷2页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
+      "actual_screenshot_ref": "turn163223view2",
+      "context": "右首续注文语言泛泛作事多乱，次列正文容貌温和作事襟怀洒落，注文续；容貌条件及财寿断语只作历史资料。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 59,
+      "pdf_page": 60,
+      "printed_page": "卷五印刷3页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=60",
+      "actual_screenshot_ref": "turn433893view0",
+      "context": "日月角、眼形、鼻形、骨手及眉秀等相法断语；未见独立一般心性论述。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 60,
+      "pdf_page": 61,
+      "printed_page": "卷五印刷4页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=61",
+      "actual_screenshot_ref": "turn433893view1",
+      "context": "眉目神气、声音、肤色、形神与古代身份、祸福相关断语。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 62,
+      "pdf_page": 63,
+      "printed_page": "卷五印刷6页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=63",
+      "actual_screenshot_ref": "turn433893view2",
+      "context": "五行形局方法开端，木火水金土的身体形态及气色。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 63,
+      "pdf_page": 64,
+      "printed_page": "卷五印刷7页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=64",
+      "actual_screenshot_ref": "turn433893view3",
+      "context": "五行形局、相克及财贵传统解释，末列火形纯一不争不夺附五行条件。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 64,
+      "pdf_page": 65,
+      "printed_page": "卷五印刷8页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=65",
+      "actual_screenshot_ref": "turn433893view4",
+      "context": "五行配合及富贵、福寿断语；水形不争不夺附形局条件。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 65,
+      "pdf_page": 66,
+      "printed_page": "卷五印刷9页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=66",
+      "actual_screenshot_ref": "turn433893view5",
+      "context": "五行相配、气色与运限，额鼻相法。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 66,
+      "pdf_page": 67,
+      "printed_page": "卷五印刷10页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=67",
+      "actual_screenshot_ref": "turn194081view1",
+      "context": "承浆地阁、发际印堂、四强与三主，传统运限解释。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 68,
+      "pdf_page": 69,
+      "printed_page": "卷五印刷12页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=69",
+      "actual_screenshot_ref": "turn194081view2",
+      "context": "僧道形貌与古代地位、富贵断语。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 75,
+      "pdf_page": 76,
+      "printed_page": "卷五印刷19页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=76",
+      "actual_screenshot_ref": "turn194081view3",
+      "context": "银匙歌一类相法韵语，以面部部位、运限、贵贱吉凶为主。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 76,
+      "pdf_page": 77,
+      "printed_page": "卷五印刷20页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=77",
+      "actual_screenshot_ref": "turn194081view4",
+      "context": "承前相法歌诀，末起相形气色赋新增。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 77,
+      "pdf_page": 78,
+      "printed_page": "卷五印刷21页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=78",
+      "actual_screenshot_ref": "turn194081view5",
+      "context": "相形气色赋：三停、骨格、运限与宫位传统解释。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 78,
+      "pdf_page": 79,
+      "printed_page": "卷五印刷22页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=79",
+      "actual_screenshot_ref": "turn194081view6",
+      "context": "宫位、地域及年龄气色、吉凶传统解释，不作现实个人判断。",
+      "review": "visual_page_read_current_turn"
+    },
+    {
+      "file": 2,
+      "pdf_index": 111,
+      "pdf_page": 112,
+      "printed_page": "卷五印刷55页",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=112",
+      "actual_screenshot_ref": "turn163223view3",
+      "context": "末页作者相术学习与撰述语境，圆机不泥于文、通变自符于古；不能据此说守原则的人必然固执。",
+      "review": "visual_page_read_current_turn"
+    }
+  ],
+  "matched": [
+    {
+      "id": "MY1925-T-171",
+      "excerpt": "語言貴乎有倫序",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+      "actual_screenshot_ref": "turn163223view1",
+      "disposition": "historical_language_cultivation_candidate",
+      "status": "current_visible_short_span_match_punctuation_normalized",
+      "limits": "same-editor visual match, not independent collation"
+    },
+    {
+      "id": "MY1925-T-172",
+      "excerpt": "作事襟懷灑落",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
+      "actual_screenshot_ref": "turn163223view2",
+      "disposition": "historical_context_only",
+      "status": "current_visible_short_span_match_punctuation_normalized",
+      "limits": "same-editor visual match, not independent collation"
+    },
+    {
+      "id": "MY1925-T-173",
+      "excerpt": "乃襟懷灑落。有德之人也。",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
+      "actual_screenshot_ref": "turn163223view2",
+      "disposition": "historical_context_only",
+      "status": "current_visible_short_span_match_punctuation_normalized",
+      "limits": "same-editor visual match, not independent collation"
+    },
+    {
+      "id": "MY1925-T-185",
+      "excerpt": "圓機之士不泥於文。通變之才自符於古。",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=112",
+      "actual_screenshot_ref": "turn163223view3",
+      "disposition": "historical_context_only",
+      "status": "current_visible_short_span_match_punctuation_normalized",
+      "limits": "same-editor visual match, not independent collation"
+    },
+    {
+      "id": "MY1925-T-191",
+      "excerpt": "若言無統緒。語多泛濫者。必妄而無趣。",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+      "actual_screenshot_ref": "turn163223view1",
+      "disposition": "historical_language_cultivation_candidate",
+      "status": "current_visible_short_span_match_punctuation_normalized",
+      "limits": "same-editor visual match, not independent collation"
+    },
+    {
+      "id": "MY1925-T-192",
+      "excerpt": "語言泛泛。作事多亂。",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=59",
+      "actual_screenshot_ref": "turn163223view2",
+      "disposition": "historical_language_cultivation_candidate",
+      "status": "current_visible_short_span_match_punctuation_normalized",
+      "limits": "same-editor visual match, not independent collation"
+    }
+  ],
+  "transcription_corrections": [
+    {
+      "date": "2026-12-14",
+      "reason": "原页左末列末段字为趣，非益；圈点转写为现代标点。",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=58",
+      "actual_screenshot_ref": "turn163223view1"
+    }
+  ],
+  "findings": {
+    "T05": "卷五末页不泥于文、通变讨论相术研习；非守正性格的直接弱点。尚未查明守原则与固守手段的原文区分。",
+    "T06": "卷五首页明确反面是无统绪、多泛滥、妄而无趣，并非过度谨慎而迟滞。后页注文作事多乱，保留历史上下文，不用作个人能力判断。具体延迟沟通仍属现代候选。"
+  },
+  "counts": {
+    "actual_page_images": 15,
+    "new_target_pages": 12,
+    "targeted_integrity_checks": 3,
+    "matched_short_spans": 6,
+    "corrected_transcriptions": 1,
+    "new_excerpts": 0
+  },
+  "provenance": "Only refs listed here backed by actual current tool returns; earlier claimed screenshot refs are not themselves proof and must not be treated as verified. Preserve original candidate text and previous audit history; do not repeatedly reset or re-open pages actually confirmed here. A later reviewer can reopen stable page links for independent verification.",
+  "limitations": "No durable image copies, no exhaustive original source search or independent approval. First scan not accessible this turn. Remaining 253 pages not examined in this turn. Modern scenes remain provisional. No appearance-based personality or fate conclusions.",
+  "source_gate_passed": false,
+  "independent_review": false,
+  "full_book_extraction_complete": false
+}
