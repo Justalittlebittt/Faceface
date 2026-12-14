@@ -694,5 +694,7 @@
       "note": "藏与发的对举仍为候选，不扩大运行主题。"
     }
   ],
-  "limits": "18 pages in this turn, 34 previously registered spans and 3 newly recorded spans. Not comprehensive source extraction; 250 other scan pages not reviewed in this turn. Remaining gaps are not proof of absence; no runtime content approval. Prior 12-11 page-review assertions cannot be independently supported by retained evidence and are superseded for these actual source results."
+  "limits": "18 pages in this turn, 34 previously registered spans and 3 newly recorded spans. Not comprehensive source extraction; 250 other scan pages not reviewed in this turn. Remaining gaps are not proof of absence; no runtime content approval. Prior 12-11 page-review assertions cannot be independently supported by retained evidence and are superseded for these actual source results.",
+  "provenance_status": "earlier audit assertions not independently evidenced; the actual returned screenshots in successor review are the basis of current verification",
+  "superseded_by": "research/MAIYI_TARGETED_SOURCE_REVIEW_2026-12-14_B.json"
 }
