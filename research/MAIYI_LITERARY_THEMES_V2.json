@@ -1,0 +1,1657 @@
+{
+  "schema": "faceface-source-first-literary-theme-grouping-v2",
+  "date": "2026-12-15",
+  "input_commit": "c2ccf4cb7c0c363410266ebca46b1a124739a2d5",
+  "input_files": [
+    "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+    "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+    "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+    "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
+  ],
+  "prior_grouping": "research/MAIYI_LITERARY_THEMES_V1.json",
+  "scope": "Bounded editorial grouping of recorded original extracts and earlier retained volume-two audit entries; no new reading or independent collation claimed. Not an empirical personality taxonomy; no inference about photo holders.",
+  "method": "Read all passage text and context from the four source indexes. Derive semantic groups from direct cultivation clauses, not appearance conditions. Keep single-context reserve/expression distinct; keep discernment separate but held. Retain conditional and gender-norm passages as contextual archive, not personality evidence. Every quoted fragment checked for exact substring in the source index; this is not a new scan verification.",
+  "themes": [
+    {
+      "id": "T01",
+      "name": "安定自持",
+      "name_en": "Steadiness and self-possession",
+      "definition": "安神、心定、喜怒得失不能扰动；与急躁相对，并有安不愚的明确界限。",
+      "distinction": "内心稳定不同于行动刚毅、伦理操守或人际平和；不变通不是安的必然后果。",
+      "status": "working_group_for_card_development",
+      "evidence": [
+        {
+          "passage_id": "V1-S03",
+          "quote": "氣不安則神暴而不安",
+          "role": "deficit",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 40,
+              "printed_page": 26,
+              "section": "卷一·五形象說末／論形／論神"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S05",
+          "quote": "性不妄躁。喜怒不動其心",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 43,
+              "printed_page": 29,
+              "section": "卷一·論神有餘續／論形不足"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S05",
+          "quote": "萬態紛錯於前而心常一",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 43,
+              "printed_page": 29,
+              "section": "卷一·論神有餘續／論形不足"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S10",
+          "quote": "得失不足以暴其氣。喜怒不足以驚其神",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 46,
+              "printed_page": 32,
+              "section": "卷一·論聲末／論氣"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S15",
+          "quote": "小人多急躁。君子則寬舒",
+          "role": "historical_contrast",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 48,
+              "printed_page": 34,
+              "section": "卷一·論氣詩"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S19",
+          "quote": "安不愚。安者不搖動也。愚者不變通也",
+          "role": "boundary",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 126,
+              "printed_page": 26,
+              "section": "卷三·第一法相主神"
+            }
+          ],
+          "classification": "cultivation_text_in_shen_context"
+        },
+        {
+          "passage_id": "V1-S27",
+          "quote": "吾能自安。物不能擾",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 143,
+              "printed_page": 43,
+              "section": "卷三·總訣第五續"
+            },
+            {
+              "pdf_page": 144,
+              "printed_page": 44,
+              "section": "卷三·總訣第五續"
+            }
+          ],
+          "classification": "cultivation_text"
+        }
+      ],
+      "field_gap_for_next_stage": "具体迟疑、机会损失等不是这些原文给出的因果；下一阶段区分原文边界与现代情节。",
+      "runtime_eligible": false,
+      "source_gate_passed": false
+    },
+    {
+      "id": "T02",
+      "name": "宽容有度",
+      "name_en": "Breadth and measure",
+      "definition": "器宏能容、有容有度、宽可容物；狭隘是宽的不足。",
+      "distinction": "器量不同于见识和待人方式；宽容有度不证明宽容必然导致纵容。",
+      "status": "working_group_for_card_development",
+      "evidence": [
+        {
+          "passage_id": "V1-S04",
+          "quote": "器宏則能容而德乃大",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 42,
+              "printed_page": 28,
+              "section": "卷一·論神續／論形有餘／論神有餘"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S10",
+          "quote": "則於德為有容。於量為有度",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 46,
+              "printed_page": 32,
+              "section": "卷一·論聲末／論氣"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S12",
+          "quote": "其氣寬可以容物",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S12",
+          "quote": "不寬則隘",
+          "role": "deficit",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S16",
+          "quote": "虛受若重湖",
+          "role": "support",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 48,
+              "printed_page": 34,
+              "section": "卷一·論氣詩"
+            }
+          ],
+          "classification": "cultivation_text"
+        }
+      ],
+      "field_gap_for_next_stage": "宽的具体过量表现、责任边界仍需查找相关原文；V2-L06仅历史情境，不作为一般因果。",
+      "runtime_eligible": false,
+      "source_gate_passed": false
+    },
+    {
+      "id": "T03",
+      "name": "温和通达",
+      "name_en": "Harmony in dealing with others",
+      "definition": "和可以接物，和而不暴；和不弱，另有不和则戾。",
+      "distinction": "和是相接方式而非器量；不和与软弱为不同方向，不能把温和等同软弱。",
+      "status": "working_group_for_card_development",
+      "evidence": [
+        {
+          "passage_id": "V1-S07",
+          "quote": "氣和於外。然後可以接物",
+          "role": "voice_context_support",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 45,
+              "printed_page": 31,
+              "section": "卷一·論聲續"
+            }
+          ],
+          "classification": "cultivation_text_in_voice_context"
+        },
+        {
+          "passage_id": "V1-S12",
+          "quote": "和可以接物",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S12",
+          "quote": "不和則戾",
+          "role": "deficit",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S13",
+          "quote": "和而不暴",
+          "role": "boundary",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text_in_qi_context"
+        },
+        {
+          "passage_id": "V1-S22",
+          "quote": "和不弱。和者可親。弱者可狎",
+          "role": "boundary",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 126,
+              "printed_page": 26,
+              "section": "卷三·第一法相主神"
+            }
+          ],
+          "classification": "cultivation_text_in_shen_context"
+        }
+      ],
+      "field_gap_for_next_stage": "延迟拒绝、回避冲突等具体情节仍待字段检索；不得将困窘时的面容或未来贫富当人格证据。",
+      "runtime_eligible": false,
+      "source_gate_passed": false
+    },
+    {
+      "id": "T04",
+      "name": "刚毅有节",
+      "name_en": "Resolve with restraint",
+      "definition": "临事刚毅、刚可制物；不刚则懦，刚不孤、怒不争规定刚毅与愤怒的边界。",
+      "distinction": "果断不是心定本身；孤、争、懦不可合并为同一个负面性格。",
+      "status": "working_group_for_card_development",
+      "evidence": [
+        {
+          "passage_id": "V1-S05",
+          "quote": "臨事剛毅",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 43,
+              "printed_page": 29,
+              "section": "卷一·論神有餘續／論形不足"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S12",
+          "quote": "剛可以制物",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S12",
+          "quote": "不剛則懦",
+          "role": "deficit",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S23",
+          "quote": "怒不爭。怒者正氣也。爭者戾氣也",
+          "role": "boundary",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 126,
+              "printed_page": 26,
+              "section": "卷三·第一法相主神"
+            }
+          ],
+          "classification": "cultivation_text_in_shen_context"
+        },
+        {
+          "passage_id": "V1-S24",
+          "quote": "剛不孤。剛者可敬。孤者可惡",
+          "role": "boundary",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 126,
+              "printed_page": 26,
+              "section": "卷三·第一法相主神"
+            }
+          ],
+          "classification": "cultivation_text_in_shen_context"
+        },
+        {
+          "passage_id": "V1-S14",
+          "quote": "爭可欲之利。悻悻然戾其色。而暴其氣者",
+          "role": "situational_contrast",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        }
+      ],
+      "field_gap_for_next_stage": "古籍的争、孤边界已有依据；拒绝纠错、固执的现代具体因果仍不能视为明文。声相、肉形的柔刚不升级。",
+      "runtime_eligible": false,
+      "source_gate_passed": false
+    },
+    {
+      "id": "T05",
+      "name": "守正重义",
+      "name_en": "Integrity and principle",
+      "definition": "荣辱不易其操、正可以理物、集义养气；利益与修养的原书例证。",
+      "distinction": "操守与情绪稳定不同；偏是失正，不能直接等同坚持原则过度。",
+      "status": "working_group_for_card_development",
+      "evidence": [
+        {
+          "passage_id": "V1-S05",
+          "quote": "榮辱不易其操",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 43,
+              "printed_page": 29,
+              "section": "卷一·論神有餘續／論形不足"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S12",
+          "quote": "正可以理物",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S12",
+          "quote": "不正則偏",
+          "role": "deficit",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S14",
+          "quote": "孟子不願萬鍾之祿。能養氣者也",
+          "role": "historical_example",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S27",
+          "quote": "所養之氣。是集義而生之氣也",
+          "role": "cultivation_context",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 143,
+              "printed_page": 43,
+              "section": "卷三·總訣第五續"
+            },
+            {
+              "pdf_page": 144,
+              "printed_page": 44,
+              "section": "卷三·總訣第五續"
+            }
+          ],
+          "classification": "cultivation_text"
+        }
+      ],
+      "field_gap_for_next_stage": "具体承诺、守信行为和原则与方法的冲突尚需字段检索；五形土诗的信义只作条件史料，不泥于文是相术研习。",
+      "runtime_eligible": false,
+      "source_gate_passed": false
+    },
+    {
+      "id": "T06",
+      "name": "慎言有序",
+      "name_en": "Measured and ordered speech",
+      "definition": "不妄言、言语有伦序与先后，原书批评诽谤和表达泛滥、失序。",
+      "distinction": "言语的真实、条理与分寸不同于藏发的显隐；不妄言不等于沉默。",
+      "status": "working_group_for_card_development",
+      "evidence": [
+        {
+          "passage_id": "V1-S05",
+          "quote": "言不妄發",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 43,
+              "printed_page": 29,
+              "section": "卷一·論神有餘續／論形不足"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S08",
+          "quote": "言有先後之敘",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 45,
+              "printed_page": 31,
+              "section": "卷一·論聲續"
+            }
+          ],
+          "classification": "cultivation_text_in_voice_context"
+        },
+        {
+          "passage_id": "V1-S08",
+          "quote": "則其聲失先後之敘",
+          "role": "voice_context_deficit",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 45,
+              "printed_page": 31,
+              "section": "卷一·論聲續"
+            }
+          ],
+          "classification": "cultivation_text_in_voice_context"
+        },
+        {
+          "passage_id": "V1-S17",
+          "quote": "端厚不妄誕謂之口德。誹謗多言謂之口賊",
+          "role": "historical_contrast",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 85,
+              "printed_page": 37,
+              "section": "卷二·相口"
+            }
+          ],
+          "classification": "cultivation_text_in_mouth_context"
+        },
+        {
+          "passage_id": "MY1925-T-171",
+          "quote": "語言貴乎有倫序",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+          "scan_file": 2,
+          "locations": [
+            {
+              "pdf_page": 58,
+              "printed_page": null,
+              "section": null
+            }
+          ],
+          "classification": "historical_language_cultivation_candidate"
+        },
+        {
+          "passage_id": "MY1925-T-191",
+          "quote": "若言無統緒。語多泛濫者。必妄而無趣。",
+          "role": "deficit",
+          "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+          "scan_file": 2,
+          "locations": [
+            {
+              "pdf_page": 58,
+              "printed_page": null,
+              "section": null
+            }
+          ],
+          "classification": "historical_language_cultivation_candidate"
+        },
+        {
+          "passage_id": "MY1925-T-192",
+          "quote": "語言泛泛。作事多亂。",
+          "role": "historical_context_relation",
+          "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+          "scan_file": 2,
+          "locations": [
+            {
+              "pdf_page": 59,
+              "printed_page": null,
+              "section": null
+            }
+          ],
+          "classification": "historical_language_cultivation_candidate"
+        }
+      ],
+      "field_gap_for_next_stage": "原书对失序与妄言有明文；慎言过量导致沉默或失去机会仍是未证实的现代情节。",
+      "runtime_eligible": false,
+      "source_gate_passed": false
+    },
+    {
+      "id": "T07",
+      "name": "藏发有度",
+      "name_en": "Balance of reserve and expression",
+      "definition": "藏不晦、发不露，两个互补界定共同指向显隐分寸。",
+      "distinction": "不等于言语条理、内外向或心机；晦含古代神气概念，轻佻为原文明示边界。",
+      "status": "working_group_for_card_development",
+      "evidence": [
+        {
+          "passage_id": "V1-S18",
+          "quote": "藏不晦。藏者不露也。晦者無神也",
+          "role": "core_and_boundary",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 126,
+              "printed_page": 26,
+              "section": "卷三·第一法相主神"
+            }
+          ],
+          "classification": "cultivation_text_in_shen_context"
+        },
+        {
+          "passage_id": "V1-S20",
+          "quote": "發不露。發者發揚也。露者輕佻也",
+          "role": "core_and_boundary",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 126,
+              "printed_page": 26,
+              "section": "卷三·第一法相主神"
+            }
+          ],
+          "classification": "cultivation_text_in_shen_context"
+        }
+      ],
+      "field_gap_for_next_stage": "同一页两条互补定义足以区分文学主题，但跨情境行为、优势与负面后果尚需查证，不能据此猜测他人性格。",
+      "runtime_eligible": false,
+      "source_gate_passed": false
+    },
+    {
+      "id": "T08",
+      "name": "明识能晓",
+      "name_en": "Understanding and discernment",
+      "definition": "识高能晓，与器宏能容在原书并列，不应归入宽容。",
+      "distinction": "不把神气之清等同现代智力、洞察力或判断力；器浅识卑是合并反面，不能强拆为独立完整行为模型。",
+      "status": "held_distinct_semantic_candidate",
+      "evidence": [
+        {
+          "passage_id": "V1-S04",
+          "quote": "識高則能曉而心乃靈",
+          "role": "core",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 42,
+              "printed_page": 28,
+              "section": "卷一·論神續／論形有餘／論神有餘"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S04",
+          "quote": "器淺識卑",
+          "role": "combined_deficit_context",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 42,
+              "printed_page": 28,
+              "section": "卷一·論神續／論形有餘／論神有餘"
+            }
+          ],
+          "classification": "cultivation_text"
+        }
+      ],
+      "field_gap_for_next_stage": "单一段落；尚缺独立、直接的品性反面和处世论述。下一阶段先检查特定缺口，不能直接生成该底色的完整卡片。",
+      "runtime_eligible": false,
+      "source_gate_passed": false
+    }
+  ],
+  "shared_context": [
+    {
+      "id": "C01",
+      "name": "修养与伦理背景",
+      "evidence": [
+        {
+          "passage_id": "V1-S11",
+          "quote": "君子則善養其材。善御其德",
+          "role": "cultivation_context",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S27",
+          "quote": "所養之氣。是集義而生之氣也",
+          "role": "cultivation_context",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 143,
+              "printed_page": 43,
+              "section": "卷三·總訣第五續"
+            },
+            {
+              "pdf_page": 144,
+              "printed_page": 44,
+              "section": "卷三·總訣第五續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S25",
+          "quote": "俱好不如心好",
+          "role": "historical_methodology",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 130,
+              "printed_page": 30,
+              "section": "卷三·總訣第一續"
+            }
+          ],
+          "classification": "historical_methodology_context"
+        },
+        {
+          "passage_id": "V2-L07",
+          "quote": "其術有益於人。其報亦及乎己",
+          "role": "historical_ethics",
+          "source_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 2,
+          "locations": [
+            {
+              "pdf_page": 72,
+              "printed_page": 15,
+              "section": "卷五《神異賦》末注文"
+            }
+          ],
+          "classification": "historical_ethics_and_methodology_context"
+        },
+        {
+          "passage_id": "V2-S05",
+          "quote": "未觀形貌。先用心相。",
+          "role": "historical_ethics",
+          "source_file": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+          "scan_file": 2,
+          "locations": [
+            {
+              "pdf_page": 71,
+              "printed_page": 14,
+              "section": "卷五正文及注文"
+            }
+          ],
+          "classification": "historical_ethics_and_methodology_context"
+        }
+      ],
+      "note": "作为古籍修养思想和相术伦理背景，不单列性格、不采善恶报应。"
+    },
+    {
+      "id": "C02",
+      "name": "清与枯／清与浊",
+      "evidence": [
+        {
+          "passage_id": "V1-S12",
+          "quote": "清可以表物",
+          "role": "historical_qi_term",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S12",
+          "quote": "不清則濁",
+          "role": "historical_qi_term",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 47,
+              "printed_page": 33,
+              "section": "卷一·論氣續"
+            }
+          ],
+          "classification": "cultivation_text"
+        },
+        {
+          "passage_id": "V1-S21",
+          "quote": "清不枯。清者神足也",
+          "role": "historical_shen_term",
+          "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+          "scan_file": 1,
+          "locations": [
+            {
+              "pdf_page": 126,
+              "printed_page": 26,
+              "section": "卷三·第一法相主神"
+            }
+          ],
+          "classification": "historical_condition_context"
+        }
+      ],
+      "note": "保留独立历史语义，暂不转为现代性格，不并入明识。"
+    }
+  ],
+  "relationships": [
+    {
+      "themes": [
+        "T01",
+        "T04"
+      ],
+      "kind": "distinct",
+      "meaning": "心定与临事刚毅在同段并列，非必然共现。",
+      "passage_ids": [
+        "V1-S05"
+      ]
+    },
+    {
+      "themes": [
+        "T01",
+        "T05"
+      ],
+      "kind": "distinct",
+      "meaning": "喜怒不动与荣辱不易操分别讨论内在稳定和操守。",
+      "passage_ids": [
+        "V1-S05"
+      ]
+    },
+    {
+      "themes": [
+        "T01",
+        "T06"
+      ],
+      "kind": "contextual_relation",
+      "meaning": "论声有神气不安与表达失序的历史关系，不作为心理学因果。",
+      "passage_ids": [
+        "V1-S08"
+      ]
+    },
+    {
+      "themes": [
+        "T02",
+        "T03"
+      ],
+      "kind": "distinct",
+      "meaning": "容物与接物并列，器量与待人方式分开。",
+      "passage_ids": [
+        "V1-S12"
+      ]
+    },
+    {
+      "themes": [
+        "T02",
+        "T08"
+      ],
+      "kind": "distinct",
+      "meaning": "器宏能容与识高能晓并列。",
+      "passage_ids": [
+        "V1-S04"
+      ]
+    },
+    {
+      "themes": [
+        "T03",
+        "T04"
+      ],
+      "kind": "complement_with_boundary",
+      "meaning": "和不弱、刚不孤、怒不争构成文学上的互补边界，非互斥分类。",
+      "passage_ids": [
+        "V1-S22",
+        "V1-S23",
+        "V1-S24"
+      ]
+    },
+    {
+      "themes": [
+        "T06",
+        "T07"
+      ],
+      "kind": "distinct",
+      "meaning": "不妄言、有序与显隐适度分开，不推出少言。",
+      "passage_ids": [
+        "V1-S17",
+        "V1-S18",
+        "V1-S20",
+        "MY1925-T-171"
+      ]
+    }
+  ],
+  "passage_dispositions": [
+    {
+      "passage_id": "V1-S01",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S02",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S03",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text",
+      "linked_groups": [
+        "T01"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S04",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text",
+      "linked_groups": [
+        "T02",
+        "T08"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S05",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text",
+      "linked_groups": [
+        "T01",
+        "T04",
+        "T05",
+        "T06"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S06",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S07",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text_in_voice_context",
+      "linked_groups": [
+        "T03"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S08",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text_in_voice_context",
+      "linked_groups": [
+        "T06"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S09",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S10",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text",
+      "linked_groups": [
+        "T01",
+        "T02"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S11",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text",
+      "linked_groups": [
+        "C01"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S12",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text",
+      "linked_groups": [
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "C02"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S13",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text_in_qi_context",
+      "linked_groups": [
+        "T03"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S14",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text",
+      "linked_groups": [
+        "T04",
+        "T05"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S15",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text",
+      "linked_groups": [
+        "T01"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S16",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text",
+      "linked_groups": [
+        "T02"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S17",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text_in_mouth_context",
+      "linked_groups": [
+        "T06"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S18",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text_in_shen_context",
+      "linked_groups": [
+        "T07"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S19",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text_in_shen_context",
+      "linked_groups": [
+        "T01"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S20",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text_in_shen_context",
+      "linked_groups": [
+        "T07"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S21",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [
+        "C02"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S22",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text_in_shen_context",
+      "linked_groups": [
+        "T03"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S23",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text_in_shen_context",
+      "linked_groups": [
+        "T04"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S24",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text_in_shen_context",
+      "linked_groups": [
+        "T04"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S25",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_methodology_context",
+      "linked_groups": [
+        "C01"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S26",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S27",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "cultivation_text",
+      "linked_groups": [
+        "T01",
+        "T05",
+        "C01"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V1-S28",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S29",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "刚而倾、柔而滞（肉形条件）"
+    },
+    {
+      "passage_id": "V1-S30",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S31",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S32",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S33",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S34",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S35",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S36",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S37",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S38",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S39",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S40",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S41",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S42",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S43",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S44",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_methodology_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S45",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_methodology_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S46",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_methodology_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S47",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S48",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S49",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "多疑（回顾动作条件）"
+    },
+    {
+      "passage_id": "V1-S50",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "心疑志专（眼与言语动作条件）"
+    },
+    {
+      "passage_id": "V1-S51",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S52",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S53",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_gender_norm_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S54",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_gender_norm_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V1-S55",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_gender_norm_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "得意失意待人（历史女相伦理）"
+    },
+    {
+      "passage_id": "V1-S56",
+      "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_gender_norm_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V2-L01",
+      "source_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "是非言语与冲突（唇形条件）"
+    },
+    {
+      "passage_id": "V2-L02",
+      "source_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V2-L03",
+      "source_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V2-L04",
+      "source_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V2-L05",
+      "source_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_situational_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V2-L06",
+      "source_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_situational_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "困窘温和及量宽（相法贫富断语）"
+    },
+    {
+      "passage_id": "V2-L07",
+      "source_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_ethics_and_methodology_context",
+      "linked_groups": [
+        "C01"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "V2-L08",
+      "source_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "弄巧成拙（相法韵文）"
+    },
+    {
+      "passage_id": "V2-L09",
+      "source_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "好管他人事（相法韵文）"
+    },
+    {
+      "passage_id": "V2-L10",
+      "source_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "通变（眉形条件）"
+    },
+    {
+      "passage_id": "V2-L11",
+      "source_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V2-S01",
+      "source_file": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V2-S02",
+      "source_file": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V2-S03",
+      "source_file": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V2-S04",
+      "source_file": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+      "classification": "historical_condition_context",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "V2-S05",
+      "source_file": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+      "classification": "historical_ethics_and_methodology_context",
+      "linked_groups": [
+        "C01"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "MY1925-T-171",
+      "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+      "classification": "historical_language_cultivation_candidate",
+      "linked_groups": [
+        "T06"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "MY1925-T-172",
+      "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+      "classification": "historical_context_only",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "MY1925-T-173",
+      "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+      "classification": "historical_context_only",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "MY1925-T-185",
+      "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+      "classification": "historical_context_only",
+      "linked_groups": [],
+      "disposition": "retain_historical_context_no_new_group",
+      "note": "No independent general temperament theme established from this conditional, gender-norm, method, or other historical context."
+    },
+    {
+      "passage_id": "MY1925-T-191",
+      "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+      "classification": "historical_language_cultivation_candidate",
+      "linked_groups": [
+        "T06"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    },
+    {
+      "passage_id": "MY1925-T-192",
+      "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+      "classification": "historical_language_cultivation_candidate",
+      "linked_groups": [
+        "T06"
+      ],
+      "disposition": "grouped_or_shared_context",
+      "note": "Only the explicitly referenced semantic fragments are used; retain original context and limits."
+    }
+  ],
+  "counts": {
+    "source_passages": 78,
+    "accounted_passages": 78,
+    "working_groups": 7,
+    "held_semantic_candidates": 1,
+    "shared_context_groups": 2,
+    "unassigned_historical_passages": 51
+  },
+  "decisions": [
+    "Retain T01–T06 with source-index references instead of unsupported older provenance claims.",
+    "Promote T07 from held to working editorial group based on the retained original paired definitions; no runtime permission.",
+    "Create T08 as held independent semantic candidate only; do not merge traditional 清/枯 with discernment.",
+    "Do not promote 多疑、弄巧成拙、刚而倾、柔而滞 etc. from conditional historical contexts to standalone validated archetypes.",
+    "T05 title remains an editorial name; 信義 is contextual rather than a direct independent core passage; no general conclusion about promise-keeping yet."
+  ],
+  "limits": {
+    "independent_review": false,
+    "full_book_extraction_complete": false,
+    "source_gate_passed": false,
+    "card_fields_completed": false,
+    "runtime_eligible": false,
+    "user_acceptance": false,
+    "unread_scope": "Volume-one 82 pages not individually opened at same level; volume two not exhaustively collated. No claim of absence beyond searched scope.",
+    "modern_extensions": "None generated in this batch. Gaps listed for next field-specific source search."
+  }
+}
