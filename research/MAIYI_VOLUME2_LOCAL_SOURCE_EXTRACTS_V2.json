@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-15",
+  "source": {
+    "original_uploaded_file_id": "file_0000000018f08211b0286b367c3e1c71",
+    "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7",
+    "original_bytes": 2848645,
+    "pdf_pages": 115,
+    "expected_sha256_match": true,
+    "archive_library_path": "/Faceface-NLC44092-ce9020bb7d2e-exact.zip",
+    "library_file_id": "libfile_737c2c5f1e6081919a460d5c0cbe2117",
+    "backing_file_id": "file_00000000df9c8211b8b7a47a1156cc54",
+    "archive_bytes": 2774421,
+    "archive_sha256": "ded72c30827e677b85588e7b750877242071935705f6bc7cf9864a6ce4759e3e",
+    "member": "NLC44092-volume2.pdf",
+    "roundtrip": "actual files.materialize restore; CRC clean; recomputed identical ZIP and PDF hashes, bytes, 115 pages",
+    "colophon": {
+      "pdf_page": 114,
+      "render_file_id": "file_00000000b29481fab30354313d76f557",
+      "observed": "中華民國十四年十二月出版；校勘者江寧秦慎安；發行者文明書局。",
+      "date": "1925-12"
+    }
+  },
+  "pages": [
+    {
+      "pdf_page": 32,
+      "pdf_index": 31,
+      "printed_page": 31,
+      "section": "卷四《神異賦》",
+      "render_file_id": "file_00000000e20c822f93cc71f06a848138",
+      "inspection": "local_original_render_opened_this_turn"
+    },
+    {
+      "pdf_page": 36,
+      "pdf_index": 35,
+      "printed_page": 35,
+      "section": "卷四《神異賦》",
+      "render_file_id": "file_0000000080848211a7758b4ac3746791",
+      "inspection": "local_original_render_opened_this_turn"
+    },
+    {
+      "pdf_page": 38,
+      "pdf_index": 37,
+      "printed_page": 37,
+      "section": "卷四《神異賦》",
+      "render_file_id": "file_000000006ea481fa88870f9dd15c61de",
+      "inspection": "local_original_render_opened_this_turn"
+    },
+    {
+      "pdf_page": 42,
+      "pdf_index": 41,
+      "printed_page": 41,
+      "section": "卷四《神異賦》",
+      "render_file_id": "file_0000000033e081fa9aeda2d9b5d29e79",
+      "inspection": "local_original_render_opened_this_turn"
+    },
+    {
+      "pdf_page": 62,
+      "pdf_index": 61,
+      "printed_page": 5,
+      "section": "卷五正文及注文",
+      "render_file_id": "file_00000000f23c8211b3c52a2fac17eb49",
+      "inspection": "local_original_render_opened_this_turn"
+    },
+    {
+      "pdf_page": 72,
+      "pdf_index": 71,
+      "printed_page": 15,
+      "section": "卷五《神異賦》末注文",
+      "render_file_id": "file_0000000045708212bf033b540d5b8602",
+      "inspection": "local_original_render_opened_this_turn"
+    },
+    {
+      "pdf_page": 73,
+      "pdf_index": 72,
+      "printed_page": 16,
+      "section": "卷五《金鎖賦》",
+      "render_file_id": "file_000000008fe881fa95e7f21541ea0a0c",
+      "inspection": "local_original_render_opened_this_turn"
+    },
+    {
+      "pdf_page": 74,
+      "pdf_index": 73,
+      "printed_page": 17,
+      "section": "卷五《金鎖賦》末及《銀匙歌》起",
+      "render_file_id": "file_000000007ae0821182707441ecbcee14",
+      "inspection": "local_original_render_opened_this_turn"
+    },
+    {
+      "pdf_page": 75,
+      "pdf_index": 74,
+      "printed_page": 18,
+      "section": "卷五《銀匙歌》",
+      "render_file_id": "file_00000000ffa081f7b04f62493868efd4",
+      "inspection": "local_original_render_opened_this_turn"
+    }
+  ],
+  "passages": [
+    {
+      "id": "V2-L01",
+      "quote": "唇不蓋齒。好說是非之人也。豈不自招是非哉。",
+      "location": {
+        "pdf_page": 32,
+        "pdf_index": 31,
+        "printed_page": 31,
+        "section": "卷四《神異賦》",
+        "render_file_id": "file_00000000e20c822f93cc71f06a848138",
+        "inspection": "local_original_render_opened_this_turn"
+      },
+      "context": "注释紧接引是招非、两唇不遮牙齿。说是非及招是非是原书行为与后果描述，但不能采唇形与行为的关联。",
+      "classification": "historical_condition_context",
+      "modern_extension": null,
+      "runtime_eligible": false,
+      "verification": "same_editor_visual_transcription_from_exact_original; punctuation editorial",
+      "legacy_record_ids": [
+        "MY1925-T-150"
+      ]
+    },
+    {
+      "id": "V2-L02",
+      "quote": "胸堂上生毫者。其性褊急。",
+      "location": {
+        "pdf_page": 36,
+        "pdf_index": 35,
+        "printed_page": 35,
+        "section": "卷四《神異賦》",
+        "render_file_id": "file_0000000080848211a7758b4ac3746791",
+        "inspection": "local_original_render_opened_this_turn"
+      },
+      "context": "正文胸上生毫性非宽大，注释重复胸部条件。不得用于推断现实性格。",
+      "classification": "historical_condition_context",
+      "modern_extension": null,
+      "runtime_eligible": false,
+      "verification": "same_editor_visual_transcription_from_exact_original; punctuation editorial",
+      "legacy_record_ids": [
+        "MY1925-T-154"
+      ]
+    },
+    {
+      "id": "V2-L03",
+      "quote": "面目方正而有神氣者。終必穩重堅耐而吉。",
+      "location": {
+        "pdf_page": 38,
+        "pdf_index": 37,
+        "printed_page": 37,
+        "section": "卷四《神異賦》",
+        "render_file_id": "file_000000006ea481fa88870f9dd15c61de",
+        "inspection": "local_original_render_opened_this_turn"
+      },
+      "context": "正文方正神舒终须稳耐，注释附面部与神气条件及吉凶结论，仅保留历史语汇。",
+      "classification": "historical_condition_context",
+      "modern_extension": null,
+      "runtime_eligible": false,
+      "verification": "same_editor_visual_transcription_from_exact_original; punctuation editorial",
+      "legacy_record_ids": [
+        "MY1925-T-157"
+      ]
+    },
+    {
+      "id": "V2-L04",
+      "quote": "眼如雞目。性急難容。",
+      "location": {
+        "pdf_page": 42,
+        "pdf_index": 41,
+        "printed_page": 41,
+        "section": "卷四《神異賦》",
+        "render_file_id": "file_0000000033e081fa9aeda2d9b5d29e79",
+        "inspection": "local_original_render_opened_this_turn"
+      },
+      "context": "眼形条件及相法判辞；不据照片评价性急或器量。",
+      "classification": "historical_condition_context",
+      "modern_extension": null,
+      "runtime_eligible": false,
+      "verification": "same_editor_visual_transcription_from_exact_original; punctuation editorial",
+      "legacy_record_ids": [
+        "MY1925-T-159"
+      ]
+    },
+    {
+      "id": "V2-L05",
+      "quote": "利名得意之中。宜喜悅。而面容悽慘者。雖富而後貧。",
+      "location": {
+        "pdf_page": 62,
+        "pdf_index": 61,
+        "printed_page": 5,
+        "section": "卷五正文及注文",
+        "render_file_id": "file_00000000f23c8211b3c52a2fac17eb49",
+        "inspection": "local_original_render_opened_this_turn"
+      },
+      "context": "注文解释得意中面容悽慘先富後貧，保留原有贫富断语，不将情绪或财富结果用于现实人物。",
+      "classification": "historical_situational_context",
+      "modern_extension": null,
+      "runtime_eligible": false,
+      "verification": "same_editor_visual_transcription_from_exact_original; punctuation editorial",
+      "legacy_record_ids": [
+        "MY1925-T-205"
+      ]
+    },
+    {
+      "id": "V2-L06",
+      "quote": "若處困窮之間。不憂愁而反溫和者。必量寬。終必發。",
+      "location": {
+        "pdf_page": 62,
+        "pdf_index": 61,
+        "printed_page": 5,
+        "section": "卷五正文及注文",
+        "render_file_id": "file_00000000f23c8211b3c52a2fac17eb49",
+        "inspection": "local_original_render_opened_this_turn"
+      },
+      "context": "承前遭窘處顏貌溫和早窮晚發，书中有困境与温和、量宽并列。不能以情态判定真实人格或未来。",
+      "classification": "historical_situational_context",
+      "modern_extension": null,
+      "runtime_eligible": false,
+      "verification": "same_editor_visual_transcription_from_exact_original; punctuation editorial",
+      "legacy_record_ids": [
+        "MY1925-T-175"
+      ]
+    },
+    {
+      "id": "V2-L07",
+      "quote": "學相者。宜通此理。其術有益於人。其報亦及乎己。豈待來生哉。",
+      "location": {
+        "pdf_page": 72,
+        "pdf_index": 71,
+        "printed_page": 15,
+        "section": "卷五《神異賦》末注文",
+        "render_file_id": "file_0000000045708212bf033b540d5b8602",
+        "inspection": "local_original_render_opened_this_turn"
+      },
+      "context": "承相术的阴功与来生说，作者劝学相者使其术有益于人；属历史伦理和方法论。",
+      "classification": "historical_ethics_and_methodology_context",
+      "modern_extension": null,
+      "runtime_eligible": false,
+      "verification": "same_editor_visual_transcription_from_exact_original; punctuation editorial",
+      "legacy_record_ids": [
+        "MY1925-T-179"
+      ]
+    },
+    {
+      "id": "V2-L08",
+      "quote": "作事弄巧反成拙。",
+      "location": {
+        "pdf_page": 73,
+        "pdf_index": 72,
+        "printed_page": 16,
+        "section": "卷五《金鎖賦》",
+        "render_file_id": "file_000000008fe881fa95e7f21541ea0a0c",
+        "inspection": "local_original_render_opened_this_turn"
+      },
+      "context": "紧接六害眉心亲义绝等形貌相法韵文；可保存成语及历史语境，不能将外貌与行为相连。",
+      "classification": "historical_condition_context",
+      "modern_extension": null,
+      "runtime_eligible": false,
+      "verification": "same_editor_visual_transcription_from_exact_original; punctuation editorial",
+      "legacy_record_ids": [
+        "MY1925-T-180"
+      ]
+    },
+    {
+      "id": "V2-L09",
+      "quote": "愛管他人事掛懷。",
+      "location": {
+        "pdf_page": 73,
+        "pdf_index": 72,
+        "printed_page": 16,
+        "section": "卷五《金鎖賦》",
+        "render_file_id": "file_000000008fe881fa95e7f21541ea0a0c",
+        "inspection": "local_original_render_opened_this_turn"
+      },
+      "context": "前为眉交面黑神憔悴，后为冷眼见人笑等古代断语；条件不可省略为现实评价。",
+      "classification": "historical_condition_context",
+      "modern_extension": null,
+      "runtime_eligible": false,
+      "verification": "same_editor_visual_transcription_from_exact_original; punctuation editorial",
+      "legacy_record_ids": [
+        "MY1925-T-206"
+      ]
+    },
+    {
+      "id": "V2-L10",
+      "quote": "眉高性巧能通變。",
+      "location": {
+        "pdf_page": 74,
+        "pdf_index": 73,
+        "printed_page": 17,
+        "section": "卷五《金鎖賦》末及《銀匙歌》起",
+        "render_file_id": "file_000000007ae0821182707441ecbcee14",
+        "inspection": "local_original_render_opened_this_turn"
+      },
+      "context": "在眉形、性巧及宫廷、财寿相法韵文中，不用眉形推断能力。",
+      "classification": "historical_condition_context",
+      "modern_extension": null,
+      "runtime_eligible": false,
+      "verification": "same_editor_visual_transcription_from_exact_original; punctuation editorial",
+      "legacy_record_ids": [
+        "MY1925-T-182"
+      ]
+    },
+    {
+      "id": "V2-L11",
+      "quote": "眼兒帶秀心中巧。不讀詩書也可人。手作百般人可愛。",
+      "location": {
+        "pdf_page": 75,
+        "pdf_index": 74,
+        "printed_page": 18,
+        "section": "卷五《銀匙歌》",
+        "render_file_id": "file_00000000ffa081f7b04f62493868efd4",
+        "inspection": "local_original_render_opened_this_turn"
+      },
+      "context": "原书将眼形与心巧、手作及相法吉凶连写，仅历史词汇。",
+      "classification": "historical_condition_context",
+      "modern_extension": null,
+      "runtime_eligible": false,
+      "verification": "same_editor_visual_transcription_from_exact_original; punctuation editorial",
+      "legacy_record_ids": [
+        "MY1925-T-207"
+      ]
+    }
+  ],
+  "prior_review_refs": [
+    "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+    "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
+  ],
+  "volume1_index": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+  "scope": {
+    "status": "targeted_extraction_closed_at_editorial_scope_not_full_book_verification",
+    "overview": "Supplied attachment shows all 115 rendered pages. Section-level screening: 2–57 volume four Shenyifu with conditional appearance/fortune commentary; 58–73 volume five commentary with conduct and author-methodology passages; 73–77 Jin suo fu and Yin shi ge mostly conditional verse; 77–111 Xingqi se fu and upper/middle/lower region fortune and complexion material; 112 author closing verses; 113–115 illustration, colophon and end mark. Prior detailed evidence retained, not reread. Eight new detailed local pages actually opened, distinct from earlier 18 recorded pages. Overview is not exhaustive character reading. Previously unsuccessful targets 68 and 70 visible in uploaded preview as monk/Daoist historical appearance descriptions; no new exact transcriptions asserted. Other pages not individually collated; no claim of absence.",
+    "remaining": "No independent collation. Exact transcriptions restricted to selected readable spans. Untouched legacy records remain candidates. Modern weaknesses e.g. hesitation from careful speech or inflexible methods not established by targeted original passages, no whole-book absence assertion.",
+    "editorial_decision": "Close bounded source extraction for current iteration; next derive themes from actual retained passages, without fixed count or personality mapping. Reopen a specific page only for actual content gap or transcription ambiguity. Do not assert full original scan verification or source gate success."
+  },
+  "counts": {
+    "new_local_pages": 9,
+    "new_contextual_passages": 11,
+    "linked_legacy_short_spans": 8,
+    "new_ledger_records": 3
+  },
+  "independent_review": false,
+  "full_book_extraction_complete": false,
+  "source_gate_passed": false
+}

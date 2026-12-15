@@ -36,7 +36,8 @@
     "2026-12-14：本轮真正取得两册PDF及16张实际返回截图，核对26条核心候选与13条同页既有短句。固定证据索引 research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json；旧未证实阅图声明不累计，已完成本次目标核验不因后续缺少会话图片而清零。",
     "2026-12-14：真实工具返回下册15页，原页核对6条、纠正191号無益为無趣；第一册直连与馆藏原文件点击失败。先前原页核验声称未由可用实际工具返回证实，不累计；本次记录固定保留。",
     "2026-12-14：从已保存精确原件本地读取16页，形成28个按章节保留上下文的原文段，新增196–199四条，非底色归并。此次核验依据为实际本地原始字节及已打开图像；不将以前的阅图声明自动升级。",
-    "2026-12-15：直接从固定原件读取新增55页（个别高清图与带页码拼图均实际打开），新增28段原文语境、5条历史短句；对应旧摘录以实际文字和页码匹配为限。第一册直接心性定向范围收敛，未逐字查阅的82页保留为未核，不再无目标扩页。第二册剩余定向缺口未完。"
+    "2026-12-15：直接从固定原件读取新增55页（个别高清图与带页码拼图均实际打开），新增28段原文语境、5条历史短句；对应旧摘录以实际文字和页码匹配为限。第一册直接心性定向范围收敛，未逐字查阅的82页保留为未核，不再无目标扩页。第二册剩余定向缺口未完。",
+    "2026-12-15：下册原件留存及回读实算哈希通过；版权页明确民国十四年十二月出版。8张新目标页高清阅读，原文与条件上下文见 research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json。两册本轮定向提取收敛，未读及未逐字核验部分保持候选；不宣布全书核验或门禁通过。"
   ],
   "records": [
     {
@@ -3299,11 +3300,14 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
       "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "source_extract_id": "V2-L01",
+      "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7"
     },
     {
       "id": "MY1925-T-151",
@@ -3395,11 +3399,14 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
       "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "source_extract_id": "V2-L02",
+      "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7"
     },
     {
       "id": "MY1925-T-155",
@@ -3467,11 +3474,14 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-19",
       "literary_reference_disposition": "archive_historical_conditional_only",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "source_extract_id": "V2-L03",
+      "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7"
     },
     {
       "id": "MY1925-T-158",
@@ -3515,11 +3525,14 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "archive_historical_conditional_only",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
       "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "source_extract_id": "V2-L04",
+      "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7"
     },
     {
       "id": "MY1925-T-160",
@@ -3900,11 +3913,14 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-09",
       "literary_reference_disposition": "historical_context_or_condition_only",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_CORE_SOURCE_EVIDENCE_2026-12-14.json",
-      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent"
+      "previous_recorded_source_review": "actual_current_tool_returned_short_span_match_not_independent",
+      "source_extract_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "source_extract_id": "V2-L06",
+      "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7"
     },
     {
       "id": "MY1925-T-176",
@@ -3998,11 +4014,14 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-27",
       "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "source_extract_id": "V2-L07",
+      "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7"
     },
     {
       "id": "MY1925-T-180",
@@ -4022,11 +4041,14 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-28",
       "literary_reference_disposition": "archive_historical_conditional_only",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "source_extract_id": "V2-L08",
+      "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7"
     },
     {
       "id": "MY1925-T-181",
@@ -4070,11 +4092,14 @@
       "use": "internal historical research only; no personal inference, no executable mapping",
       "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
       "legacy_unverified_source_review": "current_visual_short_span_match_not_independent",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "source_extract_id": "V2-L10",
+      "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7"
     },
     {
       "id": "MY1925-T-183",
@@ -4549,11 +4574,68 @@
       "source_extract_id": "V1-S56",
       "source_extract_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
       "original_sha256": "466adfaba96be3ba63cab4784b97dd04d1a7e86950601073e27aa6bdffbcc649"
+    },
+    {
+      "id": "MY1925-T-205",
+      "scan_file": 2,
+      "pdf_index": 61,
+      "printed_page": 5,
+      "volume": "卷五",
+      "section": "卷五正文及注文",
+      "excerpt": "利名得意之中。宜喜悅。而面容悽慘者。雖富而後貧。",
+      "literal_topic": "historical contextual passage",
+      "context_note": "注文解释得意中面容悽慘先富後貧，保留原有贫富断语，不将情绪或财富结果用于现实人物。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=62",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
+      "source_gate_passed": false,
+      "literary_reference_disposition": "internal_historical_context_candidate_not_approved",
+      "source_extract_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "source_extract_id": "V2-L05",
+      "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7"
+    },
+    {
+      "id": "MY1925-T-206",
+      "scan_file": 2,
+      "pdf_index": 72,
+      "printed_page": 16,
+      "volume": "卷五",
+      "section": "卷五《金鎖賦》",
+      "excerpt": "愛管他人事掛懷。",
+      "literal_topic": "historical contextual passage",
+      "context_note": "前为眉交面黑神憔悴，后为冷眼见人笑等古代断语；条件不可省略为现实评价。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=73",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
+      "source_gate_passed": false,
+      "literary_reference_disposition": "internal_historical_context_candidate_not_approved",
+      "source_extract_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "source_extract_id": "V2-L09",
+      "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7"
+    },
+    {
+      "id": "MY1925-T-207",
+      "scan_file": 2,
+      "pdf_index": 74,
+      "printed_page": 18,
+      "volume": "卷五",
+      "section": "卷五《銀匙歌》",
+      "excerpt": "眼兒帶秀心中巧。不讀詩書也可人。手作百般人可愛。",
+      "literal_topic": "historical contextual passage",
+      "context_note": "原书将眼形与心巧、手作及相法吉凶连写，仅历史词汇。",
+      "status": "historical_only",
+      "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=75",
+      "source_review": "actual_local_hash_matched_original_visual_transcription_not_independent",
+      "source_gate_passed": false,
+      "literary_reference_disposition": "internal_historical_context_candidate_not_approved",
+      "source_extract_file": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+      "source_extract_id": "V2-L11",
+      "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7"
     }
   ],
   "counts": {
     "pages_read": null,
-    "excerpt_records": 204,
+    "excerpt_records": 207,
     "context_pending": null,
     "remaining_in_this_pdf": null,
     "pending_new_candidates": null,
@@ -6329,7 +6411,10 @@
       "MY1925-T-170",
       "MY1925-T-178"
     ],
-    "scope_complete": false,
-    "independent_review": false
+    "scope_complete": true,
+    "independent_review": false,
+    "local_original_index": "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+    "original_sha256": "ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7",
+    "full_book_extraction_complete": false
   }
 }
