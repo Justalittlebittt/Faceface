@@ -1,7 +1,7 @@
 # Faceface 当前交接
 2026-12-15 / REPORT_QUALITY。唯一任务入口；产品及验收标准：product/REPORT_CONTRACT.md。
 ## 已验证成果及证据
-两册固定原件均已留存。第一册 /Faceface-NLC44091-466adfaba96b-exact.zip（libfile_9a4bd404c5c48191ae929f6aab0e6e02），原文索引 research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json（56段定向提取）。本轮用户上传第二册，实算 SHA-256 ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7 与固定历史值相同，2848645字节、115页；个人文件库 /Faceface-NLC44092-ce9020bb7d2e-exact.zip（libfile_737c2c5f1e6081919a460d5c0cbe2117），实际回读压缩包、CRC及PDF哈希页数一致。PDF114页版权页实见民国十四年十二月出版、江宁秦慎安校勘、文明书局发行。第二册 research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json 保存8张新目标高清实读页、11段上下文及原件证据；与此前两批18页登记范围无重叠，旧记录保留，不重新宣称核验。卷五困穷温和、争利得意情态，卷四稳重坚耐与是非等保留原有条件及吉凶语境；无现代引申。依据上传图页章节总览及本次详细抽取，结束当前两册定向提取范围，不等于全书逐字校勘完成。 
+两册固定原件均已留存。第一册 /Faceface-NLC44091-466adfaba96b-exact.zip（libfile_9a4bd404c5c48191ae929f6aab0e6e02），原文索引 research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json（56段定向提取）。本轮用户上传第二册，实算 SHA-256 ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7 与固定历史值相同，2848645字节、115页；个人文件库 /Faceface-NLC44092-ce9020bb7d2e-exact.zip（libfile_737c2c5f1e6081919a460d5c0cbe2117），实际回读压缩包、CRC及PDF哈希页数一致。PDF114页版权页实见民国十四年十二月出版、江宁秦慎安校勘、文明书局发行。第二册 research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json 保存9张新目标高清实读页、11段上下文及原件证据；与此前两批18页登记范围无重叠，旧记录保留，不重新宣称核验。卷五困穷温和、利名得意情态，卷四稳重坚耐与是非等保留原有条件及吉凶语境；无现代引申。依据上传图页章节总览及本次详细抽取，结束当前两册定向提取范围，不等于全书逐字校勘完成。 
 ## 当前阻碍
 原件获取已无障碍；尚未完成独立校勘、底色归并、结构化卡及实际双语报告验收。第一册82页未逐页高清查阅，第二册未逐字校勘的范围保留未知；旧未证实摘录不升级。现有证据足以进入有界的编辑归并工作，不声称全书无其他论述。未改V3、相机、白雾、布局、运行代码、门禁或审批。
 ## 唯一下一项交付
