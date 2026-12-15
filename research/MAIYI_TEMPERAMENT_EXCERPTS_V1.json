@@ -3051,13 +3051,15 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "literary_reference_disposition": "archive_historical_conditional_only",
+      "literary_reference_disposition": "historical_context_only_no_runtime_mapping",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_current_web_page_short_span_match_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
       "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+      "source_extract_id": "V2-S01"
     },
     {
       "id": "MY1925-T-141",
@@ -3075,13 +3077,15 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "literary_reference_disposition": "archive_historical_conditional_only",
+      "literary_reference_disposition": "historical_context_only_no_runtime_mapping",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_current_web_page_short_span_match_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
       "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+      "source_extract_id": "V2-S02"
     },
     {
       "id": "MY1925-T-142",
@@ -3099,13 +3103,15 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "literary_reference_disposition": "archive_historical_conditional_only",
+      "literary_reference_disposition": "historical_context_only_no_runtime_mapping",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_current_web_page_short_span_match_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
       "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+      "source_extract_id": "V2-S03"
     },
     {
       "id": "MY1925-T-143",
@@ -3747,13 +3753,15 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=56",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "literary_reference_disposition": "archive_historical_conditional_only",
+      "literary_reference_disposition": "historical_context_only_no_runtime_mapping",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_current_web_page_short_span_match_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
       "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+      "source_extract_id": "V2-S04"
     },
     {
       "id": "MY1925-T-170",
@@ -3771,13 +3779,15 @@
       "status": "historical_only",
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=56",
       "use": "internal historical research only; no personal inference, no executable mapping",
-      "literary_reference_disposition": "archive_historical_conditional_only",
+      "literary_reference_disposition": "historical_context_only_no_runtime_mapping",
       "selection_note": "按现存摘录及章节/上下文索引筛选，未在本批逐条复读；不视为校勘通过。以形貌条件、历史断语、片段或重复材料为主，当前不纳入文学主题输入；可按新证据重新开启。",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "source_review": "actual_current_web_page_short_span_match_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_VOLUME4_5_REVIEW_2026-12-14_C.json",
       "legacy_unverified_source_review": "actual_returned_page_short_span_match_not_independent",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+      "source_extract_id": "V2-S04"
     },
     {
       "id": "MY1925-T-171",
@@ -3961,12 +3971,14 @@
       "source_locator": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=71",
       "use": "internal historical research only; no personal inference, no executable mapping",
       "context_packet_id": "MY1925-CONTEXT-10",
-      "literary_reference_disposition": "historical_context_only_or_context_sensitive_not_approved",
-      "source_review": "candidate_prior_review_not_substantiated_by_available_actual_tool_returns",
+      "literary_reference_disposition": "historical_context_only_no_runtime_mapping",
+      "source_review": "actual_current_web_page_short_span_match_not_independent",
       "legacy_unverified_source_review": "same_editor_scan_reread_2026-12-10_not_independent",
       "source_gate_passed": false,
       "targeted_review": "research/MAIYI_DIRECT_CULTIVATION_REVIEW_2026-12-14_D.json",
-      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index"
+      "previous_recorded_source_review": "not_substantiated_by_current_verified_evidence_index",
+      "source_extract_file": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+      "source_extract_id": "V2-S05"
     },
     {
       "id": "MY1925-T-179",
@@ -6301,5 +6313,23 @@
       "exceptions": []
     },
     "volume1_direct_cultivation_targeted_screening_complete": true
+  },
+  "volume2_targeted_source_extraction": {
+    "path": "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+    "actual_new_pages": [
+      5,
+      55,
+      70
+    ],
+    "matched_short_spans": [
+      "MY1925-T-140",
+      "MY1925-T-141",
+      "MY1925-T-142",
+      "MY1925-T-169",
+      "MY1925-T-170",
+      "MY1925-T-178"
+    ],
+    "scope_complete": false,
+    "independent_review": false
   }
 }

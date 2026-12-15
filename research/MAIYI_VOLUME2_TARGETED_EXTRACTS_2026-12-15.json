@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-15",
+  "source": {
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf",
+    "opened_pdf_ref": "turn138137view0",
+    "reported_pdf_pages": 115,
+    "original_bytes_retained": false,
+    "sha256_not_recomputed": true
+  },
+  "prior_review": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+  "first_volume_index": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+  "pages": [
+    {
+      "pdf_index": 5,
+      "printed_page": 5,
+      "section": "卷四《麻衣先生石室神異賦》",
+      "ref": "turn606151view0",
+      "context": "正视、斜视、冷笑条件与传统品性判断；143号所在句在本页未结束，不核验。",
+      "pdf_page": 6,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
+      "status": "actual_web_screenshot_image_returned_and_read"
+    },
+    {
+      "pdf_index": 55,
+      "printed_page": 55,
+      "section": "卷四《麻衣先生石室神異賦》",
+      "ref": "turn606151view3",
+      "context": "形骸局促、气宇轩昂及注文局量对照，同时附传统吉凶判断。",
+      "pdf_page": 56,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=56",
+      "status": "actual_web_screenshot_image_returned_and_read"
+    },
+    {
+      "pdf_index": 70,
+      "printed_page": 14,
+      "section": "卷五正文及注文",
+      "ref": "turn602596view1",
+      "context": "僧道与俗人相法后讨论前生善恶报应、心相及裴度画像，非经验证的人格结论。",
+      "pdf_page": 71,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=71",
+      "status": "actual_web_screenshot_image_returned_and_read"
+    }
+  ],
+  "passages": [
+    {
+      "id": "V2-S01",
+      "quote": "視瞻平正。為人剛介心平。",
+      "legacy_record_ids": [
+        "MY1925-T-140"
+      ],
+      "location": {
+        "pdf_index": 5,
+        "printed_page": 5,
+        "section": "卷四《麻衣先生石室神異賦》",
+        "ref": "turn606151view0",
+        "context": "正视、斜视、冷笑条件与传统品性判断；143号所在句在本页未结束，不核验。",
+        "pdf_page": 6,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
+        "status": "actual_web_screenshot_image_returned_and_read"
+      },
+      "context": "正文视瞻条件，不能由眼神推断真实性格。",
+      "classification": "historical_condition_context",
+      "verification": "same_editor_visual_reading_of_actual_web_page_image; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V2-S02",
+      "quote": "正視者心地坦直志氣剛介。",
+      "legacy_record_ids": [
+        "MY1925-T-141"
+      ],
+      "location": {
+        "pdf_index": 5,
+        "printed_page": 5,
+        "section": "卷四《麻衣先生石室神異賦》",
+        "ref": "turn606151view0",
+        "context": "正视、斜视、冷笑条件与传统品性判断；143号所在句在本页未结束，不核验。",
+        "pdf_page": 6,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
+        "status": "actual_web_screenshot_image_returned_and_read"
+      },
+      "context": "注文解释正视条件，前句为斜视贬抑断语；不去除条件用于个人评价。",
+      "classification": "historical_condition_context",
+      "verification": "same_editor_visual_reading_of_actual_web_page_image; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V2-S03",
+      "quote": "冷笑無情作事機深內重。",
+      "legacy_record_ids": [
+        "MY1925-T-142"
+      ],
+      "location": {
+        "pdf_index": 5,
+        "printed_page": 5,
+        "section": "卷四《麻衣先生石室神異賦》",
+        "ref": "turn606151view0",
+        "context": "正视、斜视、冷笑条件与传统品性判断；143号所在句在本页未结束，不核验。",
+        "pdf_page": 6,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=6",
+        "status": "actual_web_screenshot_image_returned_and_read"
+      },
+      "context": "正文冷笑条件，注文续页；只存历史性情词汇。",
+      "classification": "historical_condition_context",
+      "verification": "same_editor_visual_reading_of_actual_web_page_image; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V2-S04",
+      "quote": "體貌拘縮者。作為必不寬。局量高大者。無往而不利。",
+      "legacy_record_ids": [
+        "MY1925-T-169",
+        "MY1925-T-170"
+      ],
+      "location": {
+        "pdf_index": 55,
+        "printed_page": 55,
+        "section": "卷四《麻衣先生石室神異賦》",
+        "ref": "turn606151view3",
+        "context": "形骸局促、气宇轩昂及注文局量对照，同时附传统吉凶判断。",
+        "pdf_page": 56,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=56",
+        "status": "actual_web_screenshot_image_returned_and_read"
+      },
+      "context": "注文承形骸局促与气宇轩昂，后半有古代吉凶论；不采用身体—品性关系或结果推断。",
+      "classification": "historical_condition_context",
+      "verification": "same_editor_visual_reading_of_actual_web_page_image; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    },
+    {
+      "id": "V2-S05",
+      "quote": "未觀形貌。先用心相。",
+      "legacy_record_ids": [
+        "MY1925-T-178"
+      ],
+      "location": {
+        "pdf_index": 70,
+        "printed_page": 14,
+        "section": "卷五正文及注文",
+        "ref": "turn602596view1",
+        "context": "僧道与俗人相法后讨论前生善恶报应、心相及裴度画像，非经验证的人格结论。",
+        "pdf_page": 71,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC416-12jh002690-44092_%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95_%E7%AC%AC2%E5%8D%B7.pdf#page=71",
+        "status": "actual_web_screenshot_image_returned_and_read"
+      },
+      "context": "前文将人生富贵贫穷归于前生善恶，注文又论善恶祸殃与心田；只作历史心相思想，不视为一般心理学命题。",
+      "classification": "historical_ethics_and_methodology_context",
+      "verification": "same_editor_visual_reading_of_actual_web_page_image; punctuation editorial",
+      "modern_extension": null,
+      "runtime_eligible": false
+    }
+  ],
+  "matched": [
+    "MY1925-T-140",
+    "MY1925-T-141",
+    "MY1925-T-142",
+    "MY1925-T-169",
+    "MY1925-T-170",
+    "MY1925-T-178"
+  ],
+  "exceptions": [],
+  "failed_screenshot_attempts": [
+    {
+      "pdf_index": 61,
+      "ref": "turn602596view0",
+      "reason": "URL is not accessible via this tool; no image returned"
+    },
+    {
+      "pdf_index": 71,
+      "ref": "turn602596view2",
+      "reason": "URL is not accessible via this tool; no image returned"
+    },
+    {
+      "pdf_index": 72,
+      "ref": "turn602596view3",
+      "reason": "URL is not accessible via this tool; no image returned"
+    },
+    {
+      "pdf_index": 73,
+      "ref": "turn602596view4",
+      "reason": "URL is not accessible via this tool; no image returned"
+    },
+    {
+      "pdf_index": 31,
+      "ref": "turn606151view1",
+      "reason": "URL is not accessible via this tool; no image returned"
+    },
+    {
+      "pdf_index": 37,
+      "ref": "turn606151view2",
+      "reason": "URL is not accessible via this tool; no image returned"
+    },
+    {
+      "pdf_index": 67,
+      "ref": "turn606151view4",
+      "reason": "URL is not accessible via this tool; no image returned"
+    },
+    {
+      "pdf_index": 69,
+      "ref": "turn606151view5",
+      "reason": "URL is not accessible via this tool; no image returned"
+    }
+  ],
+  "acquisition": {
+    "local_container": "No volume-two original found in /mnt/data listing and search; curl exit 6 Could not resolve host: upload.wikimedia.org",
+    "file_library": "Exact title searches returned only project notes and 23-page Luckclub edition; no NLC44092 original"
+  },
+  "scope": "New targeted pages only, no overlap with previous volume-two audit's 15 recorded pages. Eleven requests, three actual page images, eight failures. No new independent theme or modern extension. Existing first-volume extraction and prior volume-two records not reset.",
+  "status": "blocked_partial_extraction",
+  "next": "Obtain exact second-volume scan (NLC44092), verify original bytes against historically pinned SHA-256 ce9020bb7d2e404f16689519c0c33df3525e3131b980b02344ed9ed967303ef7, retain using verified ZIP round-trip method; then inspect remaining high-value passages without rereading confirmed pages.",
+  "independent_review": false,
+  "full_book_extraction_complete": false,
+  "source_gate_passed": false
+}
