@@ -1,0 +1,35 @@
+{
+  "schema": "faceface-oracle-style-reference-v1",
+  "scope": "T01 literary style reference only; not full-site or release approval",
+  "approved_theme": "T01",
+  "approved_revision": "silence_motive_oracle_voice_v3_user_review_pending",
+  "approved_runtime_commit": "32d1da0a2034213c68315831de54e33966a4ef8b",
+  "actual_export_evidence": "research/ORACLE_NARRATIVE_PILOT_V3_ACTUAL_EXPORT_2026-12-16.json",
+  "approved_actual": [
+    {
+      "lang": "en",
+      "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. The story is invented; the photo supplies imagery only.\n\nThe Fool's Oracle\n\nⅠ · Your past · Echoes of the vanished years\nI open an imagined record of your past. When an entry in the accounts could not be reconciled, the others accused the keeper of dishonesty. You refused to join their condemnation and searched the old records until you found the missing entry on another page. The keeper stayed; those who had pressed you to take sides grew colder towards you. In time, you shared responsibility with that person, entrusting each other with more than the accounts.\n\nⅡ · Your present · The flame beneath the veil\nNow the person who once shared that trust with you stands before the others again. This time they want no explanation; they want to know whose side you are on. You are steady and deliberate, unwilling to let their anger dictate your answer. You know one accusation is untrue, yet leave it unanswered, assuming that not joining in makes your position clear. As the gathering ends, your companion lays the key on the table before you. 'So you think that of me as well.'\n\nⅢ · Your future · Beyond the mist\nOne day your companion may learn that you never agreed with the others and take the seat beside you again, yet keep the ledger close at hand. Or the seat may remain empty, even after the truth comes to light. The truth may find its place. The key may not.\n"
+    },
+    {
+      "lang": "zh",
+      "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。故事为虚构，照片仅提供文化意象。\n\n愚者的神谕\n\nⅠ · 你的过去 · 岁月的余烬\n我为你展开一卷虚构的旧事。一笔账对不上，众人便认定保管账册的人有所欺瞒。你未随声指责，而是翻查旧账，终于在另一页找到了那笔款项。那人得以留下，催你表态的人却自此对你冷了几分。后来，你与那人共同掌管事务，彼此托付的，不只是账册。\n\nⅡ · 你的现在 · 帷幕下的心火\n如今，那个曾与你共掌事务的人，又被推到了众人面前。这一次，众人要的不是解释，而是你站在哪一边。你沉稳、慎重，不肯让众怒替你作答。你明知其中一句指责失实，却没有反驳，以为不附和便已表明立场。散席时，那人将钥匙放在你面前的桌上，只说了一句：『原来你也是这样想的。』\n\nⅢ · 你的未来 · 雾中未启之门\n也许有一日，那人会知晓你当时并未认同众人的指责，重新坐到你身旁，却将账册留在自己手边。也许那张座位从此空着，即使真相后来显露。真相有归处，那把钥匙却未必有。\n"
+    }
+  ],
+  "approval_basis": "用户明确建议通过本版作为第一份神谕风格样板，并指定仅新增刚毅有节；不再润色T01。",
+  "transfer_rules": [
+    "同一人物的行为与代价推动三章；现在章明确性格词，但不额外贴无根据标签。",
+    "正反两面从行动和后果显现，动机完整；用具体物件及动作表达关系或事务变化，少作解释。",
+    "中英共享情境，分别自然表达，第二人称且明确虚构；未来开放，不给指导。",
+    "复用写法而非账册、钥匙、空座、沉默冲突或固定收尾；不得按面貌推断现实人格或强塞题记。"
+  ],
+  "rejected_patterns": [
+    "过去问卷化",
+    "未来建议化",
+    "同一弱点三章复读",
+    "无动机的选择",
+    "机械题记",
+    "无依据的过重定性",
+    "只夸不写实际代价"
+  ],
+  "release_approved": false
+}

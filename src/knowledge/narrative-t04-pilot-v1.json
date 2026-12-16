@@ -1,0 +1,168 @@
+{
+  "schema": "faceface-narrative-pilot-v1",
+  "status": "awaiting_user_style_approval",
+  "research_commit": "356518955502252f49aef70fb40b1b0dd7926af7",
+  "research_path": "research/MAIYI_LITERARY_CONTENT_V2.json",
+  "story": {
+    "id": "T04-resolve-pilot",
+    "primaryTheme": "T04",
+    "supportingTheme": null,
+    "fictional": true,
+    "coreTension": "临事刚毅与刚不孤并存；虚构人物善于打破僵局，但将改变自己的命令视为权威受损，拒绝面对明确错误。",
+    "recurringBehavior": "在共同事务僵持时作出决定并推动执行；过去承担责任，后来拒绝收回错误命令。",
+    "positiveConsequence": "解决版式争执，使书籍如期交付。",
+    "negativeConsequence": "明知校样被指出错误却坚持开印，整批书退回，工匠承担返工。",
+    "continuity": {
+      "pastState": "按期交付建立对人物决断的信任",
+      "presentState": "更大订单中拒绝修正作者姓名，返工由印坊共同承担",
+      "futureBranches": [
+        "停机、认下废纸，工匠仍敢指出错误",
+        "校样失去红圈，错误继续进入成品"
+      ]
+    },
+    "sourceBoundary": "临事刚毅、刚可以制物、刚不孤、怒不争为已有古籍修养材料；固执拒绝纠错、印坊、作者姓名、退书、红笔与后果皆为已登记现代文学补充方向下的虚构情境，不是原文断语或照片推断。沿用T04各字段既有检索范围，未新增古籍引文。",
+    "beats": {
+      "past": {
+        "function": "建立敢于决断、承担责任及伙伴信任的来由",
+        "scene": "封面纹样争执阻塞印刷，人物简化版式、定下开印日并承诺担责，按期交付。",
+        "text": {
+          "zh": "我为你展开另一卷虚构的旧事。一批书迟迟不能付印，工匠们为封面的纹样争执不休。你撤去繁复的花纹，定下开印的时辰，当众许诺：若误了交期，由你担责。那批书如期送出。从那以后，每逢众人拿不定主意，他们便望向你。",
+          "en": "I open another imagined record of your past. A run of books lay waiting while the printers argued over the cover design. You stripped away the elaborate ornament, set a time for the press to start, and promised before them all to answer for any delay. The books went out on time. From then on, whenever the others could not settle on a course, they looked to you."
+        },
+        "trace": [
+          {
+            "theme": "T04",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S24",
+              "V1-S23"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "strength",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S12"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          }
+        ]
+      },
+      "present": {
+        "function": "同一印坊更大订单；果断与固执的边界因拒绝收回命令而显现，返工代价落在众人身上",
+        "scene": "校样指出扉页作者姓名少字，人物不愿收回刚下的命令，仍令开印，成书退回并拆装返工。",
+        "text": {
+          "zh": "如今，印坊接了更大的订单。排字工将一张校样推到你面前，指出扉页上的作者姓名少了一个字。你果断、坚毅，却也固执。望着已经印好的几摞扉页，你不愿刚下的命令又由自己收回。『照原样印。』那人收起红笔。交书之日，整批书被退了回来；工匠们又将装好的书一本本拆开。",
+          "en": "Now the printing house has a larger order. A typesetter slides a proof before you, pointing out a missing character in the author's name on the title page. You are decisive and resolute, but also stubborn. Looking at the stacks of title pages already printed, you are unwilling to withdraw an order you have just given. 'Print it as it is.' The typesetter puts away the red pencil. On delivery day, the entire shipment is returned; the printers take the bound books apart, one by one."
+        },
+        "trace": [
+          {
+            "theme": "T04",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S24",
+              "V1-S23"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "weakness",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S12",
+              "V1-S24",
+              "V1-S23",
+              "V1-S14"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S24",
+              "V1-S23"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S24",
+              "V1-S19"
+            ]
+          }
+        ]
+      },
+      "future": {
+        "function": "延续返工后果，呈现人物能担责纠错或越来越无法获知错误的两种可能",
+        "scene": "下一次开印，人物可能接受红圈并亲自承担停机废纸；也可能因坚持命令无人纠正，错误再次印出。",
+        "text": {
+          "zh": "来日，又一张校样或许会送到你手中。你也许会亲手停下印机，认下那几摞废纸，工匠仍敢将红笔划过你定下的字句。也许递来的纸上再无红圈，错误却随一册册书送往远处。错字不因印了千遍，就成了正字。",
+          "en": "In days to come, another proof may reach your hands. You may stop the press yourself and answer for the wasted paper; the printers may still dare to mark the words you have approved. Or the sheets may come back without a single red mark, while the errors travel away in book after book. A misprint does not become correct simply because it has been printed a thousand times."
+        },
+        "trace": [
+          {
+            "theme": "T04",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S24",
+              "V1-S23"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "conflict",
+            "index": 0,
+            "kind": "editorial_semantic_relation",
+            "passageIds": [
+              "V1-S05",
+              "V1-S24"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S24",
+              "V1-S19"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

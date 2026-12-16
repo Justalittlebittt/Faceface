@@ -1,4 +1,5 @@
 import pilot from "./knowledge/narrative-pilot-v1.json" with { type: "json" };
+import resolute from "./knowledge/narrative-t04-pilot-v1.json" with { type: "json" };
 import type {Language} from "./i18n.ts";
 type ChapterId = "past"|"present"|"future";
 type SourceTrace = {theme:string;field:string;index:number;kind:string;passageIds:string[]};
@@ -6,10 +7,11 @@ export type Oracle = {
  title:string; notice:string; chapters:{id:ChapterId;heading:string;text:string}[]; cardIds:string[];
  literaryTrace?: {routeId:string;primaryTheme:string;supportingTheme:string|null;motifIds:string[];chapters:Record<ChapterId,SourceTrace[]>;researchCommit:string};
 };
-// User-approved migration lock: one fictional story until the user approves actual exports.
-export const literaryRouteCount=1;
+// T01 approved style reference; only T04 is authorized for the next trial.
+const stories=[pilot.story,resolute.story];
+export const literaryRouteCount=stories.length;
 const chapterIds:ChapterId[]=["past","present","future"];
-export function buildOracle(cardIds:string[], language:Language, hasUncertainFeatures=false, _storyRoute=0):Oracle {
+export function buildOracle(cardIds:string[], language:Language, hasUncertainFeatures=false, storyRoute=0):Oracle {
  const en=language==="en";
  const ids=[...new Set(cardIds)].filter(id=>pilot.motifs.some(m=>m.id===id));
  const notice=en
@@ -21,7 +23,7 @@ export function buildOracle(cardIds:string[], language:Language, hasUncertainFea
   const fallback=hasUncertainFeatures?pilot.fallback.uncertain:pilot.fallback.clear;
   return {title:fallback.title[language],notice,cardIds:[],chapters:chapters({past:fallback.past[language],present:fallback.present[language],future:fallback.future[language]})};
  }
- const story=pilot.story;
+ const story=stories[Number.isInteger(storyRoute)&&storyRoute>=0&&storyRoute<stories.length?storyRoute:0];
  const motifs=pilot.motifs.filter(m=>ids.includes(m.id));
  // The pilot has no natural public motif: retain cultural matches internally only.
  return {
