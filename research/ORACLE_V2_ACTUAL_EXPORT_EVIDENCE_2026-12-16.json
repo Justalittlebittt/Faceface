@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-16",
+  "verified_commit": "1931e2457ceac5bd60115a25e5dc380d9a4fcac3",
+  "runtime_commit": "da45f85215e9954203728b7a5d29de6cf774916d",
+  "workflow_run_id": 49726697444,
+  "job_id": 153182835133,
+  "run_url": "https://github.com/Justalittlebittt/Faceface/actions/runs/49726697444",
+  "source": "Actual GitHub Actions job status, decoded job log and artifact listing; examples parsed directly from preview script stdout, not manually authored",
+  "tests": {
+    "tests": 111,
+    "pass": 111,
+    "fail": 0
+  },
+  "review": {
+    "cases": 10,
+    "outputs": 20,
+    "autoPassed": true,
+    "bilingual": true,
+    "unique": true,
+    "approved": false,
+    "releaseAllowed": false,
+    "digest": "2d429c56a6685844e82a16bc78237f86ae57ff62511e815df630274da10b541e",
+    "failed": []
+  },
+  "sample": {
+    "routes": 12,
+    "outputs": 240,
+    "matched": 192,
+    "examples": [
+      {
+        "lang": "en",
+        "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. Your photo supplies imagery only; the literary themes are chosen separately.\n\nThe Fool's Oracle\n\nⅠ · Your past · Echoes of the vanished years\nThe old scroll opens with elongated brushstrokes and broad, squared brushstrokes. If you have ever had to make a choice amid confusion, recall whether holding back helped you see things clearly, or whether waiting for certainty cost you an opportunity. Both possibilities deserve a place in your memory. In looking back, distinguish the clarity of waiting from what action changed.\n\nⅡ · Your present · The flame beneath the veil\nAmid elongated brushstrokes and broad, squared brushstrokes, a separate story unfolds. In this imagined portrait, you are steady and deliberate. When accounts conflict, you separate what is known from what is uncertain; composure keeps the situation from dictating your response. Yet if you wait for the final piece of evidence, the moment to act may pass, and those beside you may bear the cost of your delay. Here deliberation meets resolve: room for judgment still needs the willingness to take a step.\n\nⅢ · Your future · Beyond the mist\nBeyond elongated brushstrokes and broad, squared brushstrokes, the page is still unwritten. If another choice lies ahead, steadiness can keep a temporary setback from governing you. But no one can remove every uncertainty. With time running short, the challenge may be to stay clear-headed while accepting a decision that cannot yet be certain. You may let reflection and action temper each other, rather than allowing one to silence the other.\n"
+      },
+      {
+        "lang": "zh",
+        "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。照片仅提供意象，文学主题独立选择。\n\n愚者的神谕\n\nⅠ · 你的过去 · 岁月的余烬\n古卷缓缓展开，浮现细长的笔势、方阔的笔势。若你曾在纷乱中独自作出判断，回望那段日子：你是否曾因没有匆忙表态而看清事情，也曾因为迟迟等不到确定的答案而失去机会？两种记忆都值得留下。回望时，分清等待带来的清晰与行动带来的改变。\n\nⅡ · 你的现在 · 帷幕下的心火\n细长的笔势、方阔的笔势隐于雾中，另一段寓言展开。这篇寓言里的你，沉稳而慎重。面对互相冲突的消息，你会先弄清哪些是真的，哪些仍未确定；这样的冷静可以让局势不再牵着你的心走。但若你一味等待最后一份证据，事情可能早已越过可以挽回的时刻，与你同行的人也会承担等待的代价。审慎与果断在此相遇：有判断空间，亦要有迈出一步的决心。\n\nⅢ · 你的未来 · 雾中未启之门\n细长的笔势、方阔的笔势渐入远处，前页尚未写定。若前路出现新的选择，安定可以使你不被一时得失左右，但没有谁能替你消除全部不确定性。当时间有限，真正的考验或许是保留清醒，同时接受一个尚不能完全确定的决定。你可以让判断与行动彼此制衡，而不是让其中一方永远压倒另一方。\n"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "id": 16965912585,
+      "name": "faceface-report-review",
+      "size_bytes": 68636,
+      "expired": false
+    },
+    {
+      "id": 16965633138,
+      "name": "faceface-m1-build",
+      "size_bytes": 247568,
+      "expired": false
+    }
+  ],
+  "initial_run": {
+    "id": 49726614010,
+    "conclusion": "failure",
+    "reason": "new test regex escaping, fixed in 1931e24"
+  },
+  "preview_and_browser_runs": [
+    {
+      "id": 49726613965,
+      "name": "M1 front-only real-model browser smoke",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49726614010,
+      "name": "Web checks",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 49726614056,
+      "name": "Publish Faceface HTTPS test site",
+      "status": "completed",
+      "conclusion": "failure"
+    }
+  ],
+  "editorial_limit": "Actual examples still repeat the same visual brushstroke motifs at the start of all three chapters; transitional pair sentences may restate primary material. Automatic checks establish execution and structural constraints, not coherent or natural literary quality, source independence, or approval. Do not infer personality from appearance.",
+  "approval": false
+}
