@@ -7,7 +7,7 @@ export type Oracle = {
  title:string; notice:string; chapters:{id:ChapterId;heading:string;text:string}[]; cardIds:string[];
  literaryTrace?: {routeId:string;primaryTheme:string;supportingTheme:string|null;motifIds:string[];chapters:Record<ChapterId,SourceTrace[]>;researchCommit:string};
 };
-// T01 approved style reference; only T04 is authorized for the next trial.
+// T01 provisional reference and T04 trial only; owner style approval pending.
 const stories=[pilot.story,resolute.story];
 export const literaryRouteCount=stories.length;
 const chapterIds:ChapterId[]=["past","present","future"];

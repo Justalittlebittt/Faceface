@@ -8,16 +8,16 @@
     "primaryTheme": "T04",
     "supportingTheme": null,
     "fictional": true,
-    "coreTension": "临事刚毅与刚不孤并存；虚构人物善于打破僵局，但将改变自己的命令视为权威受损，拒绝面对明确错误。",
-    "recurringBehavior": "在共同事务僵持时作出决定并推动执行；过去承担责任，后来拒绝收回错误命令。",
+    "coreTension": "临事刚毅与刚不孤并存；过去敢定且敢担责赢得信任，如今把当众改口误作失去决断的威信，将担当变成维持权威，拒绝明确纠错。",
+    "recurringBehavior": "僵局中定下行动并承担交期压力；昔日为事务负责，后来为保住众人对自己决断的信任而拒绝停印。",
     "positiveConsequence": "解决版式争执，使书籍如期交付。",
-    "negativeConsequence": "明知校样被指出错误却坚持开印，整批书退回，工匠承担返工。",
+    "negativeConsequence": "错误扉页继续印制，整批退回，众人拆书返工；未来工匠可能不再标出错误。",
     "continuity": {
       "pastState": "按期交付建立对人物决断的信任",
-      "presentState": "更大订单中拒绝修正作者姓名，返工由印坊共同承担",
+      "presentState": "担心误期及丧失早年赢得的权威，拒绝修正，众人拆书返工",
       "futureBranches": [
-        "停机、认下废纸，工匠仍敢指出错误",
-        "校样失去红圈，错误继续进入成品"
+        "亲自承担停机与废纸代价，工匠仍敢圈错",
+        "工匠见错不再标记，后来校样不见红圈"
       ]
     },
     "sourceBoundary": "临事刚毅、刚可以制物、刚不孤、怒不争为已有古籍修养材料；固执拒绝纠错、印坊、作者姓名、退书、红笔与后果皆为已登记现代文学补充方向下的虚构情境，不是原文断语或照片推断。沿用T04各字段既有检索范围，未新增古籍引文。",
@@ -72,10 +72,10 @@
       },
       "present": {
         "function": "同一印坊更大订单；果断与固执的边界因拒绝收回命令而显现，返工代价落在众人身上",
-        "scene": "校样指出扉页作者姓名少字，人物不愿收回刚下的命令，仍令开印，成书退回并拆装返工。",
+        "scene": "交期将至，校样指出作者姓名缺字；停印重排可能误期，人物害怕当众改口损害早年赢得的信任，执意照印，退书返工。",
         "text": {
-          "zh": "如今，印坊接了更大的订单。排字工将一张校样推到你面前，指出扉页上的作者姓名少了一个字。你果断、坚毅，却也固执。望着已经印好的几摞扉页，你不愿刚下的命令又由自己收回。『照原样印。』那人收起红笔。交书之日，整批书被退了回来；工匠们又将装好的书一本本拆开。",
-          "en": "Now the printing house has a larger order. A typesetter slides a proof before you, pointing out a missing character in the author's name on the title page. You are decisive and resolute, but also stubborn. Looking at the stacks of title pages already printed, you are unwilling to withdraw an order you have just given. 'Print it as it is.' The typesetter puts away the red pencil. On delivery day, the entire shipment is returned; the printers take the bound books apart, one by one."
+          "zh": "如今，印坊接了更大的订单。交期将至，排字工将一张校样推到你面前，指出扉页上的作者姓名少了一个字。你果断、坚毅，却也固执。重排这几摞扉页，交期便可能守不住。你记得当初众人望向你的眼神，怕此刻当众改口，他们便不再相信你的决断。『照原样印。』那人收起红笔。交书之日，整批书被退了回来；工匠们又将装好的书一本本拆开。",
+          "en": "Now the printing house has a larger order. With the deadline approaching, a typesetter slides a proof before you, pointing out a missing character in the author's name on the title page. You are decisive and resolute, but also stubborn. Resetting and reprinting those stacks of title pages could cost you the deadline. You remember how the others once looked to you, and fear that reversing your order before them now would cost you their faith in your judgment. 'Print it as it is.' The typesetter puts away the red pencil. On delivery day, the entire shipment is returned; the printers take the bound books apart, one by one."
         },
         "trace": [
           {
@@ -125,10 +125,10 @@
       },
       "future": {
         "function": "延续返工后果，呈现人物能担责纠错或越来越无法获知错误的两种可能",
-        "scene": "下一次开印，人物可能接受红圈并亲自承担停机废纸；也可能因坚持命令无人纠正，错误再次印出。",
+        "scene": "下一次开印，人物或亲自担下停机与废纸代价，红笔重现；或工匠看见错误却不再圈出，后来送来的校样没有红圈。",
         "text": {
-          "zh": "来日，又一张校样或许会送到你手中。你也许会亲手停下印机，认下那几摞废纸，工匠仍敢将红笔划过你定下的字句。也许递来的纸上再无红圈，错误却随一册册书送往远处。错字不因印了千遍，就成了正字。",
-          "en": "In days to come, another proof may reach your hands. You may stop the press yourself and answer for the wasted paper; the printers may still dare to mark the words you have approved. Or the sheets may come back without a single red mark, while the errors travel away in book after book. A misprint does not become correct simply because it has been printed a thousand times."
+          "zh": "来日，又一张校样或许会送到你手中。你也许会亲手停下印机，认下那几摞废纸；工匠仍敢用红笔圈出你定下的字句。也许另一条路上，排字工看见错字，手中的红笔却迟迟没有落下。后来递到你面前的校样，再没有一个红圈。",
+          "en": "In days to come, another proof may reach your hands. You may stop the press yourself and answer for the wasted paper; the printers may still dare to circle the words you have approved in red. Or the typesetter may see a misprint and hold the red pencil above the page without making a mark. The proofs that reach you thereafter bear not a single red circle."
         },
         "trace": [
           {
@@ -164,5 +164,6 @@
         ]
       }
     }
-  }
+  },
+  "revision": "authority_motive_red_pencil_v2_review_pending"
 }

@@ -3,17 +3,18 @@ import assert from "node:assert/strict";
 import {buildOracle,literaryRouteCount} from "../src/oracle.ts";
 import pilot from "../src/knowledge/narrative-pilot-v1.json" with {type:"json"};
 import resolute from "../src/knowledge/narrative-t04-pilot-v1.json" with {type:"json"};
-import approved from "../product/oracle-style-reference-v1.json" with {type:"json"};
+import reference from "../product/oracle-style-reference-v1.json" with {type:"json"};
 import content from "../research/MAIYI_LITERARY_CONTENT_V2.json" with {type:"json"};
 import {makeReading,shortLifeReadingAsText} from "../src/reading.ts";
 import fixtures from "../product/report-acceptance-fixtures.json" with {type:"json"};
 import {oracleStyleFailures} from "../scripts/oracle-style-regression.mjs";
 const input=f=>({status:"ok",message:"synthetic",descriptors:Object.entries({...fixtures.baseline,...f.patch}).map(([id,[ratio,text,certainty="clear"]])=>({id,ratio,text,certainty,usable:certainty!=="unavailable",region:id.split(".")[0],measurement:id,caveat:"Synthetic fixture"}))});
 const stories=[pilot.story,resolute.story];
-test("only T01 and T04 are enabled; approved T01 actual export remains exactly unchanged",()=>{
+test("only T01 and T04 are enabled; provisional T01 reference remains exactly unchanged",()=>{
  assert.equal(literaryRouteCount,2);
  const f=fixtures.cases.find(f=>f.id==="narrow-eye-wide-mouth");
- for(const x of approved.approved_actual)assert.equal(shortLifeReadingAsText(makeReading(input(f),x.lang,0),x.lang),x.actual);
+ assert.equal(reference.owner_style_approved,false);
+ for(const x of reference.reference_actual)assert.equal(shortLifeReadingAsText(makeReading(input(f),x.lang,0),x.lang),x.actual);
  assert.equal(buildOracle(["MY25-EYE-01"],"en",false,11).literaryTrace.primaryTheme,"T01");
  for(let i=0;i<stories.length;i++){
   const o=buildOracle(["MY25-EYE-01"],"en",false,i);
@@ -74,8 +75,8 @@ test("real makeReading/export: both authorized routes, all ten fixtures, both la
      assert.match(r.oracle.chapters[2].text,lang==="en"?/The truth may find its place\. The key may not\.$/:/真相有归处，那把钥匙却未必有。$/);
     }else{
      assert.match(r.oracle.chapters[0].text,lang==="en"?/answer for any delay.*went out on time/:/由你担责.*如期送出/);
-     assert.match(r.oracle.chapters[1].text,lang==="en"?/decisive and resolute, but also stubborn.*unwilling to withdraw.*shipment is returned/:/果断、坚毅，却也固执.*不愿.*命令.*收回.*整批书被退/);
-     assert.match(r.oracle.chapters[2].text,lang==="en"?/stop the press yourself.*without a single red mark/:/亲手停下印机.*再无红圈/);
+     assert.match(r.oracle.chapters[1].text,lang==="en"?/decisive and resolute, but also stubborn.*cost you the deadline.*once looked to you.*faith in your judgment.*shipment is returned/:/果断、坚毅，却也固执.*交期.*当初众人望向你.*不再相信你的决断.*整批书被退/);
+     assert.match(r.oracle.chapters[2].text,lang==="en"?/stop the press yourself.*red pencil.*bear not a single red circle\.$/:/亲手停下印机.*红笔.*再没有一个红圈。$/);
     }
    }
   }
