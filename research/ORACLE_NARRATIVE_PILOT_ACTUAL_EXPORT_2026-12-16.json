@@ -1,0 +1,98 @@
+{
+  "verified_commit": "fd47f0fe9c9b5ddd772c6e7db18f6bb7563e32f2",
+  "run_id": 49732726272,
+  "job_id": 153202417566,
+  "job_status": "completed",
+  "job_conclusion": "success",
+  "tests": {
+    "tests": 112,
+    "pass": 112,
+    "fail": 0
+  },
+  "review": {
+    "cases": 10,
+    "outputs": 20,
+    "autoPassed": true,
+    "bilingual": true,
+    "unique": true,
+    "approved": false,
+    "releaseAllowed": false,
+    "digest": "b5482e9939b873cf7b02c9c408b12f1d4e9af7a58f7f8784bd84d99e0b5d6be9",
+    "failed": []
+  },
+  "preview": {
+    "routes": 1,
+    "outputs": 20,
+    "matched": 16,
+    "examples": [
+      {
+        "fixture": "neutral",
+        "lang": "en",
+        "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. The story is invented; the photo supplies imagery only.\n\nThe Unwritten Page\n\nⅠ · Your past · Echoes of the vanished years\nYour earlier years rest on the unwritten side of the page. They carry a weight of their own; this oracle does not inscribe them for you.\n\nⅡ · Your present · The flame beneath the veil\nNo usable cultural image has emerged on this page. Your nature is not judged or named by an empty sheet.\n\nⅢ · Your future · Beyond the mist\nThe years you have yet to reach remain beyond the page. What lies past the door is unseen; no ending is sealed here.\n"
+      },
+      {
+        "fixture": "neutral",
+        "lang": "zh",
+        "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。故事为虚构，照片仅提供文化意象。\n\n未书之页\n\nⅠ · 你的过去 · 岁月的余烬\n你的旧日留在未书的纸背，岁月有其真实的重量，却不由这则神谕替你落笔。\n\nⅡ · 你的现在 · 帷幕下的心火\n此页未显出可用的文化意象。你的心性不在一张空白纸上受审，也无须由它定名。\n\nⅢ · 你的未来 · 雾中未启之门\n你尚未抵达的岁月，仍在纸外。门后的景色未显，结局也不在此刻落定。\n"
+      },
+      {
+        "fixture": "narrow-eye-wide-mouth",
+        "lang": "en",
+        "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. The story is invented; the photo supplies imagery only.\n\nThe Fool's Oracle\n\nⅠ · Your past · Echoes of the vanished years\nFrom the old scroll: elongated brushstrokes · broad, squared brushstrokes.\n\nIn the imagined years behind you, others were quick to pronounce their verdict. You did not join the chorus. Only after the dispute had quietened did the value of your silence become clear. Yet on another occasion, when a choice could no longer wait, that same silence left someone else to speak in your place. You were not swept away by the clamour; neither did you always hold your ground.\n\nⅡ · Your present · The flame beneath the veil\nIn this tale, your nature is steady and deliberate, but prone to hesitation. The greater the confusion, the less willing you are to let a passing emotion decide for you. That composure can spare you a rash choice and give those beside you room to breathe. Yet you may cling too long to the promise of a certain answer. Others are waiting for your voice while you believe the moment has not yet come; by the time you speak, the choice may no longer be yours.\n\nⅢ · Your future · Beyond the mist\nBeyond the mist lies a choice that has not yet taken shape. Amid the clamour, your composure might still preserve a narrow opening. Or, while you wait, the door might close from the other side, leaving your voice unable to alter the outcome. The same disposition may preserve what has not yet been lost, or let a moment that was yours slip away. Neither path is written.\n"
+      },
+      {
+        "fixture": "narrow-eye-wide-mouth",
+        "lang": "zh",
+        "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。故事为虚构，照片仅提供文化意象。\n\n愚者的神谕\n\nⅠ · 你的过去 · 岁月的余烬\n古卷题记：细长的笔势、方阔的笔势。\n\n在这则虚构的旧事里，众人急着定论时，你没有随声附和。纷争平息之后，才显出那份沉默护住了什么。可同样的沉默，在另一次必须作出抉择的时刻，却让旁人替你说出了答案。你没有被一时的声势推着走，也并非每一次都能守住自己的位置。\n\nⅡ · 你的现在 · 帷幕下的心火\n你在此篇寓言中的心性，沉稳、慎重，也有迟疑的一面。事情越是纷乱，你越不愿凭一时的喜怒作出决定。那份定力曾使你免于仓促，也使与你同行的人有了喘息之地。然而，你有时过于执着于一个尚未出现的确切答案。众人仍在等你的声音，而你以为还不是时候；等你终于开口，抉择或许已不再属于你。\n\nⅢ · 你的未来 · 雾中未启之门\n雾后尚有一场未定的抉择。也许那时，众声喧杂，而你的沉着仍能留住一线余地；也许另一刻，等待之中门已从另一侧合上，你的声音再难改变结果。同一种心性，既可能守住尚未失去的东西，也可能亲手放走原本属于你的时机。那两条路，都未曾写定。\n"
+      },
+      {
+        "fixture": "uncertain",
+        "lang": "en",
+        "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. The story is invented; the photo supplies imagery only.\n\nThe Veiled Page\n\nⅠ · Your past · Echoes of the vanished years\nYour earlier years lie beyond a veil of mist. They have their own shape, but this blank page does not bear witness to them.\n\nⅡ · Your present · The flame beneath the veil\nThe mist has not cleared; no sufficiently distinct cultural image appears here. Your nature is not named by this obscurity.\n\nⅢ · Your future · Beyond the mist\nThe landscape ahead of you has not appeared. Beyond the mist is no predetermined ending, only years not yet inscribed.\n"
+      },
+      {
+        "fixture": "uncertain",
+        "lang": "zh",
+        "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。故事为虚构，照片仅提供文化意象。\n\n雾隐之页\n\nⅠ · 你的过去 · 岁月的余烬\n你的旧日隔着一层未散的雾。那里的经历自有其形，却不由这页空白替它们作证。\n\nⅡ · 你的现在 · 帷幕下的心火\n雾未散尽，此页没有足够清晰的文化意象。你的心性不因这一片模糊而被定名。\n\nⅢ · 你的未来 · 雾中未启之门\n你前方的景色仍未显现。雾的尽头不是一个已经写好的结局，而是尚未落笔的年月。\n"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "id": 16969021359,
+      "name": "faceface-m1-build",
+      "expired": false
+    },
+    {
+      "id": 16968552159,
+      "name": "faceface-report-review",
+      "expired": false
+    }
+  ],
+  "runs": [
+    {
+      "id": 49732726208,
+      "name": "M1 front-only real-model browser smoke",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49732726209,
+      "name": "Publish Faceface HTTPS test site",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 49732726272,
+      "name": "Web checks",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "source": "Actual GitHub Actions decoded job log; exported through makeReading and shortLifeReadingAsText, not manually drafted evidence.",
+  "limits": [
+    "Single story with optional cultural epigraph. The existing unique-output check passes, but material story variation across fixtures is not established.",
+    "The user's concrete style approval and independent review are pending. Do not migrate other routes or approve release.",
+    "No proof of visual browser acceptance from exported text."
+  ]
+}
