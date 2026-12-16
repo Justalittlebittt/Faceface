@@ -1,0 +1,117 @@
+{
+  "verified_commit": "aaa6e82b7f56a0965a2a89750bbadf333f5ccfc5",
+  "run_id": 49737791544,
+  "job_id": 153218971133,
+  "tests": {
+    "tests": 112,
+    "pass": 112,
+    "fail": 0
+  },
+  "review": {
+    "cases": 10,
+    "outputs": 20,
+    "autoPassed": false,
+    "bilingual": true,
+    "unique": false,
+    "approved": false,
+    "releaseAllowed": false,
+    "digest": "56827f0a9b8aa6c4469c4b215b98b31f9c5849885c44a0b09aa65deb4e0bfbed",
+    "failed": []
+  },
+  "preview": {
+    "routes": 2,
+    "outputs": 40,
+    "matched": 32,
+    "examples": [
+      {
+        "route": 0,
+        "fixture": "neutral",
+        "lang": "en",
+        "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. The story is invented; the photo supplies imagery only.\n\nThe Unwritten Page\n\nⅠ · Your past · Echoes of the vanished years\nYour earlier years rest on the unwritten side of the page. They carry a weight of their own; this oracle does not inscribe them for you.\n\nⅡ · Your present · The flame beneath the veil\nNo usable cultural image has emerged on this page. Your nature is not judged or named by an empty sheet.\n\nⅢ · Your future · Beyond the mist\nThe years you have yet to reach remain beyond the page. What lies past the door is unseen; no ending is sealed here.\n"
+      },
+      {
+        "route": 0,
+        "fixture": "neutral",
+        "lang": "zh",
+        "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。故事为虚构，照片仅提供文化意象。\n\n未书之页\n\nⅠ · 你的过去 · 岁月的余烬\n你的旧日留在未书的纸背，岁月有其真实的重量，却不由这则神谕替你落笔。\n\nⅡ · 你的现在 · 帷幕下的心火\n此页未显出可用的文化意象。你的心性不在一张空白纸上受审，也无须由它定名。\n\nⅢ · 你的未来 · 雾中未启之门\n你尚未抵达的岁月，仍在纸外。门后的景色未显，结局也不在此刻落定。\n"
+      },
+      {
+        "route": 0,
+        "fixture": "narrow-eye-wide-mouth",
+        "lang": "en",
+        "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. The story is invented; the photo supplies imagery only.\n\nThe Fool's Oracle\n\nⅠ · Your past · Echoes of the vanished years\nI open an imagined record of your past. When an entry in the accounts could not be reconciled, the others accused the keeper of dishonesty. You refused to join their condemnation and searched the old records until you found the missing entry on another page. The keeper stayed; those who had pressed you to take sides grew colder towards you. In time, you shared responsibility with that person, entrusting each other with more than the accounts.\n\nⅡ · Your present · The flame beneath the veil\nNow the person who once shared that trust with you stands before the others again. This time they want no explanation; they want to know whose side you are on. You are steady and deliberate, unwilling to let their anger dictate your answer. You know one accusation is untrue, yet leave it unanswered, assuming that not joining in makes your position clear. As the gathering ends, your companion lays the key on the table before you. 'So you think that of me as well.'\n\nⅢ · Your future · Beyond the mist\nOne day your companion may learn that you never agreed with the others and take the seat beside you again, yet keep the ledger close at hand. Or the seat may remain empty, even after the truth comes to light. The truth may find its place. The key may not.\n"
+      },
+      {
+        "route": 0,
+        "fixture": "narrow-eye-wide-mouth",
+        "lang": "zh",
+        "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。故事为虚构，照片仅提供文化意象。\n\n愚者的神谕\n\nⅠ · 你的过去 · 岁月的余烬\n我为你展开一卷虚构的旧事。一笔账对不上，众人便认定保管账册的人有所欺瞒。你未随声指责，而是翻查旧账，终于在另一页找到了那笔款项。那人得以留下，催你表态的人却自此对你冷了几分。后来，你与那人共同掌管事务，彼此托付的，不只是账册。\n\nⅡ · 你的现在 · 帷幕下的心火\n如今，那个曾与你共掌事务的人，又被推到了众人面前。这一次，众人要的不是解释，而是你站在哪一边。你沉稳、慎重，不肯让众怒替你作答。你明知其中一句指责失实，却没有反驳，以为不附和便已表明立场。散席时，那人将钥匙放在你面前的桌上，只说了一句：『原来你也是这样想的。』\n\nⅢ · 你的未来 · 雾中未启之门\n也许有一日，那人会知晓你当时并未认同众人的指责，重新坐到你身旁，却将账册留在自己手边。也许那张座位从此空着，即使真相后来显露。真相有归处，那把钥匙却未必有。\n"
+      },
+      {
+        "route": 0,
+        "fixture": "uncertain",
+        "lang": "en",
+        "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. The story is invented; the photo supplies imagery only.\n\nThe Veiled Page\n\nⅠ · Your past · Echoes of the vanished years\nYour earlier years lie beyond a veil of mist. They have their own shape, but this blank page does not bear witness to them.\n\nⅡ · Your present · The flame beneath the veil\nThe mist has not cleared; no sufficiently distinct cultural image appears here. Your nature is not named by this obscurity.\n\nⅢ · Your future · Beyond the mist\nThe landscape ahead of you has not appeared. Beyond the mist is no predetermined ending, only years not yet inscribed.\n"
+      },
+      {
+        "route": 0,
+        "fixture": "uncertain",
+        "lang": "zh",
+        "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。故事为虚构，照片仅提供文化意象。\n\n雾隐之页\n\nⅠ · 你的过去 · 岁月的余烬\n你的旧日隔着一层未散的雾。那里的经历自有其形，却不由这页空白替它们作证。\n\nⅡ · 你的现在 · 帷幕下的心火\n雾未散尽，此页没有足够清晰的文化意象。你的心性不因这一片模糊而被定名。\n\nⅢ · 你的未来 · 雾中未启之门\n你前方的景色仍未显现。雾的尽头不是一个已经写好的结局，而是尚未落笔的年月。\n"
+      },
+      {
+        "route": 1,
+        "fixture": "narrow-eye-wide-mouth",
+        "lang": "en",
+        "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. The story is invented; the photo supplies imagery only.\n\nThe Fool's Oracle\n\nⅠ · Your past · Echoes of the vanished years\nI open another imagined record of your past. A run of books lay waiting while the printers argued over the cover design. You stripped away the elaborate ornament, set a time for the press to start, and promised before them all to answer for any delay. The books went out on time. From then on, whenever the others could not settle on a course, they looked to you.\n\nⅡ · Your present · The flame beneath the veil\nNow the printing house has a larger order. A typesetter slides a proof before you, pointing out a missing character in the author's name on the title page. You are decisive and resolute, but also stubborn. Looking at the stacks of title pages already printed, you are unwilling to withdraw an order you have just given. 'Print it as it is.' The typesetter puts away the red pencil. On delivery day, the entire shipment is returned; the printers take the bound books apart, one by one.\n\nⅢ · Your future · Beyond the mist\nIn days to come, another proof may reach your hands. You may stop the press yourself and answer for the wasted paper; the printers may still dare to mark the words you have approved. Or the sheets may come back without a single red mark, while the errors travel away in book after book. A misprint does not become correct simply because it has been printed a thousand times.\n"
+      },
+      {
+        "route": 1,
+        "fixture": "narrow-eye-wide-mouth",
+        "lang": "zh",
+        "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。故事为虚构，照片仅提供文化意象。\n\n愚者的神谕\n\nⅠ · 你的过去 · 岁月的余烬\n我为你展开另一卷虚构的旧事。一批书迟迟不能付印，工匠们为封面的纹样争执不休。你撤去繁复的花纹，定下开印的时辰，当众许诺：若误了交期，由你担责。那批书如期送出。从那以后，每逢众人拿不定主意，他们便望向你。\n\nⅡ · 你的现在 · 帷幕下的心火\n如今，印坊接了更大的订单。排字工将一张校样推到你面前，指出扉页上的作者姓名少了一个字。你果断、坚毅，却也固执。望着已经印好的几摞扉页，你不愿刚下的命令又由自己收回。『照原样印。』那人收起红笔。交书之日，整批书被退了回来；工匠们又将装好的书一本本拆开。\n\nⅢ · 你的未来 · 雾中未启之门\n来日，又一张校样或许会送到你手中。你也许会亲手停下印机，认下那几摞废纸，工匠仍敢将红笔划过你定下的字句。也许递来的纸上再无红圈，错误却随一册册书送往远处。错字不因印了千遍，就成了正字。\n"
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": 49737791510,
+      "name": "M1 front-only real-model browser smoke",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49737791544,
+      "name": "Web checks",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 49737791562,
+      "name": "Publish Faceface HTTPS test site",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16970942208,
+      "name": "faceface-report-review",
+      "expired": false
+    },
+    {
+      "id": 16970203206,
+      "name": "faceface-m1-build",
+      "expired": false
+    }
+  ],
+  "source": "Actual Actions job log, makeReading/shortLifeReadingAsText exports.",
+  "scope": "T01 V3 frozen per user style approval; only T04 trial added.",
+  "approved_t01_export_unchanged": true,
+  "t04_user_approval": "pending",
+  "limits": [
+    "Full-site unique=false; original review/gate unchanged.",
+    "T04 printing-house events are fictional extensions, not ancient statements or personal predictions.",
+    "T04 motivation and restraint need user review; no independent or release approval."
+  ]
+}
