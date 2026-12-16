@@ -133,14 +133,14 @@ test("oracle is clearly fictional, bilingual and excludes technical report conte
  });
 
 import {buildOracle} from "../src/oracle.ts";
-test("fused oracle hides internal names and reconciles distinct narrative themes in all three chapters",()=>{
+test("single-story pilot hides internal names and develops the same tension",()=>{
  const ids=["MY25-CHIN-WIDE-01","MY25-MOUTH-OX-01"];
  for(const lang of ["en","zh"]){
   const r=buildOracle(ids,lang);
   assert.deepEqual(r.cardIds,ids);
   assert.equal(r.title,lang==="en"?"The Fool's Oracle":"愚者的神谕");
-  assert.match(r.chapters[1].text,lang==="en"?/steady and deliberate.*cost of your delay.*deliberation meets resolve/:/沉稳而慎重.*等待的代价.*审慎与果断/);
-  assert.match(r.chapters[2].text,lang==="en"?/reflection and action temper each other/:/判断与行动彼此制衡/);
+  assert.match(r.chapters[1].text,lang==="en"?/steady and deliberate.*hesitation.*choice may no longer be yours/:/沉稳、慎重.*迟疑.*抉择或许已不再属于你/);
+  assert.match(r.chapters[2].text,lang==="en"?/Neither path is written/:/那两条路，都未曾写定/);
   assert.doesNotMatch(r.chapters.map(c=>c.text).join(" "),/MY25-|pdfPage|sourceContext|derivation|守土者|守炉人/);
  }
 });
@@ -149,8 +149,8 @@ test("explicit three-region combinations produce the same coherent story regardl
  for(const lang of ["en","zh"]){
  const a=buildOracle(ids,lang),b=buildOracle([...ids].reverse(),lang);
  assert.deepEqual(a.chapters,b.chapters);
- assert.match(a.chapters[1].text,lang==="en"?/rounded brushstrokes.*lengthwise brushstrokes.*the earth/:/圆形的笔势.*纵长的笔势.*大地/);
- assert.match(a.chapters[2].text,lang==="en"?/reflection and action temper each other/:/判断与行动彼此制衡/);
+ assert.match(a.chapters[0].text,lang==="en"?/rounded brushstrokes.*lengthwise brushstrokes.*the earth/:/圆形的笔势.*纵长的笔势.*大地/);
+ assert.match(a.chapters[2].text,lang==="en"?/Neither path is written/:/那两条路，都未曾写定/);
  }
 });
 

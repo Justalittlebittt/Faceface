@@ -546,7 +546,7 @@ test("no matching photographed shape produces no fabricated historical personal 
   assert.equal(reading.featuredLinks.length,0);
   assert.equal(reading.lifeNarratives.length,0);
   const short=shortLifeReadingAsText(reading,"en");
-  assert.match(short,/no particular character is assigned/i);
+  assert.match(short,/Your nature is not judged or named by an empty sheet/i);
   assert.doesNotMatch(short,/LOOKING BACK \(POSSIBILITY\)/);
 });
 

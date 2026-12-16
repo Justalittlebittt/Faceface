@@ -4,3 +4,5 @@
 - Do not move to launch or unrelated tooling while npm run report:gate is blocked, except a genuine blocker to report evaluation. Existing noindex test preview may update for acceptance. The target standard and independent/user approval cannot be self-approved or loosened by the developer. Preserve original evidence; no personal inference or invented source.
 - Keep existing approved UI/camera/privacy. Developer may freely choose implementation, not change product goal. User may authorize contract or fixtures changes; independent review must be a real separate reviewer or user, not this developer impersonating one.
 - Commit meaningful batches and overwrite ACTIVE_HANDOFF.md with verified results and evidence, current blockers, exactly one next deliverable and its stop condition. Report only verified outcomes. Stop for real limits or a completed batch, not every local issue.
+
+- User-approved 2026-12-16 narrative pilot: follow latest REPORT_CONTRACT section. Only T01 + unmatched fallback until explicit user approval of actual bilingual output; do not migrate other routes, even if tests pass. No card rework, camera, layout, online model, or original gate changes.
