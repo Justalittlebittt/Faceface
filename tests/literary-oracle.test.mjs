@@ -53,7 +53,9 @@ test("real makeReading and export: all ten fixtures, both languages, no known st
    for(const id of r.oracle.literaryTrace.motifIds)assert.ok(pilot.motifs.some(m=>m.id===id));
    for(const c of r.oracle.chapters)assert.equal(c.text,pilot.story.beats[c.id].text[lang]);
    assert.match(r.oracle.chapters[0].text,lang==="en"?/keeper stayed.*grew colder/:/那人得以留下.*冷了几分/);
-   assert.match(r.oracle.chapters[1].text,lang==="en"?/steady and deliberate.*accusation is untrue.*sets the key.*bore it alone/:/沉稳、慎重.*指责失实.*钥匙放在你面前.*独自承受/);
+   assert.match(r.oracle.chapters[1].text,lang==="en"?/whose side you are on.*steady and deliberate.*accusation is untrue.*not joining in.*lays the key/:/站在哪一边.*沉稳、慎重.*指责失实.*不附和.*钥匙放在你面前/);
+   assert.doesNotMatch(r.oracle.chapters[1].text,/冷淡|coldness|独自承受了它|bore it alone/i);
+   assert.match(r.oracle.chapters[2].text,lang==="en"?/The truth may find its place\. The key may not\.$/:/真相有归处，那把钥匙却未必有。$/);
    assert.match(r.oracle.chapters[2].text,lang==="en"?/take the seat beside you again.*seat may remain empty/:/重新坐到你身旁.*座位从此空着/);
    assert.doesNotMatch(out,/古卷题记|From the old scroll|细长的笔势|方阔的笔势|elongated brushstrokes|squared brushstrokes/);
 

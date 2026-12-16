@@ -139,7 +139,7 @@ test("single-story pilot hides internal names and develops the same tension",()=
   const r=buildOracle(ids,lang);
   assert.deepEqual(r.cardIds,ids);
   assert.equal(r.title,lang==="en"?"The Fool's Oracle":"愚者的神谕");
-  assert.match(r.chapters[1].text,lang==="en"?/steady and deliberate.*accusation is untrue.*bore it alone/:/沉稳、慎重.*指责失实.*独自承受/);
+  assert.match(r.chapters[1].text,lang==="en"?/whose side you are on.*steady and deliberate.*accusation is untrue.*not joining in.*lays the key/:/站在哪一边.*沉稳、慎重.*指责失实.*不附和.*钥匙放在你面前/);
   assert.match(r.chapters[2].text,lang==="en"?/take the seat beside you again.*seat may remain empty/:/重新坐到你身旁.*座位从此空着/);
   assert.doesNotMatch(r.chapters.map(c=>c.text).join(" "),/MY25-|pdfPage|sourceContext|derivation|守土者|守炉人/);
  }
