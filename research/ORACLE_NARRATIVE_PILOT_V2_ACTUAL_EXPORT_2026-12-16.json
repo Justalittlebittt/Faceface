@@ -1,0 +1,96 @@
+{
+  "verified_commit": "65acb26dd6990e5c735742241437d1cca9c22978",
+  "run_id": 49734769506,
+  "job_id": 153209093092,
+  "tests": {
+    "tests": 112,
+    "pass": 112,
+    "fail": 0
+  },
+  "review": {
+    "cases": 10,
+    "outputs": 20,
+    "autoPassed": false,
+    "bilingual": true,
+    "unique": false,
+    "approved": false,
+    "releaseAllowed": false,
+    "digest": "8d5c249903df916def38c7038d2fb4280417e04dd730805a9e6ee5b992b00611",
+    "failed": []
+  },
+  "preview": {
+    "routes": 1,
+    "outputs": 20,
+    "matched": 16,
+    "examples": [
+      {
+        "fixture": "neutral",
+        "lang": "en",
+        "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. The story is invented; the photo supplies imagery only.\n\nThe Unwritten Page\n\nⅠ · Your past · Echoes of the vanished years\nYour earlier years rest on the unwritten side of the page. They carry a weight of their own; this oracle does not inscribe them for you.\n\nⅡ · Your present · The flame beneath the veil\nNo usable cultural image has emerged on this page. Your nature is not judged or named by an empty sheet.\n\nⅢ · Your future · Beyond the mist\nThe years you have yet to reach remain beyond the page. What lies past the door is unseen; no ending is sealed here.\n"
+      },
+      {
+        "fixture": "neutral",
+        "lang": "zh",
+        "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。故事为虚构，照片仅提供文化意象。\n\n未书之页\n\nⅠ · 你的过去 · 岁月的余烬\n你的旧日留在未书的纸背，岁月有其真实的重量，却不由这则神谕替你落笔。\n\nⅡ · 你的现在 · 帷幕下的心火\n此页未显出可用的文化意象。你的心性不在一张空白纸上受审，也无须由它定名。\n\nⅢ · 你的未来 · 雾中未启之门\n你尚未抵达的岁月，仍在纸外。门后的景色未显，结局也不在此刻落定。\n"
+      },
+      {
+        "fixture": "narrow-eye-wide-mouth",
+        "lang": "en",
+        "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. The story is invented; the photo supplies imagery only.\n\nThe Fool's Oracle\n\nⅠ · Your past · Echoes of the vanished years\nI open an imagined record of your past. When an entry in the accounts could not be reconciled, the others accused the keeper of dishonesty. You refused to join their condemnation and searched the old records until you found the missing entry on another page. The keeper stayed; those who had pressed you to take sides grew colder towards you. In time, you shared responsibility with that person, entrusting each other with more than the accounts.\n\nⅡ · Your present · The flame beneath the veil\nNow the person who once shared that trust with you stands before the others again. You are steady and deliberate; even amid raised voices, you retain your own judgment. You know one accusation is untrue, yet you leave it unanswered. There is a coldness in you, too: you assume that because your own mind is clear, others understand where you stand. When the gathering ends, your companion sets the key before you and says only, 'So you think that of me as well.' You never agreed with the accusation, but the person who trusted you bore it alone.\n\nⅢ · Your future · Beyond the mist\nWhere that key will come to rest is not yet written. One day your companion may learn that you never agreed with the others, and take the seat beside you again; yet each new act of trust may carry a reserve that was absent before. Or the seat may remain empty, and even when the truth comes to light, that person may no longer bring their grievances to you. Neither path beyond the mist has received its final stroke.\n"
+      },
+      {
+        "fixture": "narrow-eye-wide-mouth",
+        "lang": "zh",
+        "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。故事为虚构，照片仅提供文化意象。\n\n愚者的神谕\n\nⅠ · 你的过去 · 岁月的余烬\n我为你展开一卷虚构的旧事。一笔账对不上，众人便认定保管账册的人有所欺瞒。你未随声指责，而是翻查旧账，终于在另一页找到了那笔款项。那人得以留下，催你表态的人却自此对你冷了几分。后来，你与那人共同掌管事务，彼此托付的，不只是账册。\n\nⅡ · 你的现在 · 帷幕下的心火\n如今，那个曾与你共掌事务的人，又被推到了众人面前。你沉稳、慎重，即使四周尽是怒声，心中仍有自己的判断。你明知其中一句指责失实，却没有反驳。你也有冷淡的一面：总以为自己心中有数，旁人便能明白你的立场。散席时，那人把钥匙放在你面前，只说了一句：『原来你也是这样想的。』你不曾赞同那句指责，却让曾经信任你的人独自承受了它。\n\nⅢ · 你的未来 · 雾中未启之门\n那把钥匙的归处，尚未写定。也许有一日，那人会知晓你当时并未认同众人的指责，重新坐到你身旁；只是往后的每一次托付，都少了几分昔日的毫无保留。也许那张座位从此空着，即使真相后来显露，那人也不再将自己的委屈交给你。雾后的两条路，都未落下最后一笔。\n"
+      },
+      {
+        "fixture": "uncertain",
+        "lang": "en",
+        "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. The story is invented; the photo supplies imagery only.\n\nThe Veiled Page\n\nⅠ · Your past · Echoes of the vanished years\nYour earlier years lie beyond a veil of mist. They have their own shape, but this blank page does not bear witness to them.\n\nⅡ · Your present · The flame beneath the veil\nThe mist has not cleared; no sufficiently distinct cultural image appears here. Your nature is not named by this obscurity.\n\nⅢ · Your future · Beyond the mist\nThe landscape ahead of you has not appeared. Beyond the mist is no predetermined ending, only years not yet inscribed.\n"
+      },
+      {
+        "fixture": "uncertain",
+        "lang": "zh",
+        "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。故事为虚构，照片仅提供文化意象。\n\n雾隐之页\n\nⅠ · 你的过去 · 岁月的余烬\n你的旧日隔着一层未散的雾。那里的经历自有其形，却不由这页空白替它们作证。\n\nⅡ · 你的现在 · 帷幕下的心火\n雾未散尽，此页没有足够清晰的文化意象。你的心性不因这一片模糊而被定名。\n\nⅢ · 你的未来 · 雾中未启之门\n你前方的景色仍未显现。雾的尽头不是一个已经写好的结局，而是尚未落笔的年月。\n"
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": 49734769510,
+      "name": "M1 front-only real-model browser smoke",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49734769506,
+      "name": "Web checks",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 49734769614,
+      "name": "Publish Faceface HTTPS test site",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16969472442,
+      "name": "faceface-report-review",
+      "expired": false
+    },
+    {
+      "id": 16969369285,
+      "name": "faceface-m1-build",
+      "expired": false
+    }
+  ],
+  "source": "Decoded actual Actions log, makeReading/shortLifeReadingAsText exports; not handwritten samples.",
+  "limits": [
+    "T01 matched bodies intentionally identical; original full-site uniqueness check fails and is unchanged. No forced epigraph or invented differences.",
+    "Relationship scenes are modern fiction, not ancient statements or photo-derived personal facts.",
+    "User content approval and independent review remain pending."
+  ]
+}
