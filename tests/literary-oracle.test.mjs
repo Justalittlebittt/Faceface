@@ -45,10 +45,10 @@ test("actual makeReading and export cover every route and fixture in both langua
    assert.deepEqual(en.oracle.literaryTrace,zh.oracle.literaryTrace);
    for(const [lang,r] of [["en",en],["zh",zh]]){
     const out=shortLifeReadingAsText(r,lang);
-    assert.doesNotMatch(out,/MY1925-|MY25-|V[12]-[SL]\\d|researchCommit|passageIds|PDF|T0[1-8]/);
+    assert.doesNotMatch(out,/MY1925-|MY25-|V[12]-[SL]\d|researchCommit|passageIds|PDF|T0[1-8]/);
     assert.match(out,lang==="en"?/fictional oracle/:/虚构神谕/);
     assert.equal(r.oracle.chapters.length,3);
-    assert.ok(r.oracle.chapters.every(c=>lang==="en"?/\\byou(?:r|rs|rself)?\\b/i.test(c.text):c.text.includes("你")));
+    assert.ok(r.oracle.chapters.every(c=>lang==="en"?/\byou(?:r|rs|rself)?\b/i.test(c.text):c.text.includes("你")));
     assert.ok(!seen[lang].has(out),f.id+" "+lang);seen[lang].add(out);
     if(!r.oracle.literaryTrace)continue;
     for(const id of r.oracle.literaryTrace.motifIds){const m=data.motifs.find(m=>m.id===id);for(const c of r.oracle.chapters)assert.ok(c.text.includes(m[lang]),f.id);}
