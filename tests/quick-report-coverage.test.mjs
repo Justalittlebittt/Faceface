@@ -139,8 +139,8 @@ test("single-story pilot hides internal names and develops the same tension",()=
   const r=buildOracle(ids,lang);
   assert.deepEqual(r.cardIds,ids);
   assert.equal(r.title,lang==="en"?"The Fool's Oracle":"愚者的神谕");
-  assert.match(r.chapters[1].text,lang==="en"?/steady and deliberate.*hesitation.*choice may no longer be yours/:/沉稳、慎重.*迟疑.*抉择或许已不再属于你/);
-  assert.match(r.chapters[2].text,lang==="en"?/Neither path is written/:/那两条路，都未曾写定/);
+  assert.match(r.chapters[1].text,lang==="en"?/steady and deliberate.*accusation is untrue.*bore it alone/:/沉稳、慎重.*指责失实.*独自承受/);
+  assert.match(r.chapters[2].text,lang==="en"?/take the seat beside you again.*seat may remain empty/:/重新坐到你身旁.*座位从此空着/);
   assert.doesNotMatch(r.chapters.map(c=>c.text).join(" "),/MY25-|pdfPage|sourceContext|derivation|守土者|守炉人/);
  }
 });
@@ -149,8 +149,9 @@ test("explicit three-region combinations produce the same coherent story regardl
  for(const lang of ["en","zh"]){
  const a=buildOracle(ids,lang),b=buildOracle([...ids].reverse(),lang);
  assert.deepEqual(a.chapters,b.chapters);
- assert.match(a.chapters[0].text,lang==="en"?/rounded brushstrokes.*lengthwise brushstrokes.*the earth/:/圆形的笔势.*纵长的笔势.*大地/);
- assert.match(a.chapters[2].text,lang==="en"?/Neither path is written/:/那两条路，都未曾写定/);
+ assert.deepEqual(a.literaryTrace.motifIds,b.literaryTrace.motifIds);
+ assert.doesNotMatch(a.chapters.map(c=>c.text).join(" "),/古卷题记|From the old scroll/);
+ assert.match(a.chapters[2].text,lang==="en"?/take the seat beside you again.*seat may remain empty/:/重新坐到你身旁.*座位从此空着/);
  }
 });
 

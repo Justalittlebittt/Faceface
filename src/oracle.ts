@@ -23,13 +23,10 @@ export function buildOracle(cardIds:string[], language:Language, hasUncertainFea
  }
  const story=pilot.story;
  const motifs=pilot.motifs.filter(m=>ids.includes(m.id));
- // One optional cultural epigraph, never a scene or personality selector.
- const words=motifs.map(m=>m[language]);
- const caption=en?words.join(" · "):words.join("、");
- const epigraph=en?"From the old scroll: "+caption+".\n\n":"古卷题记："+caption+"。\n\n";
+ // The pilot has no natural public motif: retain cultural matches internally only.
  return {
   title:en?"The Fool's Oracle":"愚者的神谕",notice,cardIds:ids,
-  chapters:chapters({past:epigraph+story.beats.past.text[language],present:story.beats.present.text[language],future:story.beats.future.text[language]}),
+  chapters:chapters({past:story.beats.past.text[language],present:story.beats.present.text[language],future:story.beats.future.text[language]}),
   literaryTrace:{routeId:story.id,primaryTheme:story.primaryTheme,supportingTheme:null,motifIds:motifs.map(m=>m.id),chapters:{past:story.beats.past.trace,present:story.beats.present.trace,future:story.beats.future.trace},researchCommit:pilot.research_commit}
  };
 }
