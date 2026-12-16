@@ -1,0 +1,2484 @@
+{
+  "schema": "faceface-literary-content-v2",
+  "date": "2026-12-16",
+  "input_commit": "2d1b3808ac1d1dc0b020182c38df8b63025c1f23",
+  "theme_file": "research/MAIYI_LITERARY_THEMES_V2.json",
+  "source_files": [
+    "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+    "research/MAIYI_VOLUME2_LOCAL_SOURCE_EXTRACTS_V2.json",
+    "research/MAIYI_VOLUME2_TARGETED_EXTRACTS_2026-12-15.json",
+    "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json"
+  ],
+  "scope": {
+    "source_passages_examined": 78,
+    "method": "Reopened four stored source indexes, checked per-card relevant passage scope and per-field gaps; exact cited fragments matched stored source text. No new PDF page inspection or independent collation.",
+    "unsearched": "Uninspected original pages remain unknown. No whole-book absence claim.",
+    "fictional_only": "Internal literary material; no appearance-to-personality mapping or inference about real people."
+  },
+  "cards": [
+    {
+      "id": "T01",
+      "name": "安定自持",
+      "name_en": "Steadiness and self-possession",
+      "status": "editorial_content_candidate_complete_not_approved",
+      "source_gate_passed": false,
+      "runtime_eligible": false,
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "沉稳、自持，面对纷扰、得失与喜怒保持内在秩序。",
+            "en": "Steadiness and self-possession amid upheaval, gain, loss and emotion."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "喜怒不動其心",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S05",
+              "quote": "萬態紛錯於前而心常一",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S10",
+              "quote": "得失不足以暴其氣",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "得失喜怒不轻易动摇其心。",
+            "en": "Remain inwardly steady amid reversals and emotion."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "喜怒不動其心",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S10",
+              "quote": "得失不足以暴其氣",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "遇到互相冲突的消息，先区分已知事实和不确定之处，再决定是否行动。",
+            "en": "When accounts conflict, separate established facts from uncertainties before acting."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "萬態紛錯於前而心常一",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "gap_review": {
+            "field": "behavior",
+            "searched_passage_ids": [
+              "V1-S03",
+              "V1-S05",
+              "V1-S08",
+              "V1-S10",
+              "V1-S15",
+              "V1-S19",
+              "V1-S27",
+              "MY1925-T-185",
+              "V2-L10"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "MY1925-T-185",
+                "reason": "不泥于文属于相术研习"
+              },
+              {
+                "passage_id": "V2-L10",
+                "reason": "通变附眉形条件"
+              }
+            ],
+            "result": "未见具体核实消息的流程。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "外物扰动之中仍能自安。",
+            "en": "Maintain composure amid external disturbances."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S27",
+              "quote": "吾能自安。物不能擾",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "在众人急于表态时，保留重新理解情况的空间。",
+            "en": "When others rush to take sides, leave room to reconsider the situation."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "萬態紛錯於前而心常一",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "gap_review": {
+            "field": "strength",
+            "searched_passage_ids": [
+              "V1-S03",
+              "V1-S05",
+              "V1-S08",
+              "V1-S10",
+              "V1-S15",
+              "V1-S19",
+              "V1-S27",
+              "MY1925-T-185",
+              "V2-L10"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "MY1925-T-185",
+                "reason": "不泥于文属于相术研习"
+              },
+              {
+                "passage_id": "V2-L10",
+                "reason": "通变附眉形条件"
+              }
+            ],
+            "result": "未见集体表态场景的具体优势。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "安不等于不变通；不变通是界限而非安定必然后果。",
+            "en": "Steadiness is not inflexibility; the latter is a boundary, not an inevitable effect."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S19",
+              "quote": "安不愚",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S19",
+              "quote": "愚者不變通也",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "角色若反复等待确定信号，可能错过有时限的行动，让同行者承担等待成本。",
+            "en": "A character who repeatedly waits for certainty may miss a deadline and make others bear the cost of delay."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S19",
+              "quote": "安不愚",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "gap_review": {
+            "field": "weakness",
+            "searched_passage_ids": [
+              "V1-S03",
+              "V1-S05",
+              "V1-S08",
+              "V1-S10",
+              "V1-S15",
+              "V1-S19",
+              "V1-S27",
+              "MY1925-T-185",
+              "V2-L10"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "MY1925-T-185",
+                "reason": "不泥于文属于相术研习"
+              },
+              {
+                "passage_id": "V2-L10",
+                "reason": "通变附眉形条件"
+              }
+            ],
+            "result": "未见安定导致错失时限的明确因果。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "kind": "editorial_semantic_relation",
+          "text": {
+            "zh": "心定与临事刚毅不同；可以形成审慎判断与及时行动的文学张力。",
+            "en": "Composure and resolve are distinct, allowing tension between reflection and timely action."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "萬態紛錯於前而心常一",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S05",
+              "quote": "臨事剛毅",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "编辑归纳的文学张力，非古籍因果结论。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "消息不完整而行动窗口即将关闭时，角色在继续等待与承担不确定性之间取舍。",
+            "en": "When information is incomplete and time runs out, the character must choose between waiting and acting under uncertainty."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S19",
+              "quote": "安不愚",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S05",
+              "quote": "臨事剛毅",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "gap_review": {
+            "field": "conflict",
+            "searched_passage_ids": [
+              "V1-S03",
+              "V1-S05",
+              "V1-S08",
+              "V1-S10",
+              "V1-S15",
+              "V1-S19",
+              "V1-S27",
+              "MY1925-T-185",
+              "V2-L10"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "MY1925-T-185",
+                "reason": "不泥于文属于相术研习"
+              },
+              {
+                "passage_id": "V2-L10",
+                "reason": "通变附眉形条件"
+              }
+            ],
+            "result": "时间压力及决策两难为文学情境。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "name": "宽容有度",
+      "name_en": "Breadth and measure",
+      "status": "editorial_content_candidate_complete_not_approved",
+      "source_gate_passed": false,
+      "runtime_eligible": false,
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "宽厚、能容，重器量与分寸。",
+            "en": "Breadth, tolerance and a sense of measure."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S04",
+              "quote": "器宏則能容",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S10",
+              "quote": "於量為有度",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S12",
+              "quote": "其氣寬可以容物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "宽可以容物，量有度。",
+            "en": "Make room for others, with a sense of measure."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S12",
+              "quote": "其氣寬可以容物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S10",
+              "quote": "於量為有度",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "发生分歧时先听完双方理由，再划分自己愿意承担的事项。",
+            "en": "Hear both accounts of a disagreement before deciding what responsibility to accept."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S12",
+              "quote": "其氣寬可以容物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S10",
+              "quote": "於量為有度",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "gap_review": {
+            "field": "behavior",
+            "searched_passage_ids": [
+              "V1-S04",
+              "V1-S10",
+              "V1-S12",
+              "V1-S16",
+              "V1-S42",
+              "V1-S51",
+              "V1-S52",
+              "V2-L06",
+              "V2-S04"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S42",
+                "reason": "手形条件"
+              },
+              {
+                "passage_id": "V1-S51",
+                "reason": "眼慈轻财附形貌条件"
+              },
+              {
+                "passage_id": "V1-S52",
+                "reason": "鼻形与财裕条件"
+              },
+              {
+                "passage_id": "V2-L06",
+                "reason": "困穷情态附贫富断语"
+              }
+            ],
+            "result": "未见倾听双方与划分责任的具体做法。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "器宏能容是原书所肯定的器量。",
+            "en": "The text praises the capacity to accommodate others."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S04",
+              "quote": "器宏則能容",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S12",
+              "quote": "其氣寬可以容物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "保留不同意见，使争执有机会出现另一种解决方案。",
+            "en": "Keeping dissenting views in consideration may reveal another way to resolve a dispute."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S04",
+              "quote": "器宏則能容",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "gap_review": {
+            "field": "strength",
+            "searched_passage_ids": [
+              "V1-S04",
+              "V1-S10",
+              "V1-S12",
+              "V1-S16",
+              "V1-S42",
+              "V1-S51",
+              "V1-S52",
+              "V2-L06",
+              "V2-S04"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S42",
+                "reason": "手形条件"
+              },
+              {
+                "passage_id": "V1-S51",
+                "reason": "眼慈轻财附形貌条件"
+              },
+              {
+                "passage_id": "V1-S52",
+                "reason": "鼻形与财裕条件"
+              },
+              {
+                "passage_id": "V2-L06",
+                "reason": "困穷情态附贫富断语"
+              }
+            ],
+            "result": "未见争执解决方案形成的具体论述。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "狭隘属于宽容不足；有度是另一项界限。",
+            "en": "Narrowness is a deficiency of breadth; measure is a separate boundary."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S12",
+              "quote": "不寬則隘",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S10",
+              "quote": "於量為有度",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "一再替失约者收拾残局，可能纵容失责，使负担长期落在自己或别人身上。",
+            "en": "Repeatedly covering for someone who breaks agreements may enable irresponsibility and shift the burden onto oneself or others."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S10",
+              "quote": "於量為有度",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "gap_review": {
+            "field": "weakness",
+            "searched_passage_ids": [
+              "V1-S04",
+              "V1-S10",
+              "V1-S12",
+              "V1-S16",
+              "V1-S42",
+              "V1-S51",
+              "V1-S52",
+              "V2-L06",
+              "V2-S04"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S42",
+                "reason": "手形条件"
+              },
+              {
+                "passage_id": "V1-S51",
+                "reason": "眼慈轻财附形貌条件"
+              },
+              {
+                "passage_id": "V1-S52",
+                "reason": "鼻形与财裕条件"
+              },
+              {
+                "passage_id": "V2-L06",
+                "reason": "困穷情态附贫富断语"
+              }
+            ],
+            "result": "未见宽容过量导致纵容失责的直接论述。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "kind": "editorial_semantic_relation",
+          "text": {
+            "zh": "容纳不同与保持分寸可以并存，不等于接受一切行为。",
+            "en": "Accommodating difference and maintaining measure can coexist."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S12",
+              "quote": "其氣寬可以容物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S10",
+              "quote": "於量為有度",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "编辑归纳的文学张力，非古籍因果结论。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "面对需要帮助却反复逃避责任的人，角色在体谅与共同规则之间产生拉扯。",
+            "en": "Faced with someone in difficulty who repeatedly avoids responsibility, the character struggles between compassion and shared rules."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S10",
+              "quote": "於量為有度",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "gap_review": {
+            "field": "conflict",
+            "searched_passage_ids": [
+              "V1-S04",
+              "V1-S10",
+              "V1-S12",
+              "V1-S16",
+              "V1-S42",
+              "V1-S51",
+              "V1-S52",
+              "V2-L06",
+              "V2-S04"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S42",
+                "reason": "手形条件"
+              },
+              {
+                "passage_id": "V1-S51",
+                "reason": "眼慈轻财附形貌条件"
+              },
+              {
+                "passage_id": "V1-S52",
+                "reason": "鼻形与财裕条件"
+              },
+              {
+                "passage_id": "V2-L06",
+                "reason": "困穷情态附贫富断语"
+              }
+            ],
+            "result": "具体责任冲突为文学引申。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "name": "温和通达",
+      "name_en": "Harmony in dealing with others",
+      "status": "editorial_content_candidate_complete_not_approved",
+      "source_gate_passed": false,
+      "runtime_eligible": false,
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "温和、平和待人，而不以软弱为理想。",
+            "en": "Gentleness in dealing with others, distinguished from weakness."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S12",
+              "quote": "和可以接物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S22",
+              "quote": "和不弱",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S13",
+              "quote": "和而不暴",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_qi_context"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "以和接物，和而不暴。",
+            "en": "Meet others with harmony rather than aggression."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S12",
+              "quote": "和可以接物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S13",
+              "quote": "和而不暴",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_qi_context"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "意见相左时平静指出分歧，不立即把争论变成对人的攻击。",
+            "en": "State disagreements calmly rather than turn them into personal attacks."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S12",
+              "quote": "和可以接物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S22",
+              "quote": "和不弱",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "gap_review": {
+            "field": "behavior",
+            "searched_passage_ids": [
+              "V1-S07",
+              "V1-S08",
+              "V1-S12",
+              "V1-S13",
+              "V1-S22",
+              "V1-S23",
+              "V1-S29",
+              "V2-L01",
+              "V2-L06"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S29",
+                "reason": "肉形条件"
+              },
+              {
+                "passage_id": "V2-L01",
+                "reason": "唇形条件"
+              },
+              {
+                "passage_id": "V2-L06",
+                "reason": "传统贫富断语"
+              }
+            ],
+            "result": "未见具体对话策略。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "原书以可亲解释和，强调相接。",
+            "en": "The text describes harmony through approachability and engagement."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S22",
+              "quote": "和者可親",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S12",
+              "quote": "和可以接物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "平和表达使紧张的对话有机会继续，而非马上决裂。",
+            "en": "A calm manner may keep a strained conversation open."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S12",
+              "quote": "和可以接物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S22",
+              "quote": "和不弱",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "gap_review": {
+            "field": "strength",
+            "searched_passage_ids": [
+              "V1-S07",
+              "V1-S08",
+              "V1-S12",
+              "V1-S13",
+              "V1-S22",
+              "V1-S23",
+              "V1-S29",
+              "V2-L01",
+              "V2-L06"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S29",
+                "reason": "肉形条件"
+              },
+              {
+                "passage_id": "V2-L01",
+                "reason": "唇形条件"
+              },
+              {
+                "passage_id": "V2-L06",
+                "reason": "传统贫富断语"
+              }
+            ],
+            "result": "对话延续的具体因果未见明文。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "软弱和暴戾是不同方向的警示。",
+            "en": "Weakness and hostility are distinct warnings."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S22",
+              "quote": "和不弱",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S12",
+              "quote": "不和則戾",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "为避免当场不快而迟迟不拒绝，可能让对方误以为已经同意，积累难以履行的承诺。",
+            "en": "Delaying refusal to avoid discomfort may be mistaken for consent, creating commitments that cannot easily be kept."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S22",
+              "quote": "和不弱",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "gap_review": {
+            "field": "weakness",
+            "searched_passage_ids": [
+              "V1-S07",
+              "V1-S08",
+              "V1-S12",
+              "V1-S13",
+              "V1-S22",
+              "V1-S23",
+              "V1-S29",
+              "V2-L01",
+              "V2-L06"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S29",
+                "reason": "肉形条件"
+              },
+              {
+                "passage_id": "V2-L01",
+                "reason": "唇形条件"
+              },
+              {
+                "passage_id": "V2-L06",
+                "reason": "传统贫富断语"
+              }
+            ],
+            "result": "未见延迟拒绝导致误解承诺的直接论述。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "kind": "editorial_semantic_relation",
+          "text": {
+            "zh": "和不弱、刚不孤构成相处与立场的互补边界。",
+            "en": "Harmony without weakness and resolve without isolation offer complementary literary boundaries."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S22",
+              "quote": "和不弱",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S24",
+              "quote": "剛不孤",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "scope": "编辑归纳的文学张力，非古籍因果结论。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "珍视关系却必须拒绝不合理要求时，在维持和气与明确立场之间取舍。",
+            "en": "When refusing an unreasonable request from someone valued, balance harmony with clarity of position."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S22",
+              "quote": "和不弱",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S24",
+              "quote": "剛不孤",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "gap_review": {
+            "field": "conflict",
+            "searched_passage_ids": [
+              "V1-S07",
+              "V1-S08",
+              "V1-S12",
+              "V1-S13",
+              "V1-S22",
+              "V1-S23",
+              "V1-S29",
+              "V2-L01",
+              "V2-L06"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S29",
+                "reason": "肉形条件"
+              },
+              {
+                "passage_id": "V2-L01",
+                "reason": "唇形条件"
+              },
+              {
+                "passage_id": "V2-L06",
+                "reason": "传统贫富断语"
+              }
+            ],
+            "result": "具体拒绝情境属文学引申。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "name": "刚毅有节",
+      "name_en": "Resolve with restraint",
+      "status": "editorial_content_candidate_complete_not_approved",
+      "source_gate_passed": false,
+      "runtime_eligible": false,
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "刚毅、有立场，同时以不孤、不争为界限。",
+            "en": "Firm resolve bounded by the warnings against isolation and contention."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "臨事剛毅",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S24",
+              "quote": "剛不孤",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S23",
+              "quote": "怒不爭",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "临事刚毅；怒而不争。",
+            "en": "Face events resolutely, without turning anger into quarrelling."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "臨事剛毅",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S23",
+              "quote": "怒不爭",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "事务陷入停滞时明确下一步，承担自己决定带来的责任。",
+            "en": "When work stalls, identify the next action and accept responsibility for the decision."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "臨事剛毅",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "gap_review": {
+            "field": "behavior",
+            "searched_passage_ids": [
+              "V1-S05",
+              "V1-S09",
+              "V1-S12",
+              "V1-S14",
+              "V1-S19",
+              "V1-S23",
+              "V1-S24",
+              "V1-S29"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S09",
+                "reason": "声音取象"
+              },
+              {
+                "passage_id": "V1-S29",
+                "reason": "肉形条件"
+              }
+            ],
+            "result": "具体决策流程与责任承担未见明文。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "刚可以制物，是原书对刚的作用的表述。",
+            "en": "The text associates firmness with the capacity to deal with affairs."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S12",
+              "quote": "剛可以制物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "需要选择时，行动可使事务摆脱长期拖延。",
+            "en": "When a choice is required, action may move a stalled situation forward."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "臨事剛毅",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "gap_review": {
+            "field": "strength",
+            "searched_passage_ids": [
+              "V1-S05",
+              "V1-S09",
+              "V1-S12",
+              "V1-S14",
+              "V1-S19",
+              "V1-S23",
+              "V1-S24",
+              "V1-S29"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S09",
+                "reason": "声音取象"
+              },
+              {
+                "passage_id": "V1-S29",
+                "reason": "肉形条件"
+              }
+            ],
+            "result": "未见延误和行动效率的具体叙述。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "不刚则懦是刚的不足；孤与争是另外的边界，争利怒形于色为原书反面情境。",
+            "en": "Lack of resolve, isolation and contentious anger are distinct textual contrasts, including anger over gain."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S12",
+              "quote": "不剛則懦",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S24",
+              "quote": "剛不孤",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S23",
+              "quote": "怒不爭",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S14",
+              "quote": "爭可欲之利。悻悻然戾其色",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "若把反对意见视为阻碍，角色可能拒绝纠错，使伙伴不再提出问题，错误决定因此延续。",
+            "en": "Treating objections as obstacles may lead a character to resist correction; collaborators stop raising concerns and mistakes persist."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S24",
+              "quote": "剛不孤",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S23",
+              "quote": "怒不爭",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "gap_review": {
+            "field": "weakness",
+            "searched_passage_ids": [
+              "V1-S05",
+              "V1-S09",
+              "V1-S12",
+              "V1-S14",
+              "V1-S19",
+              "V1-S23",
+              "V1-S24",
+              "V1-S29"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S09",
+                "reason": "声音取象"
+              },
+              {
+                "passage_id": "V1-S29",
+                "reason": "肉形条件"
+              }
+            ],
+            "result": "未见拒绝纠错使团队沉默的因果。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "kind": "editorial_semantic_relation",
+          "text": {
+            "zh": "坚定并非必然排斥异议；刚毅与不孤可以并存。",
+            "en": "Firmness need not exclude dissent; resolve can coexist with connection."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "臨事剛毅",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S24",
+              "quote": "剛不孤",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "scope": "编辑归纳的文学张力，非古籍因果结论。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "已有投入使角色不愿改变决定，但新情况要求修正，形成坚持与纠错之间的冲突。",
+            "en": "Past investment makes the character reluctant to change course while new information calls for correction."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S24",
+              "quote": "剛不孤",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S19",
+              "quote": "安不愚",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "gap_review": {
+            "field": "conflict",
+            "searched_passage_ids": [
+              "V1-S05",
+              "V1-S09",
+              "V1-S12",
+              "V1-S14",
+              "V1-S19",
+              "V1-S23",
+              "V1-S24",
+              "V1-S29"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S09",
+                "reason": "声音取象"
+              },
+              {
+                "passage_id": "V1-S29",
+                "reason": "肉形条件"
+              }
+            ],
+            "result": "沉没投入与纠错为现代文学场景。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "name": "守正重义",
+      "name_en": "Integrity and principle",
+      "status": "editorial_content_candidate_complete_not_approved",
+      "source_gate_passed": false,
+      "runtime_eligible": false,
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "重操守、守正，不因荣辱轻易改变原则。",
+            "en": "Commitment to principle not easily altered by honour or disgrace."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "榮辱不易其操",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S12",
+              "quote": "正可以理物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "原书以孟子不愿万钟之禄为养气例。",
+            "en": "The text cites Mencius declining great emoluments as a cultivation example."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S14",
+              "quote": "孟子不願萬鍾之祿",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "改变约定可以获得额外好处时，先考虑是否违背原有承诺。",
+            "en": "When breaking an agreement would bring extra benefit, first consider the commitment already made."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "榮辱不易其操",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S14",
+              "quote": "孟子不願萬鍾之祿",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "gap_review": {
+            "field": "behavior",
+            "searched_passage_ids": [
+              "V1-S02",
+              "V1-S05",
+              "V1-S11",
+              "V1-S12",
+              "V1-S14",
+              "V1-S19",
+              "V1-S27",
+              "V1-S39",
+              "V1-S55",
+              "V2-L07",
+              "V2-L10",
+              "MY1925-T-185"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S02",
+                "reason": "土形诗信义附形貌条件"
+              },
+              {
+                "passage_id": "V1-S39",
+                "reason": "唇形忠信条件"
+              },
+              {
+                "passage_id": "V1-S55",
+                "reason": "历史女相伦理"
+              },
+              {
+                "passage_id": "MY1925-T-185",
+                "reason": "相术研习方法"
+              },
+              {
+                "passage_id": "V2-L10",
+                "reason": "眉形条件"
+              }
+            ],
+            "result": "利益与操守有原文；现代约定与履约未见具体论述。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "正可以理物是原书所述守正的作用。",
+            "en": "The text associates uprightness with ordering affairs."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S12",
+              "quote": "正可以理物",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "不随短期利益改变共同约定，使长期合作可能有更稳定的预期。",
+            "en": "Resisting short-term incentives to change shared agreements may create more stable expectations."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "榮辱不易其操",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S14",
+              "quote": "孟子不願萬鍾之祿",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "gap_review": {
+            "field": "strength",
+            "searched_passage_ids": [
+              "V1-S02",
+              "V1-S05",
+              "V1-S11",
+              "V1-S12",
+              "V1-S14",
+              "V1-S19",
+              "V1-S27",
+              "V1-S39",
+              "V1-S55",
+              "V2-L07",
+              "V2-L10",
+              "MY1925-T-185"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S02",
+                "reason": "土形诗信义附形貌条件"
+              },
+              {
+                "passage_id": "V1-S39",
+                "reason": "唇形忠信条件"
+              },
+              {
+                "passage_id": "V1-S55",
+                "reason": "历史女相伦理"
+              },
+              {
+                "passage_id": "MY1925-T-185",
+                "reason": "相术研习方法"
+              },
+              {
+                "passage_id": "V2-L10",
+                "reason": "眉形条件"
+              }
+            ],
+            "result": "长期合作预期为现代情节。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "不正则偏属于失正的反面，并非守操过量的后果。",
+            "en": "Deviation is the opposite of uprightness, not a stated effect of excessive integrity."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S12",
+              "quote": "不正則偏",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "把旧做法误当不可变的原则，环境变化后仍坚持旧方法，可能造成不必要的损失。",
+            "en": "Mistaking an old method for an unchangeable principle may cause avoidable losses when circumstances change."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "榮辱不易其操",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S19",
+              "quote": "安不愚",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "gap_review": {
+            "field": "weakness",
+            "searched_passage_ids": [
+              "V1-S02",
+              "V1-S05",
+              "V1-S11",
+              "V1-S12",
+              "V1-S14",
+              "V1-S19",
+              "V1-S27",
+              "V1-S39",
+              "V1-S55",
+              "V2-L07",
+              "V2-L10",
+              "MY1925-T-185"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S02",
+                "reason": "土形诗信义附形貌条件"
+              },
+              {
+                "passage_id": "V1-S39",
+                "reason": "唇形忠信条件"
+              },
+              {
+                "passage_id": "V1-S55",
+                "reason": "历史女相伦理"
+              },
+              {
+                "passage_id": "MY1925-T-185",
+                "reason": "相术研习方法"
+              },
+              {
+                "passage_id": "V2-L10",
+                "reason": "眉形条件"
+              }
+            ],
+            "result": "未见守操导致固守旧方法的直接因果。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "kind": "editorial_semantic_relation",
+          "text": {
+            "zh": "操守不易与安而能变通属于不同理想，可以形成原则与方法的文学张力。",
+            "en": "Constancy of principle and adaptability can form a literary tension between principle and method."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "榮辱不易其操",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S19",
+              "quote": "安不愚",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "scope": "编辑归纳的文学张力，非古籍因果结论。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "承诺无法按原方式履行时，在诚实说明并重新协商与维持表面承诺之间选择。",
+            "en": "When a commitment cannot be fulfilled as planned, choose between honest renegotiation and maintaining appearances."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "榮辱不易其操",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "gap_review": {
+            "field": "conflict",
+            "searched_passage_ids": [
+              "V1-S02",
+              "V1-S05",
+              "V1-S11",
+              "V1-S12",
+              "V1-S14",
+              "V1-S19",
+              "V1-S27",
+              "V1-S39",
+              "V1-S55",
+              "V2-L07",
+              "V2-L10",
+              "MY1925-T-185"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S02",
+                "reason": "土形诗信义附形貌条件"
+              },
+              {
+                "passage_id": "V1-S39",
+                "reason": "唇形忠信条件"
+              },
+              {
+                "passage_id": "V1-S55",
+                "reason": "历史女相伦理"
+              },
+              {
+                "passage_id": "MY1925-T-185",
+                "reason": "相术研习方法"
+              },
+              {
+                "passage_id": "V2-L10",
+                "reason": "眉形条件"
+              }
+            ],
+            "result": "现代履约协商为文学引申。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "name": "慎言有序",
+      "name_en": "Measured and ordered speech",
+      "status": "editorial_content_candidate_complete_not_approved",
+      "source_gate_passed": false,
+      "runtime_eligible": false,
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "慎重表达、有条理、不妄言。",
+            "en": "Careful, ordered and non-reckless speech."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "言不妄發",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S08",
+              "quote": "言有先後之敘",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_voice_context"
+            },
+            {
+              "passage_id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+              "classification": "historical_language_cultivation_candidate"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "言语有先后，不妄发；原书批评诽谤。",
+            "en": "Speak with order and restraint; the text criticizes slander."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "言不妄發",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S08",
+              "quote": "言有先後之敘",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_voice_context"
+            },
+            {
+              "passage_id": "V1-S17",
+              "quote": "誹謗多言謂之口賊",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_mouth_context"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "表达复杂意见时，先说已确认的事实，再说明判断和不确定之处。",
+            "en": "When explaining a complex view, distinguish facts, judgments and uncertainties."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S08",
+              "quote": "言有先後之敘",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_voice_context"
+            },
+            {
+              "passage_id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+              "classification": "historical_language_cultivation_candidate"
+            }
+          ],
+          "gap_review": {
+            "field": "behavior",
+            "searched_passage_ids": [
+              "V1-S05",
+              "V1-S08",
+              "V1-S17",
+              "V1-S26",
+              "V1-S53",
+              "MY1925-T-171",
+              "MY1925-T-191",
+              "MY1925-T-192",
+              "V2-L01"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S26",
+                "reason": "表达不足附传统断语"
+              },
+              {
+                "passage_id": "V1-S53",
+                "reason": "女相性别规范"
+              },
+              {
+                "passage_id": "V2-L01",
+                "reason": "唇形条件"
+              }
+            ],
+            "result": "未见现代事实与判断区分的结构。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "原书肯定言语伦序与不妄诞。",
+            "en": "The text values ordered speech and the absence of reckless claims."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S17",
+              "quote": "端厚不妄誕謂之口德",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_mouth_context"
+            },
+            {
+              "passage_id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+              "classification": "historical_language_cultivation_candidate"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "条理清楚的说明可能减少合作中对指令的误解。",
+            "en": "Clear explanations may reduce misunderstandings about instructions in collaboration."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S08",
+              "quote": "言有先後之敘",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_voice_context"
+            },
+            {
+              "passage_id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+              "classification": "historical_language_cultivation_candidate"
+            }
+          ],
+          "gap_review": {
+            "field": "strength",
+            "searched_passage_ids": [
+              "V1-S05",
+              "V1-S08",
+              "V1-S17",
+              "V1-S26",
+              "V1-S53",
+              "MY1925-T-171",
+              "MY1925-T-191",
+              "MY1925-T-192",
+              "V2-L01"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S26",
+                "reason": "表达不足附传统断语"
+              },
+              {
+                "passage_id": "V1-S53",
+                "reason": "女相性别规范"
+              },
+              {
+                "passage_id": "V2-L01",
+                "reason": "唇形条件"
+              }
+            ],
+            "result": "未见现代协作指令误解的具体因果。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "妄言、诽谤、无统绪与泛滥是原文明示反面，并非谨慎过度的同义词。",
+            "en": "Reckless claims, slander and disorder are explicit contrasts, not synonyms for excessive caution."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S17",
+              "quote": "誹謗多言謂之口賊",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_mouth_context"
+            },
+            {
+              "passage_id": "MY1925-T-191",
+              "quote": "若言無統緒。語多泛濫者。必妄而無趣。",
+              "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+              "classification": "historical_language_cultivation_candidate"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "总要把措辞推敲到完全满意才回应，可能错过澄清机会，使旁人把沉默当成认可。",
+            "en": "Waiting for perfectly worded replies may miss a chance to clarify and make others mistake silence for agreement."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "言不妄發",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S08",
+              "quote": "言有先後之敘",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_voice_context"
+            }
+          ],
+          "gap_review": {
+            "field": "weakness",
+            "searched_passage_ids": [
+              "V1-S05",
+              "V1-S08",
+              "V1-S17",
+              "V1-S26",
+              "V1-S53",
+              "MY1925-T-171",
+              "MY1925-T-191",
+              "MY1925-T-192",
+              "V2-L01"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S26",
+                "reason": "表达不足附传统断语"
+              },
+              {
+                "passage_id": "V1-S53",
+                "reason": "女相性别规范"
+              },
+              {
+                "passage_id": "V2-L01",
+                "reason": "唇形条件"
+              }
+            ],
+            "result": "未见谨慎导致沉默的直接因果。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "kind": "editorial_semantic_relation",
+          "text": {
+            "zh": "言语真实性和条理与藏发分寸不同，少说不是唯一理想。",
+            "en": "Truthfulness and order in speech differ from reserve; saying less is not the only ideal."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "言不妄發",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "MY1925-T-171",
+              "quote": "語言貴乎有倫序",
+              "source_file": "research/MAIYI_VOLUME5_ACTUAL_REVIEW_2026-12-14.json",
+              "classification": "historical_language_cultivation_candidate"
+            },
+            {
+              "passage_id": "V1-S18",
+              "quote": "藏不晦",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S20",
+              "quote": "發不露",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "scope": "编辑归纳的文学张力，非古籍因果结论。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "别人需要立即答复而核实尚未完成时，准确与及时成为同一场景中的取舍。",
+            "en": "When an immediate answer is needed before verification is complete, accuracy and timeliness come into tension."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S05",
+              "quote": "言不妄發",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            },
+            {
+              "passage_id": "V1-S08",
+              "quote": "言有先後之敘",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_voice_context"
+            }
+          ],
+          "gap_review": {
+            "field": "conflict",
+            "searched_passage_ids": [
+              "V1-S05",
+              "V1-S08",
+              "V1-S17",
+              "V1-S26",
+              "V1-S53",
+              "MY1925-T-171",
+              "MY1925-T-191",
+              "MY1925-T-192",
+              "V2-L01"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S26",
+                "reason": "表达不足附传统断语"
+              },
+              {
+                "passage_id": "V1-S53",
+                "reason": "女相性别规范"
+              },
+              {
+                "passage_id": "V2-L01",
+                "reason": "唇形条件"
+              }
+            ],
+            "result": "现代沟通时限为文学情境。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "name": "藏发有度",
+      "name_en": "Balance of reserve and expression",
+      "status": "editorial_content_candidate_complete_not_approved",
+      "source_gate_passed": false,
+      "runtime_eligible": false,
+      "core": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "藏与发有分寸；藏不晦、发不露为原书界定，保留其神气语境。",
+            "en": "Reserve and expression have distinct limits in the text's historical framework."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S18",
+              "quote": "藏不晦",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S20",
+              "quote": "發不露",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        }
+      ],
+      "behavior": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "藏者不露、发者发扬，轻佻为发的边界。",
+            "en": "Reserve is non-display and expression is bringing forth, with frivolous display as a boundary."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S18",
+              "quote": "藏者不露也",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S20",
+              "quote": "發者發揚也",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S20",
+              "quote": "露者輕佻也",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "不急于宣布未形成的打算，但共同事务需要时愿意说明真实立场。",
+            "en": "Avoid announcing unfinished intentions, yet state one's position when shared affairs require it."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S18",
+              "quote": "藏不晦",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S20",
+              "quote": "發不露",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "gap_review": {
+            "field": "behavior",
+            "searched_passage_ids": [
+              "V1-S02",
+              "V1-S05",
+              "V1-S17",
+              "V1-S18",
+              "V1-S20",
+              "V1-S26",
+              "V1-S49",
+              "V1-S50",
+              "V1-S53",
+              "MY1925-T-171"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S02",
+                "reason": "土形诗心谋难测"
+              },
+              {
+                "passage_id": "V1-S49",
+                "reason": "回顾动作条件"
+              },
+              {
+                "passage_id": "V1-S50",
+                "reason": "眼与言语动作条件"
+              },
+              {
+                "passage_id": "V1-S53",
+                "reason": "历史女相规范"
+              }
+            ],
+            "result": "原文未具体论述计划公开和共同事务。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "strength": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "原书肯定发扬与轻佻显露的区别，不是欺瞒他人的技能。",
+            "en": "The text distinguishes bringing forth from ostentation, not a skill for deceiving others."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S20",
+              "quote": "發者發揚也",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S20",
+              "quote": "露者輕佻也",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "适度保留私人想法并在必要时说明，可以保有自己的空间并使合作信息充分。",
+            "en": "Keeping private thoughts private while speaking when necessary can preserve personal space and keep collaborators informed."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S18",
+              "quote": "藏不晦",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S20",
+              "quote": "發不露",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "gap_review": {
+            "field": "strength",
+            "searched_passage_ids": [
+              "V1-S02",
+              "V1-S05",
+              "V1-S17",
+              "V1-S18",
+              "V1-S20",
+              "V1-S26",
+              "V1-S49",
+              "V1-S50",
+              "V1-S53",
+              "MY1925-T-171"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S02",
+                "reason": "土形诗心谋难测"
+              },
+              {
+                "passage_id": "V1-S49",
+                "reason": "回顾动作条件"
+              },
+              {
+                "passage_id": "V1-S50",
+                "reason": "眼与言语动作条件"
+              },
+              {
+                "passage_id": "V1-S53",
+                "reason": "历史女相规范"
+              }
+            ],
+            "result": "隐私与协作优势未见直接原文。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "weakness": [
+        {
+          "kind": "historical_paraphrase",
+          "text": {
+            "zh": "发的反面有轻佻；晦者无神为传统神气表述，不能直接解释成现代心理症状。",
+            "en": "Frivolous display is an explicit contrast; the historical description of obscurity is not a modern psychological symptom."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S20",
+              "quote": "露者輕佻也",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S18",
+              "quote": "晦者無神也",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "scope": "古籍历史修养语义；不作为现实人格证据。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "若把保留当成习惯，可能扣留共同决定所需的信息，使同伴无法及时判断甚至误解其意图。",
+            "en": "Habitual reserve may withhold information needed for a shared decision, leaving collaborators unable to judge in time or misunderstanding intentions."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S18",
+              "quote": "藏不晦",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "gap_review": {
+            "field": "weakness",
+            "searched_passage_ids": [
+              "V1-S02",
+              "V1-S05",
+              "V1-S17",
+              "V1-S18",
+              "V1-S20",
+              "V1-S26",
+              "V1-S49",
+              "V1-S50",
+              "V1-S53",
+              "MY1925-T-171"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S02",
+                "reason": "土形诗心谋难测"
+              },
+              {
+                "passage_id": "V1-S49",
+                "reason": "回顾动作条件"
+              },
+              {
+                "passage_id": "V1-S50",
+                "reason": "眼与言语动作条件"
+              },
+              {
+                "passage_id": "V1-S53",
+                "reason": "历史女相规范"
+              }
+            ],
+            "result": "未见藏过量导致合作误解的直接因果。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ],
+      "conflict": [
+        {
+          "kind": "editorial_semantic_relation",
+          "text": {
+            "zh": "藏与发互补，显隐分寸与言语条理不同。",
+            "en": "Reserve and expression are complementary, distinct from order in speech."
+          },
+          "evidence": [
+            {
+              "passage_id": "V1-S18",
+              "quote": "藏不晦",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S20",
+              "quote": "發不露",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S05",
+              "quote": "言不妄發",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text"
+            }
+          ],
+          "scope": "编辑归纳的文学张力，非古籍因果结论。"
+        },
+        {
+          "kind": "modern_fictional_extension",
+          "text": {
+            "zh": "保守个人计划与提供伙伴必要信息发生冲突时，必须决定何时、向谁表达。",
+            "en": "When keeping plans private conflicts with informing partners, decide when and to whom to speak."
+          },
+          "inspiration": [
+            {
+              "passage_id": "V1-S18",
+              "quote": "藏不晦",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            },
+            {
+              "passage_id": "V1-S20",
+              "quote": "發不露",
+              "source_file": "research/MAIYI_VOLUME1_TEMPERAMENT_SOURCE_EXTRACTS_V2.json",
+              "classification": "cultivation_text_in_shen_context"
+            }
+          ],
+          "gap_review": {
+            "field": "conflict",
+            "searched_passage_ids": [
+              "V1-S02",
+              "V1-S05",
+              "V1-S17",
+              "V1-S18",
+              "V1-S20",
+              "V1-S26",
+              "V1-S49",
+              "V1-S50",
+              "V1-S53",
+              "MY1925-T-171"
+            ],
+            "context_exclusions": [
+              {
+                "passage_id": "V1-S02",
+                "reason": "土形诗心谋难测"
+              },
+              {
+                "passage_id": "V1-S49",
+                "reason": "回顾动作条件"
+              },
+              {
+                "passage_id": "V1-S50",
+                "reason": "眼与言语动作条件"
+              },
+              {
+                "passage_id": "V1-S53",
+                "reason": "历史女相规范"
+              }
+            ],
+            "result": "现代信息共享矛盾为文学引申。",
+            "scope": "本轮重读四份原文索引78段/条，列出本卡相关范围；未新增原页读取，不宣称全书无对应。"
+          }
+        }
+      ]
+    }
+  ],
+  "held": {
+    "id": "T08",
+    "status": "held_not_a_card",
+    "checked_passage_ids": [
+      "V1-S04",
+      "V1-S12",
+      "V1-S21",
+      "V1-S31",
+      "V1-S44",
+      "V1-S45",
+      "V1-S50",
+      "V2-L08",
+      "V2-L10",
+      "V2-L11",
+      "MY1925-T-185"
+    ],
+    "finding": "识高能晓明确存在；器浅识卑是合并反面。清枯属于神气，聪明、性巧、通变另有形貌或相术研习条件。所查索引中没有足够独立反面和处世依据，暂缓，不声称全书无材料。"
+  },
+  "relationships": [
+    {
+      "themes": [
+        "T01",
+        "T04"
+      ],
+      "kind": "distinct",
+      "meaning": "心定与临事刚毅在同段并列，非必然共现。",
+      "passage_ids": [
+        "V1-S05"
+      ]
+    },
+    {
+      "themes": [
+        "T01",
+        "T05"
+      ],
+      "kind": "distinct",
+      "meaning": "喜怒不动与荣辱不易操分别讨论内在稳定和操守。",
+      "passage_ids": [
+        "V1-S05"
+      ]
+    },
+    {
+      "themes": [
+        "T01",
+        "T06"
+      ],
+      "kind": "contextual_relation",
+      "meaning": "论声有神气不安与表达失序的历史关系，不作为心理学因果。",
+      "passage_ids": [
+        "V1-S08"
+      ]
+    },
+    {
+      "themes": [
+        "T02",
+        "T03"
+      ],
+      "kind": "distinct",
+      "meaning": "容物与接物并列，器量与待人方式分开。",
+      "passage_ids": [
+        "V1-S12"
+      ]
+    },
+    {
+      "themes": [
+        "T02",
+        "T08"
+      ],
+      "kind": "distinct",
+      "meaning": "器宏能容与识高能晓并列。",
+      "passage_ids": [
+        "V1-S04"
+      ]
+    },
+    {
+      "themes": [
+        "T03",
+        "T04"
+      ],
+      "kind": "complement_with_boundary",
+      "meaning": "和不弱、刚不孤、怒不争构成文学上的互补边界，非互斥分类。",
+      "passage_ids": [
+        "V1-S22",
+        "V1-S23",
+        "V1-S24"
+      ]
+    },
+    {
+      "themes": [
+        "T06",
+        "T07"
+      ],
+      "kind": "distinct",
+      "meaning": "不妄言、有序与显隐适度分开，不推出少言。",
+      "passage_ids": [
+        "V1-S17",
+        "V1-S18",
+        "V1-S20",
+        "MY1925-T-171"
+      ]
+    }
+  ],
+  "validation": {
+    "counts": {
+      "cards": 7,
+      "fields": 35,
+      "entries": 63,
+      "historical_paraphrase": 28,
+      "modern_fictional_extension": 28,
+      "editorial_semantic_relation": 7
+    },
+    "all_five_fields_present": true,
+    "bilingual_entries_present": true,
+    "source_strings_match": true,
+    "modern_gap_references_exist": true,
+    "independent_review": false,
+    "source_gate_passed": false,
+    "runtime_eligible": false,
+    "user_approval": false
+  }
+}
