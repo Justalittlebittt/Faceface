@@ -1,0 +1,1490 @@
+{
+  "schema": "faceface-modular-literary-oracle-v2",
+  "research_commit": "356518955502252f49aef70fb40b1b0dd7926af7",
+  "research_path": "research/MAIYI_LITERARY_CONTENT_V2.json",
+  "status": "editorial_preview_not_independently_approved",
+  "selection": "Six compatible undirected pairs yield twelve ordered primary/support compositions. Theme selection independent of photo and language; motif only for literary framing. Source trace references candidate card fields; not new scan verification.",
+  "modules": [
+    {
+      "id": "T01",
+      "past": {
+        "zh": "若你曾在纷乱中独自作出判断，回望那段日子：你是否曾因没有匆忙表态而看清事情，也曾因为迟迟等不到确定的答案而失去机会？两种记忆都值得留下。",
+        "en": "If you have ever had to make a choice amid confusion, recall whether holding back helped you see things clearly, or whether waiting for certainty cost you an opportunity. Both possibilities deserve a place in your memory."
+      },
+      "present": {
+        "zh": "这篇寓言里的你，沉稳而慎重。面对互相冲突的消息，你会先弄清哪些是真的，哪些仍未确定；这样的冷静可以让局势不再牵着你的心走。但若你一味等待最后一份证据，事情可能早已越过可以挽回的时刻，与你同行的人也会承担等待的代价。",
+        "en": "In this imagined portrait, you are steady and deliberate. When accounts conflict, you separate what is known from what is uncertain; composure keeps the situation from dictating your response. Yet if you wait for the final piece of evidence, the moment to act may pass, and those beside you may bear the cost of your delay."
+      },
+      "future": {
+        "zh": "若前路出现新的选择，安定可以使你不被一时得失左右，但没有谁能替你消除全部不确定性。当时间有限，真正的考验或许是保留清醒，同时接受一个尚不能完全确定的决定。",
+        "en": "If another choice lies ahead, steadiness can keep a temporary setback from governing you. But no one can remove every uncertainty. With time running short, the challenge may be to stay clear-headed while accepting a decision that cannot yet be certain."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T01",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T01",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T01",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S19"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T01",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S10"
+            ]
+          },
+          {
+            "theme": "T01",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T01",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T01",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S19"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T01",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S19",
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T01",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S19"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "T02",
+      "past": {
+        "zh": "若你曾在两方意见之间周旋，想起那些你真正听过的理由：有时容纳不同使事情找到出路，有时你也可能替本不属于自己的责任付出代价。哪一段属于你，只有你知道。",
+        "en": "If you have ever stood between opposing views, recall the reasons you actually heard. Making room for difference may have opened a way; taking on a responsibility that was not yours may also have cost you something. Only you know which belongs to your life."
+      },
+      "present": {
+        "zh": "这篇寓言里的你，宽厚而有容人的气度。你愿意听完不同的理由，而非一开始就决定谁错谁对，因此争执可能多出一种解决办法。可是，若你不断替失约者收拾残局，宽容就可能变成纵容；有人会把你的体谅当成理所当然，把本应共同承担的负担留给你。",
+        "en": "In this imagined portrait, you are broad-minded and willing to make room for others. You hear competing reasons before deciding who is right, which can reveal another way through a dispute. Yet repeatedly covering for broken agreements may turn tolerance into enablement: someone may take your consideration for granted and leave you carrying a shared burden alone."
+      },
+      "future": {
+        "zh": "若有一天你需要与更多人共同承担事务，容人的能力可能成为力量。难处并不在于是否帮助他人，而在于有人反复逃避责任时，你能否保留体谅，同时承认共同规则也有边界。",
+        "en": "If you come to share responsibility with more people, the capacity to accommodate others may become a strength. The difficulty is not whether to offer help, but whether you can retain compassion when someone repeatedly avoids responsibility without abandoning the limits of a shared agreement."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T02",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S12",
+              "V1-S10"
+            ]
+          },
+          {
+            "theme": "T02",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S04"
+            ]
+          },
+          {
+            "theme": "T02",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S10"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T02",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S04",
+              "V1-S10",
+              "V1-S12"
+            ]
+          },
+          {
+            "theme": "T02",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S12",
+              "V1-S10"
+            ]
+          },
+          {
+            "theme": "T02",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S04"
+            ]
+          },
+          {
+            "theme": "T02",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S10"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T02",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S10"
+            ]
+          },
+          {
+            "theme": "T02",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S10"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "T03",
+      "past": {
+        "zh": "若你曾为了维系一段关系而让争执暂时停下来，回望当时你说过和没有说出的那些话。平静有时给彼此留下余地，也有时只是把分歧推到了以后。",
+        "en": "If you have ever let a disagreement rest to preserve a relationship, recall what you said and what you left unsaid. Calm may have made room for both sides, or simply postponed a disagreement."
+      },
+      "present": {
+        "zh": "这篇寓言里的你，温和而不喜无谓的冲突。即使意见相左，你也可能让紧张的对话继续下去，而不急着把争论变成对人的攻击。可若为了不让对方难堪而迟迟不拒绝，你的沉默便可能被当成同意，最终背上难以履行的承诺。温和不等于没有立场。",
+        "en": "In this imagined portrait, you are gentle and reluctant to turn disagreement into needless hostility. You may keep a strained conversation open without making it a personal attack. But if you delay refusing to spare someone discomfort, your silence may be taken as consent and leave you with commitments you cannot keep. Gentleness need not mean having no position."
+      },
+      "future": {
+        "zh": "若未来有一段关系需要你明确拒绝不合理的要求，你可以保留和气，却不必用牺牲立场换取片刻安宁。那时的难题可能是怎样让对方听见你的拒绝，而非怎样让所有人满意。",
+        "en": "If a relationship later calls for you to refuse an unreasonable request, you can keep a civil manner without buying temporary peace at the expense of your position. The difficult part may be making your refusal understood, rather than keeping everyone pleased."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T03",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S12",
+              "V1-S22"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S12",
+              "V1-S22"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S22"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T03",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S12",
+              "V1-S22",
+              "V1-S13"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S12",
+              "V1-S22"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S12",
+              "V1-S22"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S22"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T03",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S22",
+              "V1-S24"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S22"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "T04",
+      "past": {
+        "zh": "若你曾在一件事陷入僵局时率先作出决定，回望行动带来的改变，也回望当时可能没有听完的意见。有些错误源于迟疑，有些错误源于过早认定自己正确。",
+        "en": "If you have ever made the first decision in a stalemate, recall what action changed and any objections you may not have fully heard. Some mistakes come from hesitation; others from settling too quickly on being right."
+      },
+      "present": {
+        "zh": "这篇寓言里的你，果断而坚定。事务停滞时，你愿意明确下一步并承担选择的责任；这份刚毅可以使事情摆脱拖延。但若把反对意见视作妨碍，即使情况改变也拒绝纠错，伙伴可能渐渐不再提出问题，错误的决定便会延续。坚定并不意味着永远不改方向。",
+        "en": "In this imagined portrait, you are resolute and decisive. When work stalls, you are willing to name the next step and accept responsibility; firmness can break a deadlock. But if objections become obstacles in your eyes and you resist correction even when circumstances change, collaborators may stop speaking up and a mistaken decision may persist. Resolve does not mean never changing course."
+      },
+      "future": {
+        "zh": "若你承担更大的事务，决断的作用和代价都可能放大。最难的一刻未必是再作决定，而可能是在已有投入之后，仍能承认新情况需要不同的方向。",
+        "en": "If you take on greater responsibilities, both the value and the cost of your decisions may grow. The hardest moment may not be making another decision, but recognizing after considerable investment that new circumstances call for a different course."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T04",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S24",
+              "V1-S23"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T04",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S24",
+              "V1-S23"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S24",
+              "V1-S23"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T04",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S24",
+              "V1-S19"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S24",
+              "V1-S23"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "T05",
+      "past": {
+        "zh": "若你曾面对一份改变约定便能获得的好处，回望你当时真正看重的东西。也许你记得某次坚持的代价，也许你记得一次不得不重新商议的约定。",
+        "en": "If you have ever faced a benefit that depended on changing an agreement, recall what truly mattered to you then. You may remember the cost of holding firm, or an agreement you had to renegotiate."
+      },
+      "present": {
+        "zh": "这篇寓言里的你，重视操守与原则。面对短期利益，你会先考虑已经作出的承诺；这样的坚持可能让长期合作有更稳定的预期。但若把曾经有效的做法误认为永远不可更改的原则，即使环境已经不同，仍照旧行事，便可能造成原本可以避免的损失。",
+        "en": "In this imagined portrait, you value integrity and principle. When short-term gain presents itself, you first consider the commitment already made; such constancy may make long-term cooperation more dependable. Yet mistaking a once useful method for an unchangeable principle can keep you following it after circumstances shift, causing avoidable losses."
+      },
+      "future": {
+        "zh": "若前路有一项承诺不能再按原来的方式履行，你或许需要区分真正不能放弃的原则与可以调整的办法。诚实地重新商议和维持表面的约定，可能会把你带向不同的结果。",
+        "en": "If a commitment ahead can no longer be fulfilled in its original form, you may need to distinguish what cannot be surrendered from what can be adapted. Honest renegotiation and preserving the appearance of an agreement may lead to different outcomes."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T05",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S14"
+            ]
+          },
+          {
+            "theme": "T05",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S14"
+            ]
+          },
+          {
+            "theme": "T05",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S19"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T05",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S12"
+            ]
+          },
+          {
+            "theme": "T05",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S14"
+            ]
+          },
+          {
+            "theme": "T05",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S14"
+            ]
+          },
+          {
+            "theme": "T05",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S19"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T05",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T05",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S19"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "T06",
+      "past": {
+        "zh": "若你曾在一场重要对话前反复斟酌措辞，回望那些说清楚的事，也回望那些因未及时开口而留下的误解。真正发生过什么，只有你的记忆能够回答。",
+        "en": "If you have ever weighed your words before an important conversation, recall what you made clear and any misunderstandings left by speaking too late. Only your own memory can answer what happened."
+      },
+      "present": {
+        "zh": "这篇寓言里的你，慎重而有条理。说复杂的事时，你愿意区分事实、判断和仍不确定的地方，因而合作中的误解可能减少。但若每句话都必须推敲到满意才肯说出，你可能错过及时澄清的机会，让别人把你的沉默当作认可。谨慎并不能代替回应。",
+        "en": "In this imagined portrait, you are careful and orderly in speech. In explaining something complex, you distinguish facts, judgments and uncertainty, which may reduce misunderstandings. But if every sentence must be perfect before you speak, the chance to clarify may pass and others may mistake your silence for agreement. Care cannot substitute for a response."
+      },
+      "future": {
+        "zh": "若以后有人需要你及时回答而事情尚未完全查清，你可以说明自己知道什么、暂时不知道什么。准确与及时未必总能同时满足，如何承担这种取舍仍由你决定。",
+        "en": "If someone later needs an answer before the facts are settled, you can say what you know and what remains uncertain. Accuracy and timeliness will not always align; how to carry that trade-off remains your choice."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T06",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S08",
+              "MY1925-T-171"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S08",
+              "MY1925-T-171"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S08"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T06",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S08",
+              "MY1925-T-171"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S08",
+              "MY1925-T-171"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S08",
+              "MY1925-T-171"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S08"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T06",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S08"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S08"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "T07",
+      "past": {
+        "zh": "若你曾把尚未形成的打算留在心里，回望何时保留给了你自己的空间，何时也可能让与你同行的人不知你的真实立场。不要为寓言添造不曾发生的记忆。",
+        "en": "If you have ever kept an unfinished plan to yourself, recall when reserve gave you space and when it may have left others unsure of your position. Do not invent a memory to fit this story."
+      },
+      "present": {
+        "zh": "这篇寓言里的你，内敛而有分寸。你不急着宣布尚未成熟的打算，必要时才说明自己的真实立场；这样的保留可以让你有自己的空间。但若习惯把一切都留在心里，连共同决定需要的信息也不愿说明，同伴可能无法及时判断，甚至误解你的意图。内敛并不意味着凡事都要隐藏。",
+        "en": "In this imagined portrait, you are reserved and measured in expression. You do not rush to announce unfinished plans and speak when a position matters; reserve can preserve personal space. Yet if keeping things to yourself becomes a habit even with information needed for shared decisions, others may be unable to judge in time or misunderstand your intentions. Reserve need not mean concealing everything."
+      },
+      "future": {
+        "zh": "若你今后需要与他人共同作出选择，自己的空间和必要的信息共享可能产生冲突。你仍能决定何时、向谁表达；困难在于分清什么是私人之事，什么已经关系到共同的决定。",
+        "en": "If you later need to make a decision with others, personal space and necessary communication may conflict. You can still decide when and to whom to speak; the difficulty is distinguishing what remains private from what affects a shared choice."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T07",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S18",
+              "V1-S20"
+            ]
+          },
+          {
+            "theme": "T07",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S18",
+              "V1-S20"
+            ]
+          },
+          {
+            "theme": "T07",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S18"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T07",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S18",
+              "V1-S20"
+            ]
+          },
+          {
+            "theme": "T07",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S18",
+              "V1-S20"
+            ]
+          },
+          {
+            "theme": "T07",
+            "field": "strength",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S18",
+              "V1-S20"
+            ]
+          },
+          {
+            "theme": "T07",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S18"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T07",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S18",
+              "V1-S20"
+            ]
+          },
+          {
+            "theme": "T07",
+            "field": "weakness",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S18"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "links": [
+    {
+      "themes": [
+        "T01",
+        "T04"
+      ],
+      "past": {
+        "zh": "回望时，分清等待带来的清晰与行动带来的改变。",
+        "en": "In looking back, distinguish the clarity of waiting from what action changed."
+      },
+      "present": {
+        "zh": "审慎与果断在此相遇：有判断空间，亦要有迈出一步的决心。",
+        "en": "Here deliberation meets resolve: room for judgment still needs the willingness to take a step."
+      },
+      "future": {
+        "zh": "你可以让判断与行动彼此制衡，而不是让其中一方永远压倒另一方。",
+        "en": "You may let reflection and action temper each other, rather than allowing one to silence the other."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T01",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T01",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S10"
+            ]
+          },
+          {
+            "theme": "T01",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S19",
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S24",
+              "V1-S23"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S24",
+              "V1-S19"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T01",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S19",
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S24",
+              "V1-S19"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "themes": [
+        "T01",
+        "T05"
+      ],
+      "past": {
+        "zh": "也可想起得失面前，什么只是你的情绪，什么确是你不愿放弃的原则。",
+        "en": "You might also recall what was a passing feeling and what was a principle you would not surrender."
+      },
+      "present": {
+        "zh": "心定与守正并非同一件事：冷静让你审视得失，操守让你决定哪些代价不值得用承诺交换。",
+        "en": "Composure and principle are different: calm lets you examine gain and loss, while integrity helps you decide what is not worth exchanging for a broken commitment."
+      },
+      "future": {
+        "zh": "若形势改变，你仍可重新判断办法，而不必把情绪或旧办法误作原则。",
+        "en": "If circumstances shift, you can reconsider a method without mistaking a feeling or a former method for a principle."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T01",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T05",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S14"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T01",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S10"
+            ]
+          },
+          {
+            "theme": "T01",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S19",
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T05",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S12"
+            ]
+          },
+          {
+            "theme": "T05",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T01",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S19",
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T05",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "themes": [
+        "T01",
+        "T06"
+      ],
+      "past": {
+        "zh": "若当时还有必须说清的事，也回望等待是否让你的表达更加清楚。",
+        "en": "If something needed saying then, consider whether waiting helped you express it more clearly."
+      },
+      "present": {
+        "zh": "慎重的判断需要有序的表达；暂时没有答案时，说明未知之处比无期限等待更有意义。",
+        "en": "Deliberate judgment calls for ordered speech; when an answer is not yet known, naming the uncertainty can be more useful than waiting indefinitely."
+      },
+      "future": {
+        "zh": "你可以在未能完全确定时说明边界，而不必让沉默代替判断。",
+        "en": "You can state the limits of what you know without letting silence stand in for judgment."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T01",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S08",
+              "MY1925-T-171"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T01",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S10"
+            ]
+          },
+          {
+            "theme": "T01",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S19",
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S08",
+              "MY1925-T-171"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S08"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T01",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S19",
+              "V1-S05"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S08"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "themes": [
+        "T02",
+        "T03"
+      ],
+      "past": {
+        "zh": "想起你接纳不同意见时，是否也让自己的立场被听见。",
+        "en": "Recall whether, while making room for other views, your own position was heard."
+      },
+      "present": {
+        "zh": "容人的器量与待人的和气不同：听得进不同意见，不代表必须答应每一个要求。",
+        "en": "Capacity for difference and gentleness in dealing with others are distinct: hearing another view does not require accepting every request."
+      },
+      "future": {
+        "zh": "你可以同时保有耐心倾听和明确拒绝的余地。",
+        "en": "You can retain both the room to listen patiently and the ability to refuse clearly."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T02",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S12",
+              "V1-S10"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S12",
+              "V1-S22"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T02",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S04",
+              "V1-S10",
+              "V1-S12"
+            ]
+          },
+          {
+            "theme": "T02",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S10"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S12",
+              "V1-S22",
+              "V1-S13"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S22",
+              "V1-S24"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T02",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S10"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S22",
+              "V1-S24"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "themes": [
+        "T03",
+        "T04"
+      ],
+      "past": {
+        "zh": "若那段经历还需要你作出决定，回望坚定立场是否必须以伤害关系为代价。",
+        "en": "If that experience also required a decision, recall whether a firm position had to come at the cost of the relationship."
+      },
+      "present": {
+        "zh": "温和与刚毅可以同在：有立场不必与人争强，保持和气也不必放弃立场。",
+        "en": "Gentleness and resolve can coexist: taking a position need not mean picking a fight, and civility need not mean yielding that position."
+      },
+      "future": {
+        "zh": "当你面对不同的意见，清楚的立场与开放的对话仍可能并存。",
+        "en": "When you meet a differing view, a clear position and an open conversation may still coexist."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T03",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S12",
+              "V1-S22"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T03",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S12",
+              "V1-S22",
+              "V1-S13"
+            ]
+          },
+          {
+            "theme": "T03",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S22",
+              "V1-S24"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S24",
+              "V1-S23"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S24",
+              "V1-S19"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T03",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S22",
+              "V1-S24"
+            ]
+          },
+          {
+            "theme": "T04",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S24",
+              "V1-S19"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "themes": [
+        "T06",
+        "T07"
+      ],
+      "past": {
+        "zh": "也许你能区分没有说清的事，与本来就无须公开的事。",
+        "en": "You may distinguish what went unexplained from what never needed to be made public."
+      },
+      "present": {
+        "zh": "谨慎表达与保留自我并非同义：有些话应说得准确，有些私人想法无须展示，而共同事务需要的信息不宜长期隐去。",
+        "en": "Careful speech and reserve are not the same: some things need accurate words, some private thoughts need no display, and information required for shared decisions should not be withheld indefinitely."
+      },
+      "future": {
+        "zh": "你可以选择何时发言、向谁发言，同时不让分寸变成他人无法理解的沉默。",
+        "en": "You can choose when and to whom to speak without letting restraint become a silence others cannot understand."
+      },
+      "trace": {
+        "past": [
+          {
+            "theme": "T06",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S08",
+              "MY1925-T-171"
+            ]
+          },
+          {
+            "theme": "T07",
+            "field": "behavior",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S18",
+              "V1-S20"
+            ]
+          }
+        ],
+        "present": [
+          {
+            "theme": "T06",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S05",
+              "V1-S08",
+              "MY1925-T-171"
+            ]
+          },
+          {
+            "theme": "T06",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S08"
+            ]
+          },
+          {
+            "theme": "T07",
+            "field": "core",
+            "index": 0,
+            "kind": "historical_paraphrase",
+            "passageIds": [
+              "V1-S18",
+              "V1-S20"
+            ]
+          },
+          {
+            "theme": "T07",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S18",
+              "V1-S20"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "theme": "T06",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S05",
+              "V1-S08"
+            ]
+          },
+          {
+            "theme": "T07",
+            "field": "conflict",
+            "index": 1,
+            "kind": "modern_fictional_extension",
+            "passageIds": [
+              "V1-S18",
+              "V1-S20"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "motifs": [
+    {
+      "id": "MY25-EYE-01",
+      "zh": "细长的笔势",
+      "en": "elongated brushstrokes",
+      "kind": "fictional_cultural_image_only"
+    },
+    {
+      "id": "MY25-EYE-OX-01",
+      "zh": "古卷中的牛图",
+      "en": "the ox of the old illustrations",
+      "kind": "fictional_cultural_image_only"
+    },
+    {
+      "id": "MY25-MOUTH-01",
+      "zh": "方阔的笔势",
+      "en": "broad, squared brushstrokes",
+      "kind": "fictional_cultural_image_only"
+    },
+    {
+      "id": "MY25-MOUTH-ARC-01",
+      "zh": "仰月",
+      "en": "the upturned moon",
+      "kind": "fictional_cultural_image_only"
+    },
+    {
+      "id": "MY25-MOUTH-OX-01",
+      "zh": "古卷中丰厚的牛图",
+      "en": "the full ox motif of the old illustrations",
+      "kind": "fictional_cultural_image_only"
+    },
+    {
+      "id": "MY25-MOUTH-CATFISH-01",
+      "zh": "鲇鱼图",
+      "en": "the catfish motif",
+      "kind": "fictional_cultural_image_only"
+    },
+    {
+      "id": "MY25-MOUTH-SMALL-01",
+      "zh": "鲫鱼图",
+      "en": "the crucian carp motif",
+      "kind": "fictional_cultural_image_only"
+    },
+    {
+      "id": "MY25-LIP-THIN-01",
+      "zh": "纤细的墨迹",
+      "en": "fine ink strokes",
+      "kind": "fictional_cultural_image_only"
+    },
+    {
+      "id": "MY25-LIP-THICK-01",
+      "zh": "厚重的墨迹",
+      "en": "full ink strokes",
+      "kind": "fictional_cultural_image_only"
+    },
+    {
+      "id": "MY25-FACE-ROUND-01",
+      "zh": "圆形的笔势",
+      "en": "rounded brushstrokes",
+      "kind": "fictional_cultural_image_only"
+    },
+    {
+      "id": "MY25-NOSE-LONG-01",
+      "zh": "纵长的笔势",
+      "en": "lengthwise brushstrokes",
+      "kind": "fictional_cultural_image_only"
+    },
+    {
+      "id": "MY25-CHIN-WIDE-01",
+      "zh": "大地",
+      "en": "the earth",
+      "kind": "fictional_cultural_image_only"
+    }
+  ]
+}
