@@ -22,7 +22,7 @@
               "id": "consequence-echo",
               "requires": "reference-consequence",
               "text": {
-                "zh": "若那人此后离开共同事务，仍可能有一日有人查明那句指责的真相。你会在旧账里找到他的笔迹，却未必还有机会让他亲眼看见。",
+                "zh": "若那人此后离开共同事务，仍可能有一日有人查明那句指责的真相。你也许会在旧账里找到他的笔迹，却未必还有机会让他亲眼看见。",
                 "en": "If your companion leaves the work behind, someone may one day uncover the truth of the accusation. You may find that familiar handwriting in the old accounts, without ever having the chance to show the discovery to its author."
               },
               "trace": [
@@ -167,8 +167,8 @@
               "id": "consequence-echo",
               "requires": "reference-consequence",
               "text": {
-                "zh": "若后来再有人递来一张满是红圈的校样，那可能正是你曾经压下去的声音终于回来。若他们已经习惯顺从，下一张纸也可能干干净净。你面前的印机不会替你辨明这两种空白。",
-                "en": "If a proof covered in red circles reaches you later, it may be the return of voices you once silenced. If the printers have grown accustomed to obedience, the next sheet may be spotless. The press before you will not distinguish one kind of blankness from the other."
+                "zh": "下一次开印前，你或许会收到两张校样，一张圈着几处错字，一张干干净净。排字工先问你哪一张才是你定下的版本。你还没有开口，便见他将红笔收回袖中。",
+                "en": "Before the next printing, you may receive two proofs, one with several errors circled and the other unmarked. The typesetter first asks which is the version you have settled on. Before you answer, you see the red pencil disappear into a sleeve."
               },
               "trace": [
                 {
