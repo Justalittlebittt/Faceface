@@ -1,0 +1,104 @@
+{
+  "verified_commit": "73ce231f5d840b86024bd8b5728fcca4e60af625",
+  "run_id": 50001634111,
+  "job_id": 154129098360,
+  "tests": {
+    "tests": 116,
+    "pass": 116,
+    "fail": 0
+  },
+  "verified_test_log_lines": [
+    "ok 110 - R2 verifies cultural profiles and all actual narrative paths independently",
+    "ok 111 - R2 approval is digest-bound and covers every culture case and every story path",
+    "ok 112 - identical story paths and false culture match are rejected, not hidden by layer split"
+  ],
+  "result": {
+    "revision": "R2",
+    "cases": 10,
+    "outputs": 20,
+    "paths": 21,
+    "pathOutputs": 42,
+    "actualExports": 420,
+    "culturePassed": true,
+    "narrativePassed": true,
+    "autoPassed": true,
+    "bilingual": true,
+    "legacyUnique": false,
+    "unique": false,
+    "approved": false,
+    "releaseAllowed": false,
+    "digest": "806781ab2611e448c17393aa8f5fc4df2c2baa003acf7a9517e18a9ec488e474",
+    "cultureChecks": {
+      "allCases": true,
+      "bilingual": true,
+      "matchedProfilesDistinct": true,
+      "cultureIndependentOfStory": true
+    },
+    "narrativeChecks": {
+      "declaredPathCoverage": true,
+      "allActualReports": true,
+      "sameInputAllPaths": true,
+      "distinctStoryBodies": true,
+      "withinThemeVariation": true,
+      "photoIndependentStory": true,
+      "bilingualPath": true,
+      "fallbackStable": true,
+      "fallbackKindsDistinct": true
+    },
+    "failed": []
+  },
+  "runs": [
+    {
+      "id": 50001634163,
+      "name": "Publish Faceface HTTPS test site",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50001634111,
+      "name": "Web checks",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 17091551715,
+      "name": "faceface-m1-build",
+      "expired": false
+    },
+    {
+      "id": 17090909207,
+      "name": "faceface-report-review",
+      "expired": false
+    }
+  ],
+  "approval_record_unchanged": true,
+  "actual_approval_record": {
+    "revision": "R1",
+    "status": "pending",
+    "userApprovedStandard": false,
+    "userApprovedRelease": false,
+    "independentReviewer": null,
+    "reviewedDigest": null,
+    "caseReviews": [],
+    "note": "No independent or user acceptance performed. Do not edit to pass as developer."
+  },
+  "scope": "Owner authorized R2 dual-layer check; not content or release approval.",
+  "source": "Actual Actions job log, npm test and npm run report:review; evaluator gate tests verify false releaseAllowed for actual pending approval and rejection of synthetic invalid records.",
+  "limitations": [
+    "npm run report:gate command was not separately executed in this run; releaseAllowed=false was verified by actual evaluator and unit tests.",
+    "Automatic checks establish structural variation, source identity and bilingual route equivalence, not literary quality, translation meaning or scientific validity.",
+    "Culture evidence remains internal; no new public report, visual changes or deployment in this batch."
+  ],
+  "review_materials": {
+    "artifact": "faceface-report-review",
+    "files": [
+      "comparison.md",
+      "results.json",
+      "review-checklist-pending.json"
+    ],
+    "existing_actual_public_reports": "research/ORACLE_NARRATIVE_BRANCH_ACTUAL_REPORTS_2026-12-17.md",
+    "required": "20 cultural case-language reviews and 42 path-language reviews; actual independent reviewer and owner standard/release approval on exact R2 digest."
+  }
+}
