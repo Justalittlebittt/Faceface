@@ -1,5 +1,6 @@
 import pilot from "./knowledge/narrative-pilot-v1.json" with { type: "json" };
 import resolute from "./knowledge/narrative-t04-pilot-v1.json" with { type: "json" };
+import batch from "./knowledge/narrative-batch-v1.json" with { type: "json" };
 import type {Language} from "./i18n.ts";
 type ChapterId = "past"|"present"|"future";
 type SourceTrace = {theme:string;field:string;index:number;kind:string;passageIds:string[]};
@@ -7,8 +8,8 @@ export type Oracle = {
  title:string; notice:string; chapters:{id:ChapterId;heading:string;text:string}[]; cardIds:string[];
  literaryTrace?: {routeId:string;primaryTheme:string;supportingTheme:string|null;motifIds:string[];chapters:Record<ChapterId,SourceTrace[]>;researchCommit:string};
 };
-// T01 provisional reference and T04 trial only; owner style approval pending.
-const stories=[pilot.story,resolute.story];
+// Seven fictional routes for authorized batch review; no photo-derived character selection.
+const stories=[pilot.story,resolute.story,...batch.stories];
 export const literaryRouteCount=stories.length;
 const chapterIds:ChapterId[]=["past","present","future"];
 export function buildOracle(cardIds:string[], language:Language, hasUncertainFeatures=false, storyRoute=0):Oracle {

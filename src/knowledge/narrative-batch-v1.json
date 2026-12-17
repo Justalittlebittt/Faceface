@@ -1,0 +1,674 @@
+{
+  "schema": "faceface-narrative-batch-v1",
+  "status": "editorial_candidates_not_approved",
+  "stories": [
+    {
+      "id": "T02-generosity",
+      "primaryTheme": "T02",
+      "supportingTheme": null,
+      "fictional": true,
+      "theme": "宽容有度",
+      "coreTension": "能容与有度；愿意给失约者机会，反复替其承担本应由他负责的劳动。",
+      "recurringBehavior": "听取难处并承担缺口，逐渐不再区分一次困难与反复失责。",
+      "positiveConsequence": "让遭遇困难的同伴保住生计及合作机会。",
+      "negativeConsequence": "他人反复承担额外劳动，分工失去公平。",
+      "sourceBoundary": "核心与界限沿用该卡历史修养语义；全部人物、事件、物件、动机与后果为基于已登记现代文学补充的虚构，不是古籍因果断语或照片推断。沿用已有字段检索范围，未新增古籍引文。",
+      "beats": {
+        "past": {
+          "function": "以具体行动建立长处及后续处境",
+          "scene": "船渡的一名船工因家中急事缺班，人物协调换班使他得以留下",
+          "text": {
+            "zh": "在这则虚构的旧事里，你曾照看一处渡口。一名船工因家中急事误了班次，众人要将他除名。你听完他的难处，重新排了班，让他等家事安顿后再回来。那年渡口没有少一个人。",
+            "en": "In this imagined account of your past, you once tended a ferry landing. A boatman missed his shift because of an urgent matter at home, and the others wanted him dismissed. You heard him out, rearranged the shifts, and let him return when his affairs were settled. That year the landing lost none of its crew."
+          },
+          "trace": [
+            {
+              "theme": "T02",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S04",
+                "V1-S10",
+                "V1-S12"
+              ]
+            },
+            {
+              "theme": "T02",
+              "field": "behavior",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S12",
+                "V1-S10"
+              ]
+            },
+            {
+              "theme": "T02",
+              "field": "strength",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S04"
+              ]
+            }
+          ]
+        },
+        "present": {
+          "function": "承接旧事，以明确性格和选择动机写出具体代价",
+          "scene": "船工反复不来，人物为维持宽容再次安排他人代班，承担代价的人提出退出",
+          "text": {
+            "zh": "你宽厚、能容，却也容易纵容。如今，那名船工已第三次没有赴约。你还记得他初来时的窘迫，不忍让他失去生计，便又把他的班次分给别人。暮色降下，一名替班的船工拖着湿透的衣裳回来，把明日的班牌从墙上摘下。『这一次，轮不到我了。』",
+            "en": "You are generous and tolerant, but prone to indulging others. Now the same boatman has missed his shift for the third time. Remembering his hardship when he first arrived, you cannot bear to take away his livelihood, so you divide his shift among the others again. At dusk a substitute returns in soaked clothes, takes tomorrow's shift token down from the wall, and says, 'Not my turn this time.'"
+          },
+          "trace": [
+            {
+              "theme": "T02",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S04",
+                "V1-S10",
+                "V1-S12"
+              ]
+            },
+            {
+              "theme": "T02",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S10"
+              ]
+            },
+            {
+              "theme": "T02",
+              "field": "conflict",
+              "index": 0,
+              "kind": "editorial_semantic_relation",
+              "passageIds": [
+                "V1-S12",
+                "V1-S10"
+              ]
+            },
+            {
+              "theme": "T02",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S10"
+              ]
+            }
+          ]
+        },
+        "future": {
+          "function": "承接后果的开放走向，以动作或物件收束",
+          "scene": "或恢复明确分工而仍留机会，或替班者逐渐退出",
+          "text": {
+            "zh": "往后的渡口，或许仍有那名船工的名字，只是每个人的班牌都由自己领取。也或许，你还为他留着位置，替过他的人却相继离去。风从水面吹来，墙上剩下的班牌，在你面前轻轻碰撞。",
+            "en": "In the days ahead, that boatman's name may still be on the roster, with each worker collecting their own shift token. Or you may keep his place while those who covered for him leave one after another. Wind rises from the water, and the tokens left on the wall knock softly together before you."
+          },
+          "trace": [
+            {
+              "theme": "T02",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S10"
+              ]
+            },
+            {
+              "theme": "T02",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S10"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "T03-gentleness",
+      "primaryTheme": "T03",
+      "supportingTheme": null,
+      "fictional": true,
+      "theme": "温和通达",
+      "coreTension": "平和可亲与明确拒绝；为了维持和气作出超出能力的含糊承诺。",
+      "recurringBehavior": "以平和表达使争执降温；当拒绝令人不快时用含糊允诺推迟冲突。",
+      "positiveConsequence": "让双方在紧张后达成共同安排。",
+      "negativeConsequence": "未明确拒绝使双方依据不实的承诺准备，承受实际损失。",
+      "sourceBoundary": "核心与界限沿用该卡历史修养语义；全部人物、事件、物件、动机与后果为基于已登记现代文学补充的虚构，不是古籍因果断语或照片推断。沿用已有字段检索范围，未新增古籍引文。",
+      "beats": {
+        "past": {
+          "function": "以具体行动建立长处及后续处境",
+          "scene": "合奏排练中化解曲目争执，促成同台",
+          "text": {
+            "zh": "我为你展开一段虚构的旧日。两组乐师为一首曲子的先后争执，眼看就要各自离席。你没有斥责任何一方，只请他们各奏一遍，再让两段旋律接在一起。那晚他们同台而奏，散场时还在谈论下一次合演。",
+            "en": "I open an imagined scene from your earlier years. Two groups of musicians argued over the order of a piece and were close to walking out. You rebuked neither side, asking each to play their part before joining the melodies. They performed together that evening and were still talking of another concert as they left."
+          },
+          "trace": [
+            {
+              "theme": "T03",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S12",
+                "V1-S22",
+                "V1-S13"
+              ]
+            },
+            {
+              "theme": "T03",
+              "field": "behavior",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S12",
+                "V1-S22"
+              ]
+            },
+            {
+              "theme": "T03",
+              "field": "strength",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S12",
+                "V1-S22"
+              ]
+            }
+          ]
+        },
+        "present": {
+          "function": "承接旧事，以明确性格和选择动机写出具体代价",
+          "scene": "两组都要求同一晚独占演出场地，人物含糊答应使两组同时赴场",
+          "text": {
+            "zh": "如今，他们又来找你，各自想在同一晚独用那座乐厅。你温和、善于化解争执，却不善于拒绝。你怕一句直截了当的拒绝破坏昔日的和气，对两边都说那晚大概能安排。到了约定之日，两组乐师都带着乐器而来，门外还站着各自邀来的客人。你听见有人低声说：『不是说已经定好了么。』",
+            "en": "Now both groups come to you again, each wanting the hall exclusively on the same evening. You are gentle and adept at easing disputes, but reluctant to refuse. Fearing a blunt refusal might undo the old harmony, you tell both that the evening can probably be arranged. On the appointed day both arrive with their instruments, their invited guests waiting outside. You hear someone murmur, 'I thought it was settled.'"
+          },
+          "trace": [
+            {
+              "theme": "T03",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S12",
+                "V1-S22",
+                "V1-S13"
+              ]
+            },
+            {
+              "theme": "T03",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S22"
+              ]
+            },
+            {
+              "theme": "T03",
+              "field": "conflict",
+              "index": 0,
+              "kind": "editorial_semantic_relation",
+              "passageIds": [
+                "V1-S22",
+                "V1-S24"
+              ]
+            },
+            {
+              "theme": "T03",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S22",
+                "V1-S24"
+              ]
+            }
+          ]
+        },
+        "future": {
+          "function": "承接后果的开放走向，以动作或物件收束",
+          "scene": "或提前明确分歧而保留合作，或两组另寻场地",
+          "text": {
+            "zh": "来日，一份新的演出安排或许会在你面前摊开，有人当场不悦，却仍愿与你商议另一晚。也或许，他们各自找了新的乐厅。你从旧厅走过时，听见两支旋律隔着不同的门传来。",
+            "en": "In time, another concert schedule may be laid before you. Someone may be displeased on the spot, yet remain willing to discuss a different evening with you. Or the groups may find halls of their own. As you pass the old venue, you hear the two melodies coming from behind different doors."
+          },
+          "trace": [
+            {
+              "theme": "T03",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S22"
+              ]
+            },
+            {
+              "theme": "T03",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S22",
+                "V1-S24"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "T05-integrity",
+      "primaryTheme": "T05",
+      "supportingTheme": null,
+      "fictional": true,
+      "theme": "守正重义",
+      "coreTension": "守约不因利改原则；把履约方式误作原则而不能面对环境变化。",
+      "recurringBehavior": "对共同约定坚持如初；后来把保持旧方法看成守信本身。",
+      "positiveConsequence": "拒绝额外利益而保持伙伴的稳定预期。",
+      "negativeConsequence": "沿用失效路线，伙伴的物资和劳力承担损失。",
+      "sourceBoundary": "核心与界限沿用该卡历史修养语义；全部人物、事件、物件、动机与后果为基于已登记现代文学补充的虚构，不是古籍因果断语或照片推断。沿用已有字段检索范围，未新增古籍引文。",
+      "beats": {
+        "past": {
+          "function": "以具体行动建立长处及后续处境",
+          "scene": "商队曾按承诺共享运输收益，拒绝高价毁约",
+          "text": {
+            "zh": "在我为你虚构的旧卷中，你与几位商人约定共运一批货物，到了市集便按原先的份额分账。途中有人出更高的价钱，要你独自将货转卖。你没有答应，仍将货物送到约定的地方。此后，那几位商人备货时，便也为你留出一辆车的位置。",
+            "en": "In the imagined record I open for you, you agreed with several merchants to carry goods together and divide the proceeds at the market in the agreed shares. Someone offered a higher price along the way if you would sell the goods alone. You refused and delivered them to the agreed place. Thereafter, when the merchants prepared a shipment, they reserved room for your cart."
+          },
+          "trace": [
+            {
+              "theme": "T05",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S05",
+                "V1-S12"
+              ]
+            },
+            {
+              "theme": "T05",
+              "field": "behavior",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05",
+                "V1-S14"
+              ]
+            },
+            {
+              "theme": "T05",
+              "field": "strength",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05",
+                "V1-S14"
+              ]
+            }
+          ]
+        },
+        "present": {
+          "function": "承接旧事，以明确性格和选择动机写出具体代价",
+          "scene": "旧山路塌方，人物坚持按原约走旧路，货物受潮",
+          "text": {
+            "zh": "你守信、重原则，也有不知变通的一面。如今，旧山路因塌方已不能按时通行，同伴提议绕行，并重新商议增加的费用。你记得昔日正是守约使众人信你，不愿更改早已约定的路线。车队在断路前等了数日，雨水渗进货箱。商人们掀开湿透的布匹，一个人拿出原先的约书，将它铺在你面前。",
+            "en": "You are faithful to your word and firm in your principles, yet sometimes inflexible. Now a landslide has made the old mountain road impassable on schedule. Your companions propose a detour and a fresh agreement on the extra cost. Remembering that keeping your word once earned their trust, you refuse to change the agreed route. The convoy waits for days at the broken road, rain seeping into the cargo. The merchants uncover their soaked cloth; one lays the original agreement before you."
+          },
+          "trace": [
+            {
+              "theme": "T05",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S05",
+                "V1-S12"
+              ]
+            },
+            {
+              "theme": "T05",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05",
+                "V1-S19"
+              ]
+            },
+            {
+              "theme": "T05",
+              "field": "conflict",
+              "index": 0,
+              "kind": "editorial_semantic_relation",
+              "passageIds": [
+                "V1-S05",
+                "V1-S19"
+              ]
+            },
+            {
+              "theme": "T05",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05"
+              ]
+            }
+          ]
+        },
+        "future": {
+          "function": "承接后果的开放走向，以动作或物件收束",
+          "scene": "或公开重订路线仍守共同利益，或伙伴拒绝托付货物",
+          "text": {
+            "zh": "下一次启程前，你或许会与众人重新画出路线，旧约里的份额仍各归其主。也或许，旧约一字未动，商人们却不再把货交来。出发的清晨，车轮的印痕可能仍在你熟悉的路上，只是少了几辆车。",
+            "en": "Before the next departure, you may redraw the route with the others while keeping the original shares intact. Or every word of the old agreement may remain unchanged while the merchants stop entrusting you with their goods. On the morning of departure, wheel tracks may still mark the familiar road, but there are fewer carts."
+          },
+          "trace": [
+            {
+              "theme": "T05",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05",
+                "V1-S19"
+              ]
+            },
+            {
+              "theme": "T05",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "T06-measured-speech",
+      "primaryTheme": "T06",
+      "supportingTheme": null,
+      "fictional": true,
+      "theme": "慎言有序",
+      "coreTension": "语言准确有序与及时提供必要信息；追求完整说明而延后关键纠正。",
+      "recurringBehavior": "先区分已知与未定，再组织准确说明；有急需时仍等待完整措辞。",
+      "positiveConsequence": "清楚区分货物标识与未确定数量，避免错发。",
+      "negativeConsequence": "已知更正未及时传达，运输人员白跑。",
+      "sourceBoundary": "核心与界限沿用该卡历史修养语义；全部人物、事件、物件、动机与后果为基于已登记现代文学补充的虚构，不是古籍因果断语或照片推断。沿用已有字段检索范围，未新增古籍引文。",
+      "beats": {
+        "past": {
+          "function": "以具体行动建立长处及后续处境",
+          "scene": "仓库交接用清楚的清单避免错发",
+          "text": {
+            "zh": "这是一则虚构的旧事。货仓里有几批外观相近的货物，搬运者分不清哪批先送。你将已经核实的标记逐一写明，又把尚未确认的数量另列一栏。那日没有一箱货被送错。从此，出发前的人总愿先看你的字条。",
+            "en": "This is an imagined account of your past. In a warehouse, several shipments looked alike and the carriers could not tell which should leave first. You wrote out every confirmed label and listed the quantities still unverified in a separate column. Not a single crate went to the wrong place that day. Afterwards, those about to depart always wanted to see your note first."
+          },
+          "trace": [
+            {
+              "theme": "T06",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S05",
+                "V1-S08",
+                "MY1925-T-171"
+              ]
+            },
+            {
+              "theme": "T06",
+              "field": "behavior",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S08",
+                "MY1925-T-171"
+              ]
+            },
+            {
+              "theme": "T06",
+              "field": "strength",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S08",
+                "MY1925-T-171"
+              ]
+            }
+          ]
+        },
+        "present": {
+          "function": "承接旧事，以明确性格和选择动机写出具体代价",
+          "scene": "送货地点更正已知但其他细节未核实，人物扣下整份消息，搬运者跑错地方",
+          "text": {
+            "zh": "你慎言、有条理，却也过于讲究措辞的周全。如今，一批货的交接地点临时更改，你已经知道新地址，却还没有核实卸货的时辰。你不愿让一张未写完的字条传出去，便把它留在案上。等最后一项核实，搬运者早已照旧址出发。傍晚，他们原封不动地将货车推了回来。",
+            "en": "You are measured in speech and orderly in thought, yet too particular about having every detail in place. Now a shipment's destination changes at short notice. You know the new address but have not confirmed the unloading time. Unwilling to send an unfinished note, you leave it on your desk. By the time the last detail is verified, the carriers have set off for the old address. At dusk they wheel the untouched load back."
+          },
+          "trace": [
+            {
+              "theme": "T06",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S05",
+                "V1-S08",
+                "MY1925-T-171"
+              ]
+            },
+            {
+              "theme": "T06",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05",
+                "V1-S08"
+              ]
+            },
+            {
+              "theme": "T06",
+              "field": "conflict",
+              "index": 0,
+              "kind": "editorial_semantic_relation",
+              "passageIds": [
+                "V1-S05",
+                "MY1925-T-171",
+                "V1-S18",
+                "V1-S20"
+              ]
+            },
+            {
+              "theme": "T06",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05",
+                "V1-S08"
+              ]
+            }
+          ]
+        },
+        "future": {
+          "function": "承接后果的开放走向，以动作或物件收束",
+          "scene": "或先发确知的更正后补其余，或完整消息送达时货车已走",
+          "text": {
+            "zh": "下一次车队整装时，你案上的字条或许先写下已经确定的新址，空着的那一栏稍后才填满。也或许，纸上再无一处空白，你举起那张字条时，院中的车辙已经伸向远处。",
+            "en": "When the next convoy prepares to leave, your note may carry the confirmed new address first, the remaining blank filled in later. Or the page may be flawless when you lift it from the desk, while the wheel tracks in the yard already lead away into the distance."
+          },
+          "trace": [
+            {
+              "theme": "T06",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05",
+                "V1-S08"
+              ]
+            },
+            {
+              "theme": "T06",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05",
+                "V1-S08"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "T07-reserve",
+      "primaryTheme": "T07",
+      "supportingTheme": null,
+      "fictional": true,
+      "theme": "藏发有度",
+      "coreTension": "适度保留私人想法与共同事务必要公开；把尚未确定的个人计划保留到涉及共同选择仍不告知。",
+      "recurringBehavior": "不轻易公开未成形的打算；需要共同决策时仍守着私密边界。",
+      "positiveConsequence": "在构想未成熟时避免无谓承诺，并在可行后坦诚分享。",
+      "negativeConsequence": "伙伴在不知情下投入共同资源，计划失配。",
+      "sourceBoundary": "核心与界限沿用该卡历史修养语义；全部人物、事件、物件、动机与后果为基于已登记现代文学补充的虚构，不是古籍因果断语或照片推断。沿用已有字段检索范围，未新增古籍引文。",
+      "beats": {
+        "past": {
+          "function": "以具体行动建立长处及后续处境",
+          "scene": "陶艺师保留尚未定形的试验，成功后与合作者分享",
+          "text": {
+            "zh": "在这则虚构的故事里，你曾与一位陶匠共用一座窑。你把尚未成形的新釉色试在几块小陶片上，没有急着向来客许诺。直到试成，你才将陶片递给同伴。那一季，两人烧出了一批新器皿。",
+            "en": "In this imagined story, you once shared a kiln with a potter. You tested an unfinished glaze on small clay tiles rather than promising it to customers. Only when the trials succeeded did you hand the tiles to your companion. That season the two of you fired a new collection of vessels."
+          },
+          "trace": [
+            {
+              "theme": "T07",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S18",
+                "V1-S20"
+              ]
+            },
+            {
+              "theme": "T07",
+              "field": "behavior",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S18",
+                "V1-S20"
+              ]
+            },
+            {
+              "theme": "T07",
+              "field": "strength",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S18",
+                "V1-S20"
+              ]
+            }
+          ]
+        },
+        "present": {
+          "function": "承接旧事，以明确性格和选择动机写出具体代价",
+          "scene": "打算离开共用工坊尚未告知，合作者为下一季采购双人用量的泥料",
+          "text": {
+            "zh": "你内敛、审慎，却也有过分保留的一面。如今，你有了另觅工坊的打算，去处尚未确定，便始终没有告诉同伴。你以为未定的事还只属于自己。那人却按着往年的用量订下两人下一季的陶泥，忙了整日才搬完。夜里，你看着墙边一袋袋新泥，手中仍握着另一处工坊的契纸。",
+            "en": "You are reserved and thoughtful, yet inclined to keep too much to yourself. Now you intend to find another workshop, but the place is not settled, so you have said nothing to your companion. You assume an undecided matter still belongs to you alone. Meanwhile, the potter has ordered next season's clay in the usual quantity for two and spent the day carrying it inside. That night you look at the sacks against the wall, the agreement for another workshop still in your hand."
+          },
+          "trace": [
+            {
+              "theme": "T07",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S18",
+                "V1-S20"
+              ]
+            },
+            {
+              "theme": "T07",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S18"
+              ]
+            },
+            {
+              "theme": "T07",
+              "field": "conflict",
+              "index": 0,
+              "kind": "editorial_semantic_relation",
+              "passageIds": [
+                "V1-S18",
+                "V1-S20",
+                "V1-S05"
+              ]
+            },
+            {
+              "theme": "T07",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S18",
+                "V1-S20"
+              ]
+            }
+          ]
+        },
+        "future": {
+          "function": "承接后果的开放走向，以动作或物件收束",
+          "scene": "或及时说明共同影响并调整，或离开时伙伴独自面对多余材料",
+          "text": {
+            "zh": "也许你们会在下一次烧窑之前坐下来分清各自的打算，尚未开封的泥料便另有归处。也许直到你搬走工具，那人才知道这一次的窑只剩自己。你曾用过的转盘旁，可能还堆着为两个人准备的泥。",
+            "en": "Perhaps before the next firing you will sit together and make your separate plans clear, and the unopened clay will find another use. Or only when you remove your tools will the potter discover that the kiln is now theirs alone. Beside the wheel you once used, clay bought for two may still be piled."
+          },
+          "trace": [
+            {
+              "theme": "T07",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S18"
+              ]
+            },
+            {
+              "theme": "T07",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S18",
+                "V1-S20"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

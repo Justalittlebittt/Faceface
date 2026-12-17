@@ -1,0 +1,14 @@
+{
+  "scope": "Regression reference only; not content or release approval",
+  "t04": [
+    {
+      "lang": "en",
+      "actual": "FACEFACE | THE ORACLE\nA fictional oracle inspired by traditional face-reading imagery, not a reading of your actual personality or fate. The story is invented; the photo supplies imagery only.\n\nThe Fool's Oracle\n\nⅠ · Your past · Echoes of the vanished years\nI open another imagined record of your past. A run of books lay waiting while the printers argued over the cover design. You stripped away the elaborate ornament, set a time for the press to start, and promised before them all to answer for any delay. The books went out on time. From then on, whenever the others could not settle on a course, they looked to you.\n\nⅡ · Your present · The flame beneath the veil\nNow the printing house has a larger order. With the deadline approaching, a typesetter slides a proof before you, pointing out a missing character in the author's name on the title page. You are decisive and resolute, but also stubborn. Resetting and reprinting those stacks of title pages could cost you the deadline. You remember how the others once looked to you, and fear that reversing your order before them now would cost you their faith in your judgment. 'Print it as it is.' The typesetter puts away the red pencil. On delivery day, the entire shipment is returned; the printers take the bound books apart, one by one.\n\nⅢ · Your future · Beyond the mist\nIn days to come, another proof may reach your hands. You may stop the press yourself and answer for the wasted paper; the printers may still dare to circle the words you have approved in red. Or the typesetter may see a misprint and hold the red pencil above the page without making a mark. The proofs that reach you thereafter bear not a single red circle.\n"
+    },
+    {
+      "lang": "zh",
+      "actual": "FACEFACE｜神谕\n一则取意于传统面相文化的虚构神谕，并非对你真实性格或命运的判断。故事为虚构，照片仅提供文化意象。\n\n愚者的神谕\n\nⅠ · 你的过去 · 岁月的余烬\n我为你展开另一卷虚构的旧事。一批书迟迟不能付印，工匠们为封面的纹样争执不休。你撤去繁复的花纹，定下开印的时辰，当众许诺：若误了交期，由你担责。那批书如期送出。从那以后，每逢众人拿不定主意，他们便望向你。\n\nⅡ · 你的现在 · 帷幕下的心火\n如今，印坊接了更大的订单。交期将至，排字工将一张校样推到你面前，指出扉页上的作者姓名少了一个字。你果断、坚毅，却也固执。重排这几摞扉页，交期便可能守不住。你记得当初众人望向你的眼神，怕此刻当众改口，他们便不再相信你的决断。『照原样印。』那人收起红笔。交书之日，整批书被退了回来；工匠们又将装好的书一本本拆开。\n\nⅢ · 你的未来 · 雾中未启之门\n来日，又一张校样或许会送到你手中。你也许会亲手停下印机，认下那几摞废纸；工匠仍敢用红笔圈出你定下的字句。也许另一条路上，排字工看见错字，手中的红笔却迟迟没有落下。后来递到你面前的校样，再没有一个红圈。\n"
+    }
+  ],
+  "prior_commit": "3675e1514240b4ef3d4136f634edaaf81ca9943c"
+}
