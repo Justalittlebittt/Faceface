@@ -1,0 +1,1054 @@
+{
+  "schema": "faceface-narrative-branch-v1",
+  "status": "editorial_candidates_not_approved",
+  "selection": "Session route independent of photo and language. Each path uses the same past, an authored present state, and a future authorized by that state. Reference paths preserved.",
+  "sourceBoundary": "All added scenes are fictional modern extensions; exact card-field trace retained. No new historical claims.",
+  "graphs": [
+    {
+      "theme": "T01",
+      "referenceState": "reference-consequence",
+      "nodes": [
+        {
+          "id": "reference-present",
+          "state": "reference-consequence",
+          "source": "reference",
+          "futures": [
+            {
+              "id": "reference-future",
+              "requires": "reference-consequence",
+              "source": "reference"
+            },
+            {
+              "id": "consequence-echo",
+              "requires": "reference-consequence",
+              "text": {
+                "zh": "若那人此后离开共同事务，仍可能有一日有人查明那句指责的真相。你会在旧账里找到他的笔迹，却未必还有机会让他亲眼看见。",
+                "en": "If your companion leaves the work behind, someone may one day uncover the truth of the accusation. You may find that familiar handwriting in the old accounts, without ever having the chance to show the discovery to its author."
+              },
+              "trace": [
+                {
+                  "theme": "T01",
+                  "field": "weakness",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S19"
+                  ]
+                },
+                {
+                  "theme": "T01",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S19",
+                    "V1-S05"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alternative-present",
+          "state": "public-position",
+          "label": "立场澄清",
+          "text": {
+            "zh": "如今，那位与你共掌事务的人又被众人指责。你仍沉稳、慎重，也不愿在怒声中匆忙作答。有人要求你立即表态，你却将已经查明的那一条账目摊开，只说那句指责并无根据。有人拂袖而去，同伴则留下来与你核对剩下的账。你担心伤及众人的情面，最后还是把没有查明的部分留在桌上，没有替任何人作保。",
+            "en": "Now the person who shares those duties with you faces another accusation. You remain steady and deliberate, unwilling to answer in haste amid raised voices. Pressed to take sides, you lay out the entry you have checked and say only that this charge has no basis. Someone storms out; your companion stays to examine the remaining entries with you. Though you fear giving offence, you leave the unresolved matters on the table, vouching for no one."
+          },
+          "trace": [
+            {
+              "theme": "T01",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S05",
+                "V1-S10"
+              ]
+            },
+            {
+              "theme": "T01",
+              "field": "behavior",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05"
+              ]
+            },
+            {
+              "theme": "T01",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S19"
+              ]
+            },
+            {
+              "theme": "T01",
+              "field": "conflict",
+              "index": 0,
+              "kind": "editorial_semantic_relation",
+              "passageIds": [
+                "V1-S05"
+              ]
+            },
+            {
+              "theme": "T01",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S19",
+                "V1-S05"
+              ]
+            }
+          ],
+          "futures": [
+            {
+              "id": "alternative-future",
+              "requires": "public-position",
+              "text": {
+                "zh": "来日，那些拂袖而去的人或许不再邀你议事；那位同伴却仍可能把待查的账目带来。也可能有人只记得你当日指出的一处错误，不肯听其余的话。下一次众人聚首，桌上或许仍摊着两份各有缺页的账册。",
+                "en": "In days to come, those who walked out may no longer invite you to their deliberations, while your companion may still bring you the entries that need checking. Others may remember only the error you exposed and refuse to hear the rest. At the next gathering, two incomplete account books may again lie open on the table."
+              },
+              "trace": [
+                {
+                  "theme": "T01",
+                  "field": "strength",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S05"
+                  ]
+                },
+                {
+                  "theme": "T01",
+                  "field": "conflict",
+                  "index": 0,
+                  "kind": "editorial_semantic_relation",
+                  "passageIds": [
+                    "V1-S05"
+                  ]
+                },
+                {
+                  "theme": "T01",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S19",
+                    "V1-S05"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "T04",
+      "referenceState": "reference-consequence",
+      "nodes": [
+        {
+          "id": "reference-present",
+          "state": "reference-consequence",
+          "source": "reference",
+          "futures": [
+            {
+              "id": "reference-future",
+              "requires": "reference-consequence",
+              "source": "reference"
+            },
+            {
+              "id": "consequence-echo",
+              "requires": "reference-consequence",
+              "text": {
+                "zh": "若后来再有人递来一张满是红圈的校样，那可能正是你曾经压下去的声音终于回来。若他们已经习惯顺从，下一张纸也可能干干净净。你面前的印机不会替你辨明这两种空白。",
+                "en": "If a proof covered in red circles reaches you later, it may be the return of voices you once silenced. If the printers have grown accustomed to obedience, the next sheet may be spotless. The press before you will not distinguish one kind of blankness from the other."
+              },
+              "trace": [
+                {
+                  "theme": "T04",
+                  "field": "weakness",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S24",
+                    "V1-S23"
+                  ]
+                },
+                {
+                  "theme": "T04",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S24",
+                    "V1-S19"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alternative-present",
+          "state": "halt-and-own",
+          "label": "停机担责",
+          "text": {
+            "zh": "如今，印坊接了更大的订单。排字工将缺了作者姓名一字的校样递来，你知道停印便可能误期。你果断、坚毅，也曾固执地不肯收回自己的命令。这一次，你伸手叫停印机，当众说：『这几摞废纸算我的。』那位排字工重新拿起红笔。入夜，印坊的灯仍亮着，而等书的人已派人来问交期。",
+            "en": "Now the printing house has a larger order. A typesetter brings you a proof with a character missing from the author's name; stopping the press may mean missing the deadline. You are decisive and resolute, and have at times stubbornly resisted withdrawing your orders. This time you raise a hand to halt the press. 'Charge those wasted sheets to me,' you say before them all. The typesetter picks up the red pencil again. Night falls, the workshop lamps remain lit, and a messenger arrives asking when the books will be ready."
+          },
+          "trace": [
+            {
+              "theme": "T04",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S05",
+                "V1-S24",
+                "V1-S23"
+              ]
+            },
+            {
+              "theme": "T04",
+              "field": "behavior",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05"
+              ]
+            },
+            {
+              "theme": "T04",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S24",
+                "V1-S23"
+              ]
+            },
+            {
+              "theme": "T04",
+              "field": "conflict",
+              "index": 0,
+              "kind": "editorial_semantic_relation",
+              "passageIds": [
+                "V1-S05",
+                "V1-S24"
+              ]
+            },
+            {
+              "theme": "T04",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S24",
+                "V1-S19"
+              ]
+            }
+          ],
+          "futures": [
+            {
+              "id": "alternative-future",
+              "requires": "halt-and-own",
+              "text": {
+                "zh": "后来，那批书或许比约定迟了一日，买主未必肯付全价。你也可能再次收到排字工送来的校样，上面竟有比上次更多的红圈。印机还没有响，你的名字已被写在那张废纸的账单上。",
+                "en": "The books may arrive a day late, and the buyer may refuse to pay the full price. Another proof may reach you from the typesetter, bearing more red circles than the last. The press has not yet begun to turn, and your name is already on the bill for the wasted paper."
+              },
+              "trace": [
+                {
+                  "theme": "T04",
+                  "field": "strength",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S05"
+                  ]
+                },
+                {
+                  "theme": "T04",
+                  "field": "conflict",
+                  "index": 0,
+                  "kind": "editorial_semantic_relation",
+                  "passageIds": [
+                    "V1-S05",
+                    "V1-S24"
+                  ]
+                },
+                {
+                  "theme": "T04",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S24",
+                    "V1-S19"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "T02",
+      "referenceState": "reference-consequence",
+      "nodes": [
+        {
+          "id": "reference-present",
+          "state": "reference-consequence",
+          "source": "reference",
+          "futures": [
+            {
+              "id": "reference-future",
+              "requires": "reference-consequence",
+              "source": "reference"
+            },
+            {
+              "id": "consequence-echo",
+              "requires": "reference-consequence",
+              "text": {
+                "zh": "若那位替班的船工离开，渡口仍可能每日照常开船。只是当下一次有人缺班，你或许会在墙前站得久一些：曾经可以移来填空的那块班牌，已经不在那里。",
+                "en": "If that substitute leaves, the ferry may still run each day. But the next time someone misses a shift, you may linger before the wall: the token you once moved to fill the gap is no longer there."
+              },
+              "trace": [
+                {
+                  "theme": "T02",
+                  "field": "weakness",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S10"
+                  ]
+                },
+                {
+                  "theme": "T02",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S10"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alternative-present",
+          "state": "fair-roster",
+          "label": "分担限度",
+          "text": {
+            "zh": "如今，那名船工又误了班次。你宽厚、能容，也容易因为别人的难处而替他多担一分。这一次，几名船工已连着替班，你仍听完他的理由，却没有再把他的班牌挂到别人名下。你自己补了那一趟，约好他回来后补回班次。有人说你变得不近人情；暮色降下，你的衣袖也湿透了。",
+            "en": "Now that boatman misses another shift. You are generous and tolerant, and inclined to take on more when someone is struggling. This time several crew members have already covered for him. You hear him out but do not move his token beneath another worker's name. You take the crossing yourself and agree that he will make up the shift on his return. Someone calls you less forgiving than before. By dusk, your own sleeves are soaked."
+          },
+          "trace": [
+            {
+              "theme": "T02",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S04",
+                "V1-S10",
+                "V1-S12"
+              ]
+            },
+            {
+              "theme": "T02",
+              "field": "behavior",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S12",
+                "V1-S10"
+              ]
+            },
+            {
+              "theme": "T02",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S10"
+              ]
+            },
+            {
+              "theme": "T02",
+              "field": "conflict",
+              "index": 0,
+              "kind": "editorial_semantic_relation",
+              "passageIds": [
+                "V1-S12",
+                "V1-S10"
+              ]
+            },
+            {
+              "theme": "T02",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S10"
+              ]
+            }
+          ],
+          "futures": [
+            {
+              "id": "alternative-future",
+              "requires": "fair-roster",
+              "text": {
+                "zh": "往后的渡口，那人可能回来补上欠下的班，也可能另寻生计。那些曾经替班的人未必忘了先前的辛劳；有一天，你或许会看到他们把各自的班牌重新挂好，也为你留出一日休息。",
+                "en": "In the days ahead, the boatman may return to make up his shifts, or find work elsewhere. Those who covered for him may not forget their earlier exhaustion. One day you may see them hang up their own shift tokens again, leaving a day of rest for you as well."
+              },
+              "trace": [
+                {
+                  "theme": "T02",
+                  "field": "strength",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S04"
+                  ]
+                },
+                {
+                  "theme": "T02",
+                  "field": "conflict",
+                  "index": 0,
+                  "kind": "editorial_semantic_relation",
+                  "passageIds": [
+                    "V1-S12",
+                    "V1-S10"
+                  ]
+                },
+                {
+                  "theme": "T02",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S10"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "T03",
+      "referenceState": "reference-consequence",
+      "nodes": [
+        {
+          "id": "reference-present",
+          "state": "reference-consequence",
+          "source": "reference",
+          "futures": [
+            {
+              "id": "reference-future",
+              "requires": "reference-consequence",
+              "source": "reference"
+            },
+            {
+              "id": "consequence-echo",
+              "requires": "reference-consequence",
+              "text": {
+                "zh": "若那晚之后两组乐师都不愿再与你约定日期，旧厅或许仍会迎来陌生的演奏者。你在整理旧谱时，可能翻到从前两组曲目接在一起的那一页；新的演出单上，却没有他们的名字。",
+                "en": "If neither group wishes to arrange another date with you after that evening, unfamiliar musicians may still fill the old hall. Sorting through the scores, you may find the page where their two pieces once joined; neither name may appear on the new programme."
+              },
+              "trace": [
+                {
+                  "theme": "T03",
+                  "field": "weakness",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S22"
+                  ]
+                },
+                {
+                  "theme": "T03",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S22",
+                    "V1-S24"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alternative-present",
+          "state": "clear-refusal",
+          "label": "和气中的拒绝",
+          "text": {
+            "zh": "如今，两组乐师都要在同一晚独用乐厅。你温和、善于化解争执，却向来怕一句拒绝伤了和气。你把早已答应的一组写进那晚的安排，对另一组直说场地无法再借。对方当即收起乐谱，连告别也省了。你没有追回那句拒绝，只将另一晚的空档留在告示上。",
+            "en": "Now both groups want the hall exclusively on the same evening. You are gentle and adept at easing disputes, yet have long feared that a refusal might damage the harmony. You enter the group to whom you already promised the hall in that evening's schedule and tell the other there is no room. They gather up their scores without saying goodbye. You do not take back your refusal, but leave another evening open on the notice."
+          },
+          "trace": [
+            {
+              "theme": "T03",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S12",
+                "V1-S22",
+                "V1-S13"
+              ]
+            },
+            {
+              "theme": "T03",
+              "field": "behavior",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S12",
+                "V1-S22"
+              ]
+            },
+            {
+              "theme": "T03",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S22"
+              ]
+            },
+            {
+              "theme": "T03",
+              "field": "conflict",
+              "index": 0,
+              "kind": "editorial_semantic_relation",
+              "passageIds": [
+                "V1-S22",
+                "V1-S24"
+              ]
+            },
+            {
+              "theme": "T03",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S22",
+                "V1-S24"
+              ]
+            }
+          ],
+          "futures": [
+            {
+              "id": "alternative-future",
+              "requires": "clear-refusal",
+              "text": {
+                "zh": "那一晚或许只有一组乐师奏曲。另一组可能久久没有回来，也可能在后来揭下那张空档的告示，与你商量一场新的演出。你在乐厅听到的，未必总是合奏；有时一段独奏之后，才有人走上台来。",
+                "en": "Only one group may play that evening. The other may stay away for a long time, or later take down the notice advertising the vacant date and discuss a new concert with you. What you hear in the hall need not always be an ensemble; sometimes another musician steps onto the stage only after a solo."
+              },
+              "trace": [
+                {
+                  "theme": "T03",
+                  "field": "strength",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S12",
+                    "V1-S22"
+                  ]
+                },
+                {
+                  "theme": "T03",
+                  "field": "conflict",
+                  "index": 0,
+                  "kind": "editorial_semantic_relation",
+                  "passageIds": [
+                    "V1-S22",
+                    "V1-S24"
+                  ]
+                },
+                {
+                  "theme": "T03",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S22",
+                    "V1-S24"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "T05",
+      "referenceState": "reference-consequence",
+      "nodes": [
+        {
+          "id": "reference-present",
+          "state": "reference-consequence",
+          "source": "reference",
+          "futures": [
+            {
+              "id": "reference-future",
+              "requires": "reference-consequence",
+              "source": "reference"
+            },
+            {
+              "id": "consequence-echo",
+              "requires": "reference-consequence",
+              "text": {
+                "zh": "若有人不再将货托付给你，旧约仍可能完整地收在车箱底下。下一次集市开门，你也许依旧按着原先的份额计算，只是有几份已经没有人在等。",
+                "en": "If some merchants no longer entrust you with their goods, the old agreement may remain intact at the bottom of the cart. When the next market opens, you may still calculate the original shares, though no one is waiting for several of them."
+              },
+              "trace": [
+                {
+                  "theme": "T05",
+                  "field": "weakness",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S05",
+                    "V1-S19"
+                  ]
+                },
+                {
+                  "theme": "T05",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S05"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alternative-present",
+          "state": "revised-terms",
+          "label": "守约而改路",
+          "text": {
+            "zh": "如今，旧山路塌了，同伴们提议绕行。你守信、重原则，也曾把旧做法看得与承诺一样重。你没有立即应允，先将原来的分账约书铺开，把绕路增加的费用列在旁边。有人不愿多付，你便提出从自己那份先扣。车队终于改道；到了市集，你分得的银钱少了，却没有一箱货留在雨中。",
+            "en": "Now the old mountain road has collapsed and your companions propose a detour. You are faithful to your word and firm in principle, and have sometimes held an old method as dear as a promise. You do not agree at once: you spread out the original division of proceeds and write the extra costs beside it. When someone refuses to pay more, you offer to deduct the difference from your share first. The convoy takes the detour. At the market your purse is lighter, but no crate has been left in the rain."
+          },
+          "trace": [
+            {
+              "theme": "T05",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S05",
+                "V1-S12"
+              ]
+            },
+            {
+              "theme": "T05",
+              "field": "behavior",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05",
+                "V1-S14"
+              ]
+            },
+            {
+              "theme": "T05",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05",
+                "V1-S19"
+              ]
+            },
+            {
+              "theme": "T05",
+              "field": "conflict",
+              "index": 0,
+              "kind": "editorial_semantic_relation",
+              "passageIds": [
+                "V1-S05",
+                "V1-S19"
+              ]
+            },
+            {
+              "theme": "T05",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05"
+              ]
+            }
+          ],
+          "futures": [
+            {
+              "id": "alternative-future",
+              "requires": "revised-terms",
+              "text": {
+                "zh": "下一次议定运费时，有人或许还会拿出那份旧约，指着后来添上的一行字。另一些人也可能把你曾经让出的份额当作新的惯例。市集的灯熄下时，你手边或许又有一份尚未签字的新约。",
+                "en": "At the next negotiation over transport costs, someone may bring out the old agreement and point to the line added later. Others may come to treat the share you once surrendered as a new custom. When the market lamps go out, another unsigned agreement may be lying beside you."
+              },
+              "trace": [
+                {
+                  "theme": "T05",
+                  "field": "strength",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S05",
+                    "V1-S14"
+                  ]
+                },
+                {
+                  "theme": "T05",
+                  "field": "conflict",
+                  "index": 0,
+                  "kind": "editorial_semantic_relation",
+                  "passageIds": [
+                    "V1-S05",
+                    "V1-S19"
+                  ]
+                },
+                {
+                  "theme": "T05",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S05"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "T06",
+      "referenceState": "reference-consequence",
+      "nodes": [
+        {
+          "id": "reference-present",
+          "state": "reference-consequence",
+          "source": "reference",
+          "futures": [
+            {
+              "id": "reference-future",
+              "requires": "reference-consequence",
+              "source": "reference"
+            },
+            {
+              "id": "consequence-echo",
+              "requires": "reference-consequence",
+              "text": {
+                "zh": "那次白走的路或许会被人记在下一次运费里。再有字条送来，搬运者也许不再等你写完，便自己猜定去处。你案上字句愈加严整，院中却可能有两辆车朝不同的方向驶去。",
+                "en": "The cost of that wasted journey may appear in the next transport bill. When another note is due, the carriers may stop waiting for you to finish and guess the destination themselves. The sentences on your desk may grow more precise while two carts in the yard head in different directions."
+              },
+              "trace": [
+                {
+                  "theme": "T06",
+                  "field": "weakness",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S05",
+                    "V1-S08"
+                  ]
+                },
+                {
+                  "theme": "T06",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S05",
+                    "V1-S08"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alternative-present",
+          "state": "partial-notice",
+          "label": "先告知确知之事",
+          "text": {
+            "zh": "如今，一批货临时改了交接地点，卸货的时辰却尚未核实。你慎言、有条理，也常嫌未完成的字条不够周全。这一次，你只将确知的新址写下，另一栏明明白白留着『待定』。搬运者带着货出了门。到了新址，他们还得等候一阵；你赶来时，最后的时辰才刚刚确认。",
+            "en": "Now a shipment's destination changes at short notice, though the unloading time is still unconfirmed. You are measured in speech and orderly in thought, and often find an unfinished note unsatisfactory. This time you write only the confirmed new address, leaving the other column plainly marked 'pending'. The carriers set off. They still have to wait at the new destination; when you arrive, the final time has only just been confirmed."
+          },
+          "trace": [
+            {
+              "theme": "T06",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S05",
+                "V1-S08",
+                "MY1925-T-171"
+              ]
+            },
+            {
+              "theme": "T06",
+              "field": "behavior",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S08",
+                "MY1925-T-171"
+              ]
+            },
+            {
+              "theme": "T06",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05",
+                "V1-S08"
+              ]
+            },
+            {
+              "theme": "T06",
+              "field": "conflict",
+              "index": 0,
+              "kind": "editorial_semantic_relation",
+              "passageIds": [
+                "V1-S05",
+                "MY1925-T-171",
+                "V1-S18",
+                "V1-S20"
+              ]
+            },
+            {
+              "theme": "T06",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S05",
+                "V1-S08"
+              ]
+            }
+          ],
+          "futures": [
+            {
+              "id": "alternative-future",
+              "requires": "partial-notice",
+              "text": {
+                "zh": "往后，搬运者或许愿意先接过你那张仍有空栏的字条，也可能有人误把待定看作可以自行决定。你再到仓院时，或许会见到有人拿着半张消息来问你，而车还停在门前。",
+                "en": "In time, the carriers may be willing to take a note from you with a column still empty, though someone may mistake 'pending' for permission to decide for themselves. Returning to the yard, you may find a worker holding half a message and asking you for the rest, while the cart is still at the gate."
+              },
+              "trace": [
+                {
+                  "theme": "T06",
+                  "field": "strength",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S08",
+                    "MY1925-T-171"
+                  ]
+                },
+                {
+                  "theme": "T06",
+                  "field": "conflict",
+                  "index": 0,
+                  "kind": "editorial_semantic_relation",
+                  "passageIds": [
+                    "V1-S05",
+                    "MY1925-T-171",
+                    "V1-S18",
+                    "V1-S20"
+                  ]
+                },
+                {
+                  "theme": "T06",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S05",
+                    "V1-S08"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "T07",
+      "referenceState": "reference-consequence",
+      "nodes": [
+        {
+          "id": "reference-present",
+          "state": "reference-consequence",
+          "source": "reference",
+          "futures": [
+            {
+              "id": "reference-future",
+              "requires": "reference-consequence",
+              "source": "reference"
+            },
+            {
+              "id": "consequence-echo",
+              "requires": "reference-consequence",
+              "text": {
+                "zh": "若你搬走之后那堆陶泥一直未用，同伴或许会把其中几袋卖给旁人，也可能另收一位学徒。你后来经过旧工坊时，曾经属于你的转盘上，可能已放着一个尚未烧成的新器。",
+                "en": "If the clay remains unused after you leave, your companion may sell some of it or take on a new apprentice. Passing the old workshop later, you may find an unfired vessel on the wheel that once belonged to you."
+              },
+              "trace": [
+                {
+                  "theme": "T07",
+                  "field": "weakness",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S18"
+                  ]
+                },
+                {
+                  "theme": "T07",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S18",
+                    "V1-S20"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alternative-present",
+          "state": "disclose-uncertainty",
+          "label": "共享未定计划",
+          "text": {
+            "zh": "如今，你正考虑另觅工坊，契纸还未签下。你内敛、审慎，也惯于将未成形的打算藏在心里。听说同伴明日要订下一季的陶泥，你终于将那张契纸取出，告诉他此事仍未决定。那人放下手中的订货单，与你重新算了泥料。晚饭时，你们谈的却不再是新釉色，而是这座窑以后归谁使用。",
+            "en": "Now you are considering another workshop, though the agreement remains unsigned. You are reserved and thoughtful, accustomed to keeping unfinished plans to yourself. Hearing that your companion means to order next season's clay tomorrow, you finally take out the agreement and say that nothing is settled yet. The potter puts down the order and counts the clay again with you. At supper, you no longer speak of new glazes, but of who will use the kiln in the years ahead."
+          },
+          "trace": [
+            {
+              "theme": "T07",
+              "field": "core",
+              "index": 0,
+              "kind": "historical_paraphrase",
+              "passageIds": [
+                "V1-S18",
+                "V1-S20"
+              ]
+            },
+            {
+              "theme": "T07",
+              "field": "behavior",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S18",
+                "V1-S20"
+              ]
+            },
+            {
+              "theme": "T07",
+              "field": "weakness",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S18"
+              ]
+            },
+            {
+              "theme": "T07",
+              "field": "conflict",
+              "index": 0,
+              "kind": "editorial_semantic_relation",
+              "passageIds": [
+                "V1-S18",
+                "V1-S20",
+                "V1-S05"
+              ]
+            },
+            {
+              "theme": "T07",
+              "field": "conflict",
+              "index": 1,
+              "kind": "modern_fictional_extension",
+              "passageIds": [
+                "V1-S18",
+                "V1-S20"
+              ]
+            }
+          ],
+          "futures": [
+            {
+              "id": "alternative-future",
+              "requires": "disclose-uncertainty",
+              "text": {
+                "zh": "或许你最终仍会留下，订下的泥料却只够一季；也或许你将另起一座窑，同伴有自己的准备。下一次开窑时，两人可能仍交换一块试成的陶片，只是不再共用同一只转盘。",
+                "en": "Perhaps you will stay after all, though only a season's worth of clay has been ordered. Or you may start another kiln while your companion makes preparations of their own. At the next firing you may still exchange a successful glaze tile, without sharing the same wheel."
+              },
+              "trace": [
+                {
+                  "theme": "T07",
+                  "field": "strength",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S18",
+                    "V1-S20"
+                  ]
+                },
+                {
+                  "theme": "T07",
+                  "field": "conflict",
+                  "index": 0,
+                  "kind": "editorial_semantic_relation",
+                  "passageIds": [
+                    "V1-S18",
+                    "V1-S20",
+                    "V1-S05"
+                  ]
+                },
+                {
+                  "theme": "T07",
+                  "field": "conflict",
+                  "index": 1,
+                  "kind": "modern_fictional_extension",
+                  "passageIds": [
+                    "V1-S18",
+                    "V1-S20"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
