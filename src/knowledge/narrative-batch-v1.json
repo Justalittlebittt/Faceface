@@ -240,8 +240,8 @@
           "function": "承接后果的开放走向，以动作或物件收束",
           "scene": "或提前明确分歧而保留合作，或两组另寻场地",
           "text": {
-            "zh": "来日，一份新的演出安排或许会在你面前摊开，有人当场不悦，却仍愿与你商议另一晚。也或许，他们各自找了新的乐厅。你从旧厅走过时，听见两支旋律隔着不同的门传来。",
-            "en": "In time, another concert schedule may be laid before you. Someone may be displeased on the spot, yet remain willing to discuss a different evening with you. Or the groups may find halls of their own. As you pass the old venue, you hear the two melodies coming from behind different doors."
+            "zh": "来日，一份新的演出安排或许会在你面前摊开，有人当场不悦，却仍愿与你商议另一晚。也或许，他们各自找了新的乐厅。你回到旧厅，墙上那张合演的告示仍在，下面却已空出整整一季的日期。",
+            "en": "In time, another concert schedule may be laid before you. Someone may be displeased on the spot, yet remain willing to discuss a different evening with you. Or the groups may find halls of their own. You return to the old hall. The notice for their joint performance is still on the wall, but beneath it lies an entire season of empty dates."
           },
           "trace": [
             {
@@ -593,8 +593,8 @@
           "function": "承接旧事，以明确性格和选择动机写出具体代价",
           "scene": "打算离开共用工坊尚未告知，合作者为下一季采购双人用量的泥料",
           "text": {
-            "zh": "你内敛、审慎，却也有过分保留的一面。如今，你有了另觅工坊的打算，去处尚未确定，便始终没有告诉同伴。你以为未定的事还只属于自己。那人却按着往年的用量订下两人下一季的陶泥，忙了整日才搬完。夜里，你看着墙边一袋袋新泥，手中仍握着另一处工坊的契纸。",
-            "en": "You are reserved and thoughtful, yet inclined to keep too much to yourself. Now you intend to find another workshop, but the place is not settled, so you have said nothing to your companion. You assume an undecided matter still belongs to you alone. Meanwhile, the potter has ordered next season's clay in the usual quantity for two and spent the day carrying it inside. That night you look at the sacks against the wall, the agreement for another workshop still in your hand."
+            "zh": "你内敛、审慎，却也有过分保留的一面。如今，你有了另觅工坊的打算，去处尚未确定，便始终没有告诉同伴。你以为未定的事还只属于自己。那人却按着往年的用量订下两人下一季的陶泥，忙了整日才搬完。夜里，你看着墙边一袋袋新泥，手中仍握着另一处工坊尚未签字的契纸。",
+            "en": "You are reserved and thoughtful, yet inclined to keep too much to yourself. Now you intend to find another workshop, but the place is not settled, so you have said nothing to your companion. You assume an undecided matter still belongs to you alone. Meanwhile, the potter has ordered next season's clay in the usual quantity for two and spent the day carrying it inside. That night you look at the sacks against the wall, the unsigned agreement for another workshop still in your hand."
           },
           "trace": [
             {
